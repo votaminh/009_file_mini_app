@@ -1,0 +1,530 @@
+{
+ "hot_buns.song.json": {
+  "id": "hot_buns",
+  "displayName": "song.hot_buns",
+  "artist": "by.hot_buns",
+  "imageFileName": "cover_hot_buns.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 84,
+    "right": "E4 D4 C4:2 E4 D4 C4:2 C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 E4 D4 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "mary.song.json": {
+  "id": "mary",
+  "displayName": "song.mary",
+  "artist": "by.mary",
+  "imageFileName": "cover_mary.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 92,
+    "right": "E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "ode.song.json": {
+  "id": "ode",
+  "displayName": "song.ode",
+  "artist": "by.ode",
+  "imageFileName": "cover_ode.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 96,
+    "right": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "twinkle.song.json": {
+  "id": "twinkle",
+  "displayName": "song.twinkle",
+  "artist": "by.twinkle",
+  "imageFileName": "cover_twinkle.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 96,
+    "right": "C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "jacques.song.json": {
+  "id": "jacques",
+  "displayName": "song.jacques",
+  "artist": "by.jacques",
+  "imageFileName": "cover_jacques.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 100,
+    "right": "C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4:2 E4 F4 G4:2 G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 C4 G3 C4:2 C4 G3 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "lune.song.json": {
+  "id": "lune",
+  "displayName": "song.lune",
+  "artist": "by.lune",
+  "imageFileName": "cover_lune.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 92,
+    "right": "C4 C4 C4 D4 E4:2 D4:2 C4 E4 D4 D4 C4:4 C4 C4 C4 D4 E4:2 D4:2 C4 E4 D4 D4 C4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "london.song.json": {
+  "id": "london",
+  "displayName": "song.london",
+  "artist": "by.london",
+  "imageFileName": "cover_london.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 100,
+    "right": "G4:1.5 A4:.5 G4 F4 E4 F4 G4:2 D4 E4 F4:2 E4 F4 G4:2 G4:1.5 A4:.5 G4 F4 E4 F4 G4:2 D4:2 G4:2 E4 C4:3",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "saints.song.json": {
+  "id": "saints",
+  "displayName": "song.saints",
+  "artist": "by.saints",
+  "imageFileName": "cover_saints.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 110,
+    "right": "R:1 C4 E4 F4 G4:4 C4 E4 F4 G4:4 C4 E4 F4 G4:2 E4:2 C4:2 E4:2 D4:4 E4 E4 D4 C4:3 C4 E4 G4 G4 F4:3 E4 F4 G4 E4:2 C4:2 D4:2 C4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "jingle.song.json": {
+  "id": "jingle",
+  "displayName": "song.jingle",
+  "artist": "by.jingle",
+  "imageFileName": "cover_jingle.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 112,
+    "right": "E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4 F4 F4 F4:1.5 F4:.5 F4 E4 E4 E4:.5 E4:.5 E4 D4 D4 E4 D4:2 G4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "lullaby.song.json": {
+  "id": "lullaby",
+  "displayName": "song.lullaby",
+  "artist": "by.lullaby",
+  "imageFileName": "cover_lullaby.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 84,
+    "right": "E4 E4 G4:3 E4 E4 G4:3 E4 G4 C5:2 B4:2 A4:2 A4 G4 D4 E4 F4:2 D4:2 D4 E4 F4:3 D4 F4 B4 A4 G4:2 B4:2 C5:4",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "minuet.song.json": {
+  "id": "minuet",
+  "displayName": "song.minuet",
+  "artist": "by.minuet",
+  "imageFileName": "cover_minuet.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 96,
+    "right": "D5 G4:.5 A4:.5 B4:.5 C5:.5 D5 G4 G4 E5 C5:.5 D5:.5 E5:.5 F#5:.5 G5 G4 G4 C5 D5:.5 C5:.5 B4:.5 A4:.5 B4 C5:.5 B4:.5 A4:.5 G4:.5 F#4 G4:.5 A4:.5 B4:.5 G4:.5 A4:3",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "mozart40.song.json": {
+  "id": "mozart40",
+  "displayName": "song.mozart40",
+  "artist": "by.mozart40",
+  "imageFileName": "cover_mozart40.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 104,
+    "right": "R:3 Eb5:.5 D5:.5 D5 Eb5:.5 D5:.5 D5 Eb5:.5 D5:.5 D5 Bb5 R:1 Bb5:.5 A5:.5 G5 G5:.5 F5:.5 Eb5 Eb5:.5 D5:.5 C5:2 R:1 D5:.5 C5:.5 C5 D5:.5 C5:.5 C5 D5:.5 C5:.5 C5 A5 R:1 A5:.5 G5:.5 F#5 F#5:.5 Eb5:.5 D5 D5:.5 C5:.5 Bb4:3",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "elise.song.json": {
+  "id": "elise",
+  "displayName": "song.elise",
+  "artist": "by.elise",
+  "imageFileName": "cover_elise.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 80,
+    "right": "R:2 E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 G#4:.5 B4:.5 C5:1.5 E4:.5 E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 C5:.5 B4:.5 A4:2",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "canon.song.json": {
+  "id": "canon",
+  "displayName": "song.canon",
+  "artist": "by.canon",
+  "imageFileName": "cover_canon.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 72,
+    "right": "E5:2 D5:2 C5:2 B4:2 A4:2 G4:2 A4:2 B4:2 C5:2 B4:2 A4:2 G4:2 F4:2 E4:2 F4:2 D4:2 C4 E4 G4 F4 E4 C4 E4 D4 C4 A3 C4 G4 F4 A4 G4 F4 E4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "greensleeves.song.json": {
+  "id": "greensleeves",
+  "displayName": "song.greensleeves",
+  "artist": "by.greensleeves",
+  "imageFileName": "cover_greensleeves.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 100,
+    "right": "R:2 A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:2 A4 A4:1.5 G#4:.5 A4 B4:2 G#4 E4:2 A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:1.5 B4:.5 A4 G#4:1.5 F#4:.5 G#4 A4:3",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "nachtmusik.song.json": {
+  "id": "nachtmusik",
+  "displayName": "song.nachtmusik",
+  "artist": "by.nachtmusik",
+  "imageFileName": "cover_nachtmusik.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 92,
+    "right": "G4 R:.5 D4:.5 G4 R:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5 R:1 C5 R:.5 A4:.5 C5 R:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "spring.song.json": {
+  "id": "spring",
+  "displayName": "song.spring",
+  "artist": "by.spring",
+  "imageFileName": "cover_spring.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 96,
+    "right": "R:3 C5 E5 E5 E5 D5:.5 C5:.5 G5:3 G5:.5 F5:.5 E5 E5 E5 D5:.5 C5:.5 G5:3 G5:.5 F5:.5 E5 F5 G5 F5 E5:2 D5:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "turkish.song.json": {
+  "id": "turkish",
+  "displayName": "song.turkish",
+  "artist": "by.turkish",
+  "imageFileName": "cover_turkish.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 60,
+    "right": "B4:.5 A4:.5 G#4:.5 A4:.5 C5:2 D5:.5 C5:.5 B4:.5 C5:.5 E5:2 F5:.5 E5:.5 D#5:.5 E5:.5 B5:.5 A5:.5 G#5:.5 A5:.5 B5:.5 A5:.5 G#5:.5 A5:.5 C6:2",
+    "rightClef": "GClef",
+    "timeSignature": "2/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "row_boat.song.json": {
+  "id": "row_boat",
+  "displayName": "song.row_boat",
+  "artist": "by.row_boat",
+  "imageFileName": "cover_row_boat.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 92,
+    "right": "C4:1.5 C4:1.5 C4 D4:.5 E4:1.5 E4 D4:.5 E4 F4:.5 G4:3 C5:.5 C5:.5 C5:.5 G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 C4:.5 C4:.5 C4:.5 G4 F4:.5 E4 D4:.5 C4:3",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "yankee.song.json": {
+  "id": "yankee",
+  "displayName": "song.yankee",
+  "artist": "by.yankee",
+  "imageFileName": "cover_yankee.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 112,
+    "right": "C4 C4 D4 E4 C4 E4 D4 G3 C4 C4 D4 E4 C4:2 B3:2 C4 C4 D4 E4 F4 E4 D4 C4 B3 G3 A3 B3 C4:2 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "macdonald.song.json": {
+  "id": "macdonald",
+  "displayName": "song.macdonald",
+  "artist": "by.macdonald",
+  "imageFileName": "cover_macdonald.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 108,
+    "right": "C4 C4 C4 G3 A3 A3 G3:2 E4 E4 D4 D4 C4:3 G3 C4 C4 C4 G3 A3 A3 G3:2 E4 E4 D4 D4 C4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "old_man.song.json": {
+  "id": "old_man",
+  "displayName": "song.old_man",
+  "artist": "by.old_man",
+  "imageFileName": "cover_old_man.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 104,
+    "right": "G4 E4 G4:2 G4 E4 G4:2 A4 G4 F4 E4 D4 E4 F4:2 E4 F4 G4 C4 C4 C4:.5 C4:.5 C4 D4 E4 F4 G4:2 G4 D4 D4 F4 E4 D4 C4:2",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "susanna.song.json": {
+  "id": "susanna",
+  "displayName": "song.susanna",
+  "artist": "by.susanna",
+  "imageFileName": "cover_susanna.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 104,
+    "right": "R:3 C4:.5 D4:.5 E4 G4 G4:1.5 A4:.5 G4 E4 C4:1.5 D4:.5 E4 E4 D4 C4 D4:3 C4:.5 D4:.5 E4 G4 G4:1.5 A4:.5 G4 E4 C4:1.5 D4:.5 E4 E4 D4 D4 C4:4",
+    "rightClef": "GClef",
+    "timeSignature": "4/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ },
+ "amazing.song.json": {
+  "id": "amazing",
+  "displayName": "song.amazing",
+  "artist": "by.amazing",
+  "imageFileName": "cover_amazing.svg",
+  "inGameInfo": {
+   "bgm": null,
+   "melodies": {
+    "bpm": 84,
+    "right": "R:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 C4:2 A3 G3:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 G4:3 G4:2 E4 G4:2 E4:.5 G4:.5 E4:2 D4 C4:2 A3 G3:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 C4:3",
+    "rightClef": "GClef",
+    "timeSignature": "3/4",
+    "firstBarBreakPosition": "0"
+   }
+  },
+  "uiType": "treble_clef",
+  "licenseIDs": [
+   "PublicDomain"
+  ],
+  "acum_id": "PublicDomain",
+  "version": 1
+ }
+}

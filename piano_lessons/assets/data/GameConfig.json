@@ -1,0 +1,10 @@
+{
+ "contentVersion": 1,
+ "starThresholds": [
+  0.8,
+  0.95
+ ],
+ "partSplitMinNotes": 14,
+ "coverBase": "assets/covers/",
+ "bgmBase": "assets/music/"
+}

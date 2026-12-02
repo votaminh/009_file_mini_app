@@ -1,0 +1,102 @@
+{
+ "courses": [
+  {
+   "id": "c1",
+   "display": {
+    "title": "course.c1",
+    "description": "course.c1.sub",
+    "image": {
+     "filename": "cover_course_c1.svg"
+    },
+    "gradientMapKey": "A",
+    "icon": "hand",
+    "requiredCoursesId": []
+   },
+   "journeyFilename": "c1.journey.json",
+   "journey": [
+    "find_c",
+    "meet_c",
+    "cde",
+    "hot_buns",
+    "mary",
+    "fg",
+    "ode"
+   ],
+   "isTouch": true
+  },
+  {
+   "id": "c2",
+   "display": {
+    "title": "course.c2",
+    "description": "course.c2.sub",
+    "image": {
+     "filename": "cover_course_c2.svg"
+    },
+    "gradientMapKey": "B",
+    "icon": "notes",
+    "requiredCoursesId": [
+     "c1"
+    ]
+   },
+   "journeyFilename": "c2.journey.json",
+   "journey": [
+    "twinkle",
+    "jacques",
+    "lune",
+    "london",
+    "saints",
+    "jingle"
+   ],
+   "isTouch": true
+  },
+  {
+   "id": "c3",
+   "display": {
+    "title": "course.c3",
+    "description": "course.c3.sub",
+    "image": {
+     "filename": "cover_course_c3.svg"
+    },
+    "gradientMapKey": "C",
+    "icon": "star",
+    "requiredCoursesId": [
+     "c2"
+    ]
+   },
+   "journeyFilename": "c3.journey.json",
+   "journey": [
+    "scale",
+    "lullaby",
+    "minuet",
+    "mozart40",
+    "elise"
+   ],
+   "isTouch": true
+  },
+  {
+   "id": "c4",
+   "display": {
+    "title": "course.c4",
+    "description": "course.c4.sub",
+    "image": {
+     "filename": "cover_course_c4.svg"
+    },
+    "gradientMapKey": "D",
+    "icon": "star",
+    "requiredCoursesId": [
+     "c3"
+    ]
+   },
+   "journeyFilename": "c4.journey.json",
+   "journey": [
+    "prelude_c",
+    "canon",
+    "greensleeves",
+    "nachtmusik",
+    "spring",
+    "turkish"
+   ],
+   "isTouch": true
+  }
+ ]
+}

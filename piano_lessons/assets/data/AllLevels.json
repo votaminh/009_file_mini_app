@@ -1,0 +1,723 @@
+{
+ "find_c.level.json": {
+  "name": "find_c",
+  "displayName": "song.find_c",
+  "kind": "intro",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 70,
+     "right": "C#4 D#4 C4 C4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4",
+     "fingers": "2 3 1 1"
+    },
+    "tips": {
+     "0": "tip.find_c.0",
+     "1": "tip.find_c.1",
+     "2": "tip.find_c.2",
+     "3": "tip.find_c.3"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain"
+ },
+ "meet_c.level.json": {
+  "name": "meet_c",
+  "displayName": "song.meet_c",
+  "kind": "drill",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 70,
+     "right": "C4:2 C4:2 C4:2 C4:2 D4:2 D4:2 C4:2 D4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    },
+    "tips": {
+     "0": "tip.meet_c"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain"
+ },
+ "cde.level.json": {
+  "name": "cde",
+  "displayName": "song.cde",
+  "kind": "drill",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 72,
+     "right": "C4 D4 E4:2 E4 D4 C4:2 C4 E4 D4 C4 E4:2 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    },
+    "tips": {
+     "0": "tip.cde"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain"
+ },
+ "hot_buns.level.json": {
+  "name": "hot_buns",
+  "displayName": "song.hot_buns",
+  "kind": "song",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 84,
+     "right": "E4 D4 C4:2 E4 D4 C4:2 C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 E4 D4 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "hot_buns"
+ },
+ "mary.level.json": {
+  "name": "mary",
+  "displayName": "song.mary",
+  "kind": "song",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 92,
+     "right": "E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "mary"
+ },
+ "fg.level.json": {
+  "name": "fg",
+  "displayName": "song.fg",
+  "kind": "drill",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 76,
+     "right": "C4 D4 E4 F4 G4:2 G4 F4 E4 D4 C4:2 E4 G4 F4 D4 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    },
+    "tips": {
+     "3": "tip.fg"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain"
+ },
+ "ode.level.json": {
+  "name": "ode",
+  "displayName": "song.ode",
+  "kind": "song",
+  "course": "c1",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 96,
+     "right": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "ode"
+ },
+ "twinkle.level.json": {
+  "name": "twinkle",
+  "displayName": "song.twinkle",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 96,
+     "right": "C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "twinkle"
+ },
+ "jacques.level.json": {
+  "name": "jacques",
+  "displayName": "song.jacques",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 100,
+     "right": "C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4:2 E4 F4 G4:2 G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 C4 G3 C4:2 C4 G3 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "jacques"
+ },
+ "lune.level.json": {
+  "name": "lune",
+  "displayName": "song.lune",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 92,
+     "right": "C4 C4 C4 D4 E4:2 D4:2 C4 E4 D4 D4 C4:4 C4 C4 C4 D4 E4:2 D4:2 C4 E4 D4 D4 C4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "lune"
+ },
+ "london.level.json": {
+  "name": "london",
+  "displayName": "song.london",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 100,
+     "right": "G4:1.5 A4:.5 G4 F4 E4 F4 G4:2 D4 E4 F4:2 E4 F4 G4:2 G4:1.5 A4:.5 G4 F4 E4 F4 G4:2 D4:2 G4:2 E4 C4:3",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "london"
+ },
+ "saints.level.json": {
+  "name": "saints",
+  "displayName": "song.saints",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 110,
+     "right": "R:1 C4 E4 F4 G4:4 C4 E4 F4 G4:4 C4 E4 F4 G4:2 E4:2 C4:2 E4:2 D4:4 E4 E4 D4 C4:3 C4 E4 G4 G4 F4:3 E4 F4 G4 E4:2 C4:2 D4:2 C4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "saints"
+ },
+ "jingle.level.json": {
+  "name": "jingle",
+  "displayName": "song.jingle",
+  "kind": "song",
+  "course": "c2",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 112,
+     "right": "E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4 F4 F4 F4:1.5 F4:.5 F4 E4 E4 E4:.5 E4:.5 E4 D4 D4 E4 D4:2 G4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "jingle"
+ },
+ "scale.level.json": {
+  "name": "scale",
+  "displayName": "song.scale",
+  "kind": "drill",
+  "course": "c3",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 84,
+     "right": "C4 D4 E4 F4 G4 A4 B4 C5:2 C5 B4 A4 G4 F4 E4 D4 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4",
+     "fingers": "1 2 3 1 2 3 4 5 5 4 3 2 1 3 2 1"
+    },
+    "tips": {
+     "0": "tip.scale0",
+     "3": "tip.scale"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain"
+ },
+ "lullaby.level.json": {
+  "name": "lullaby",
+  "displayName": "song.lullaby",
+  "kind": "song",
+  "course": "c3",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 84,
+     "right": "E4 E4 G4:3 E4 E4 G4:3 E4 G4 C5:2 B4:2 A4:2 A4 G4 D4 E4 F4:2 D4:2 D4 E4 F4:3 D4 F4 B4 A4 G4:2 B4:2 C5:4",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "lullaby"
+ },
+ "minuet.level.json": {
+  "name": "minuet",
+  "displayName": "song.minuet",
+  "kind": "song",
+  "course": "c3",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 96,
+     "right": "D5 G4:.5 A4:.5 B4:.5 C5:.5 D5 G4 G4 E5 C5:.5 D5:.5 E5:.5 F#5:.5 G5 G4 G4 C5 D5:.5 C5:.5 B4:.5 A4:.5 B4 C5:.5 B4:.5 A4:.5 G4:.5 F#4 G4:.5 A4:.5 B4:.5 G4:.5 A4:3",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "minuet"
+ },
+ "mozart40.level.json": {
+  "name": "mozart40",
+  "displayName": "song.mozart40",
+  "kind": "song",
+  "course": "c3",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 104,
+     "right": "R:3 Eb5:.5 D5:.5 D5 Eb5:.5 D5:.5 D5 Eb5:.5 D5:.5 D5 Bb5 R:1 Bb5:.5 A5:.5 G5 G5:.5 F5:.5 Eb5 Eb5:.5 D5:.5 C5:2 R:1 D5:.5 C5:.5 C5 D5:.5 C5:.5 C5 D5:.5 C5:.5 C5 A5 R:1 A5:.5 G5:.5 F#5 F#5:.5 Eb5:.5 D5 D5:.5 C5:.5 Bb4:3",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "mozart40"
+ },
+ "elise.level.json": {
+  "name": "elise",
+  "displayName": "song.elise",
+  "kind": "song",
+  "course": "c3",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 80,
+     "right": "R:2 E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 G#4:.5 B4:.5 C5:1.5 E4:.5 E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1.5 C4:.5 E4:.5 A4:.5 B4:1.5 E4:.5 C5:.5 B4:.5 A4:2",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "elise"
+ },
+ "prelude_c.level.json": {
+  "name": "prelude_c",
+  "displayName": "song.prelude_c",
+  "kind": "drill",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 72,
+     "right": "C4:.5 E4:.5 G4:.5 C5:.5 E5:.5 G4:.5 C5:.5 E5:.5 C4:.5 E4:.5 G4:.5 C5:.5 E5:.5 G4:.5 C5:.5 E5:.5 C4:.5 D4:.5 A4:.5 D5:.5 F5:.5 A4:.5 D5:.5 F5:.5 C4:.5 D4:.5 A4:.5 D5:.5 F5:.5 A4:.5 D5:.5 F5:.5 B3:.5 D4:.5 G4:.5 D5:.5 F5:.5 G4:.5 D5:.5 F5:.5 B3:.5 D4:.5 G4:.5 D5:.5 F5:.5 G4:.5 D5:.5 F5:.5 C4:.5 E4:.5 G4:.5 C5:.5 E5:.5 G4:.5 C5:.5 E5:.5 C4:.5 E4:.5 G4:.5 C5:.5 E5:.5 G4:.5 C5:.5 E5:.5",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    },
+    "tips": {
+     "0": "tip.prelude_c"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null
+ },
+ "canon.level.json": {
+  "name": "canon",
+  "displayName": "song.canon",
+  "kind": "song",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 72,
+     "right": "E5:2 D5:2 C5:2 B4:2 A4:2 G4:2 A4:2 B4:2 C5:2 B4:2 A4:2 G4:2 F4:2 E4:2 F4:2 D4:2 C4 E4 G4 F4 E4 C4 E4 D4 C4 A3 C4 G4 F4 A4 G4 F4 E4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "canon"
+ },
+ "greensleeves.level.json": {
+  "name": "greensleeves",
+  "displayName": "song.greensleeves",
+  "kind": "song",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 100,
+     "right": "R:2 A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:2 A4 A4:1.5 G#4:.5 A4 B4:2 G#4 E4:2 A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:1.5 B4:.5 A4 G#4:1.5 F#4:.5 G#4 A4:3",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "greensleeves"
+ },
+ "nachtmusik.level.json": {
+  "name": "nachtmusik",
+  "displayName": "song.nachtmusik",
+  "kind": "song",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 92,
+     "right": "G4 R:.5 D4:.5 G4 R:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5 R:1 C5 R:.5 A4:.5 C5 R:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "nachtmusik"
+ },
+ "spring.level.json": {
+  "name": "spring",
+  "displayName": "song.spring",
+  "kind": "song",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 96,
+     "right": "R:3 C5 E5 E5 E5 D5:.5 C5:.5 G5:3 G5:.5 F5:.5 E5 E5 E5 D5:.5 C5:.5 G5:3 G5:.5 F5:.5 E5 F5 G5 F5 E5:2 D5:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "spring"
+ },
+ "turkish.level.json": {
+  "name": "turkish",
+  "displayName": "song.turkish",
+  "kind": "song",
+  "course": "c4",
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 60,
+     "right": "B4:.5 A4:.5 G#4:.5 A4:.5 C5:2 D5:.5 C5:.5 B4:.5 C5:.5 E5:2 F5:.5 E5:.5 D#5:.5 E5:.5 B5:.5 A5:.5 G#5:.5 A5:.5 B5:.5 A5:.5 G#5:.5 A5:.5 C6:2",
+     "rightClef": "GClef",
+     "timeSignature": "2/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "turkish"
+ },
+ "row_boat.level.json": {
+  "name": "row_boat",
+  "displayName": "song.row_boat",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 92,
+     "right": "C4:1.5 C4:1.5 C4 D4:.5 E4:1.5 E4 D4:.5 E4 F4:.5 G4:3 C5:.5 C5:.5 C5:.5 G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 C4:.5 C4:.5 C4:.5 G4 F4:.5 E4 D4:.5 C4:3",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "row_boat"
+ },
+ "yankee.level.json": {
+  "name": "yankee",
+  "displayName": "song.yankee",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 112,
+     "right": "C4 C4 D4 E4 C4 E4 D4 G3 C4 C4 D4 E4 C4:2 B3:2 C4 C4 D4 E4 F4 E4 D4 C4 B3 G3 A3 B3 C4:2 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "yankee"
+ },
+ "macdonald.level.json": {
+  "name": "macdonald",
+  "displayName": "song.macdonald",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 108,
+     "right": "C4 C4 C4 G3 A3 A3 G3:2 E4 E4 D4 D4 C4:3 G3 C4 C4 C4 G3 A3 A3 G3:2 E4 E4 D4 D4 C4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "macdonald"
+ },
+ "old_man.level.json": {
+  "name": "old_man",
+  "displayName": "song.old_man",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 104,
+     "right": "G4 E4 G4:2 G4 E4 G4:2 A4 G4 F4 E4 D4 E4 F4:2 E4 F4 G4 C4 C4 C4:.5 C4:.5 C4 D4 E4 F4 G4:2 G4 D4 D4 F4 E4 D4 C4:2",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "old_man"
+ },
+ "susanna.level.json": {
+  "name": "susanna",
+  "displayName": "song.susanna",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 104,
+     "right": "R:3 C4:.5 D4:.5 E4 G4 G4:1.5 A4:.5 G4 E4 C4:1.5 D4:.5 E4 E4 D4 C4 D4:3 C4:.5 D4:.5 E4 G4 G4:1.5 A4:.5 G4 E4 C4:1.5 D4:.5 E4 E4 D4 D4 C4:4",
+     "rightClef": "GClef",
+     "timeSignature": "4/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "songId": "susanna"
+ },
+ "amazing.level.json": {
+  "name": "amazing",
+  "displayName": "song.amazing",
+  "kind": "song",
+  "course": null,
+  "uiType": "treble_clef",
+  "scaleFactor": 1,
+  "stages": [
+   {
+    "type": "note_sequence",
+    "instruction": "play.step",
+    "recapType": "regular",
+    "melodies": {
+     "bpm": 84,
+     "right": "R:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 C4:2 A3 G3:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 G4:3 G4:2 E4 G4:2 E4:.5 G4:.5 E4:2 D4 C4:2 A3 G3:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 C4:3",
+     "rightClef": "GClef",
+     "timeSignature": "3/4"
+    }
+   }
+  ],
+  "acum_id": "PublicDomain",
+  "hand": null,
+  "songId": "amazing"
+ }
+}
