@@ -1,0 +1,759 @@
+{
+  "type": 1,
+  "ticks_per_beat": 480,
+  "duration_seconds": 19.2,
+  "tracks": [
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 3,
+          "absolute_tick": 0
+        },
+        {
+          "type": "set_tempo",
+          "tempo": 600000,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 0
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 5,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 480,
+          "note": 71,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 480
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 71,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 720
+        },
+        {
+          "type": "note_on",
+          "time": 3600,
+          "note": 73,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 4320
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 73,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 4560
+        },
+        {
+          "type": "note_on",
+          "time": 3600,
+          "note": 71,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 8160
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 71,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 8400
+        },
+        {
+          "type": "note_on",
+          "time": 1440,
+          "note": 71,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 9840
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 71,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 9960
+        },
+        {
+          "type": "note_on",
+          "time": 2280,
+          "note": 74,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 12240
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 74,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 12360
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 73,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 12480
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 73,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 12600
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 71,
+          "velocity": 72,
+          "channel": 5,
+          "absolute_tick": 12720
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 71,
+          "velocity": 64,
+          "channel": 5,
+          "absolute_tick": 12840
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 12840
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 7,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 960,
+          "note": 68,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 960
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 68,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 1200
+        },
+        {
+          "type": "note_on",
+          "time": 240,
+          "note": 65,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 1440
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 65,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 1680
+        },
+        {
+          "type": "note_on",
+          "time": 3120,
+          "note": 69,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 4800
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 69,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 5040
+        },
+        {
+          "type": "note_on",
+          "time": 240,
+          "note": 66,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 5280
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 66,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 5520
+        },
+        {
+          "type": "note_on",
+          "time": 3120,
+          "note": 68,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 8640
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 68,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 8880
+        },
+        {
+          "type": "note_on",
+          "time": 240,
+          "note": 65,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 9120
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 65,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 9360
+        },
+        {
+          "type": "note_on",
+          "time": 720,
+          "note": 69,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 10080
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 69,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 10200
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 68,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 10320
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 68,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 10440
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 66,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 10560
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 66,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 10920
+        },
+        {
+          "type": "note_on",
+          "time": 600,
+          "note": 66,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 11520
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 66,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 11760
+        },
+        {
+          "type": "note_on",
+          "time": 1200,
+          "note": 69,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 12960
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 69,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 13080
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 68,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 13200
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 68,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 13320
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 66,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 13440
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 66,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 13560
+        },
+        {
+          "type": "note_on",
+          "time": 840,
+          "note": 66,
+          "velocity": 72,
+          "channel": 7,
+          "absolute_tick": 14400
+        },
+        {
+          "type": "note_off",
+          "time": 960,
+          "note": 66,
+          "velocity": 64,
+          "channel": 7,
+          "absolute_tick": 15360
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 15360
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 10,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 240
+        },
+        {
+          "type": "note_on",
+          "time": 1920,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 2160
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 2280
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 62,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 2400
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 62,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 2520
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 2640
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 2760
+        },
+        {
+          "type": "note_on",
+          "time": 600,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 3360
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 3720
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 3840
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 4080
+        },
+        {
+          "type": "note_on",
+          "time": 1920,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 6000
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 6120
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 62,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 6240
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 62,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 6360
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 6480
+        },
+        {
+          "type": "note_off",
+          "time": 120,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 6600
+        },
+        {
+          "type": "note_on",
+          "time": 600,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 7200
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 7560
+        },
+        {
+          "type": "note_on",
+          "time": 120,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 7680
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 7920
+        },
+        {
+          "type": "note_on",
+          "time": 3120,
+          "note": 65,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 11040
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 65,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 11400
+        },
+        {
+          "type": "note_on",
+          "time": 2520,
+          "note": 61,
+          "velocity": 72,
+          "channel": 10,
+          "absolute_tick": 13920
+        },
+        {
+          "type": "note_off",
+          "time": 240,
+          "note": 61,
+          "velocity": 64,
+          "channel": 10,
+          "absolute_tick": 14160
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 14160
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 12,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 2880,
+          "note": 60,
+          "velocity": 72,
+          "channel": 12,
+          "absolute_tick": 2880
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 60,
+          "velocity": 64,
+          "channel": 12,
+          "absolute_tick": 3240
+        },
+        {
+          "type": "note_on",
+          "time": 3480,
+          "note": 60,
+          "velocity": 72,
+          "channel": 12,
+          "absolute_tick": 6720
+        },
+        {
+          "type": "note_off",
+          "time": 360,
+          "note": 60,
+          "velocity": 64,
+          "channel": 12,
+          "absolute_tick": 7080
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 7080
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 27,
+          "channel": 14,
+          "absolute_tick": 0
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 0
+        }
+      ]
+    },
+    {
+      "name": "Electric Guitar",
+      "events": [
+        {
+          "type": "track_name",
+          "name": "Electric Guitar",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "program_change",
+          "time": 0,
+          "program": 0,
+          "channel": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "end_of_track",
+          "time": 0,
+          "absolute_tick": 0
+        }
+      ]
+    }
+  ]
+}

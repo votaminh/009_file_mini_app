@@ -1,0 +1,293 @@
+{
+  "type": 1,
+  "ticks_per_beat": 480,
+  "duration_seconds": 5333.336,
+  "tracks": [
+    {
+      "name": "",
+      "events": [
+        {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "key_signature",
+          "key": "C",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "smpte_offset",
+          "frame_rate": 25,
+          "hours": 1,
+          "minutes": 0,
+          "seconds": 0,
+          "frames": 0,
+          "sub_frames": 0,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "set_tempo",
+          "tempo": 666667,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "end_of_track",
+          "time": 3840000,
+          "absolute_tick": 3840000
+        }
+      ]
+    },
+    {
+      "name": "Inst 1",
+      "events": [
+        {
+          "type": "channel_prefix",
+          "channel": 13,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "track_name",
+          "name": "Inst 1",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "instrument_name",
+          "name": "Reverse Engineering",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 60,
+          "velocity": 80,
+          "channel": 13,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_off",
+          "time": 960,
+          "note": 60,
+          "velocity": 64,
+          "channel": 13,
+          "absolute_tick": 960
+        },
+        {
+          "type": "note_on",
+          "time": 960,
+          "note": 61,
+          "velocity": 80,
+          "channel": 13,
+          "absolute_tick": 1920
+        },
+        {
+          "type": "note_off",
+          "time": 960,
+          "note": 61,
+          "velocity": 64,
+          "channel": 13,
+          "absolute_tick": 2880
+        },
+        {
+          "type": "end_of_track",
+          "time": 4800,
+          "absolute_tick": 7680
+        }
+      ]
+    },
+    {
+      "name": "Inst 2",
+      "events": [
+        {
+          "type": "channel_prefix",
+          "channel": 15,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "track_name",
+          "name": "Inst 2",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "instrument_name",
+          "name": "Distant Air",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 65,
+          "velocity": 80,
+          "channel": 15,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_off",
+          "time": 720,
+          "note": 65,
+          "velocity": 64,
+          "channel": 15,
+          "absolute_tick": 720
+        },
+        {
+          "type": "note_on",
+          "time": 1200,
+          "note": 66,
+          "velocity": 80,
+          "channel": 15,
+          "absolute_tick": 1920
+        },
+        {
+          "type": "note_off",
+          "time": 720,
+          "note": 66,
+          "velocity": 64,
+          "channel": 15,
+          "absolute_tick": 2640
+        },
+        {
+          "type": "end_of_track",
+          "time": 5040,
+          "absolute_tick": 7680
+        }
+      ]
+    },
+    {
+      "name": "Inst 3",
+      "events": [
+        {
+          "type": "channel_prefix",
+          "channel": 0,
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "track_name",
+          "name": "Inst 3",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "instrument_name",
+          "name": "Steinway Grand Piano",
+          "time": 0,
+          "absolute_tick": 0
+        },
+        {
+          "type": "note_on",
+          "time": 3840,
+          "note": 65,
+          "velocity": 80,
+          "channel": 0,
+          "absolute_tick": 3840
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 65,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 4320
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 64,
+          "velocity": 80,
+          "channel": 0,
+          "absolute_tick": 4320
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 64,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 4800
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 63,
+          "velocity": 80,
+          "channel": 0,
+          "absolute_tick": 4800
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 63,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 5280
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 62,
+          "velocity": 72,
+          "channel": 0,
+          "absolute_tick": 5280
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 62,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 5760
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 61,
+          "velocity": 72,
+          "channel": 0,
+          "absolute_tick": 5760
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 61,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 6240
+        },
+        {
+          "type": "note_on",
+          "time": 0,
+          "note": 60,
+          "velocity": 72,
+          "channel": 0,
+          "absolute_tick": 6240
+        },
+        {
+          "type": "note_off",
+          "time": 480,
+          "note": 60,
+          "velocity": 64,
+          "channel": 0,
+          "absolute_tick": 6720
+        },
+        {
+          "type": "end_of_track",
+          "time": 960,
+          "absolute_tick": 7680
+        }
+      ]
+    }
+  ]
+}

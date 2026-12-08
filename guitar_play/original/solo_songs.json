@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "file_name": "greensleeves",
+    "display_name": "Traditional - Greensleeves",
+    "locked": 0,
+    "learned": 0
+  },
+  {
+    "id": 2,
+    "file_name": "caravan",
+    "display_name": "Traditional - Caravan",
+    "locked": 0,
+    "learned": 0
+  },
+  {
+    "id": 3,
+    "file_name": "la_bamba",
+    "display_name": "La Bamba",
+    "locked": 1,
+    "learned": 0
+  },
+  {
+    "id": 4,
+    "file_name": "fur_elise",
+    "display_name": "Beethoven - Fur Elise",
+    "locked": 1,
+    "learned": 0
+  },
+  {
+    "id": 13,
+    "file_name": "tico_tico",
+    "display_name": "Traditional - Tico Tico",
+    "locked": 1,
+    "learned": 0
+  },
+  {
+    "id": 14,
+    "file_name": "waltz",
+    "display_name": "Flea Waltz",
+    "locked": 1,
+    "learned": 0
+  },
+  {
+    "id": 15,
+    "file_name": "cucaracha",
+    "display_name": "La Cucaracha",
+    "locked": 1,
+    "learned": 0
+  },
+  {
+    "id": 16,
+    "file_name": "joplin",
+    "display_name": "Scott Joplin - The Entertainer",
+    "locked": 1,
+    "learned": 0
+  }
+]
