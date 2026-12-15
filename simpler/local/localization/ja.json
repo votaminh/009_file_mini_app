@@ -1,0 +1,1302 @@
+{
+  "Common": {
+    "Yes": "はい",
+    "No": "いいえ",
+    "Ok": "OK",
+    "Confirm": "確定",
+    "CorrectPlateText": "正解",
+    "WrongPlateCommonText": "間違い",
+    "GoodJob": "お疲れさま！",
+    "Ideal": "やった！",
+    "RightPlateText": "正解",
+    "NextButton": "次へ",
+    "ContinueButton": "続ける",
+    "Close": "閉じる",
+    "InternetError": "サーバーに接続できません。しばらくしてからもう一度お試しください",
+    "GooglePlayUnavailable": "Google Play を利用できません。ストアが有効になっていることを確認し、もう一度お試しください。",
+    "GeneralError": "問題が発生しました…後ほど\nもう一度お試しください。",
+    "PaymentError": "支払いが正常に行われませんでした。\n後ほど再試行してください。",
+    "TrueButtonTitle": "正しい",
+    "FalseButtonTitle": "間違い",
+    "Try": "試す",
+    "Great": "いいね！",
+    "Begin": "はじめる",
+    "Repeate": "再試行",
+    "Skip": "スキップ",
+    "Lesson": "レッスン",
+    "Understand": "了解",
+    "Congratulations": "おめでとうございます！",
+    "Save": "保存",
+    "RuleNumber": "文法{number}",
+    "NotNow": "後で",
+    "Check": "チェック",
+    "Cancel": "キャンセル",
+    "Registration": "登録",
+    "RestorePurchases": "購入の復元",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "開く",
+    "You": "あなた",
+    "Percent": "{value}%",
+    "GetPremium": "Premiumを購入",
+    "TermsOfService": "利用規約",
+    "PrivacyPolicy": "プライバシーポリシー",
+    "ContinueWithPremium": "プレミアムで続行する",
+    "Learn": "学ぶ",
+    "ChangesSaved": "変更を保存しました",
+    "UserNamePlaceholder": "ユーザー名",
+    "RetryAfterMinutes": {
+      "other": "{minutes}分後にもう一度お試しください"
+    }
+  },
+  "StoryTask": {
+    "Title": "読んで問いに答えましょう"
+  },
+  "LiveActivity": {
+    "Title": "タスクを完了させよう！",
+    "FinishTitle": "アプリに戻って連続記録を更新しよう！",
+    "ContinueLesson": "続ける"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> または <b>{word2}</b>",
+    "FinishIdeal": "全問正解です！",
+    "FinishTitle0": "全問正解まであと少しでした！",
+    "FinishTitle1": "文法は意外と簡単です！",
+    "FinishTitle2": "内容をよく理解できています！",
+    "FinishTitle3": "難しい課題ですが、頑張りました。",
+    "FinishTitle4": "文法の知識がまた増えましたね！",
+    "FinishTitle5": "ちょっと簡単過ぎたようですね！",
+    "FinishSubtitle0": "頑張りました！",
+    "FinishSubtitle1": "その調子です！",
+    "FinishSubtitle2": "すごい！",
+    "FinishSubtitle3": "順調です！"
+  },
+  "Level": {
+    "Title": "レベルを選択",
+    "Description": {
+      "zero": "{value2}のうち{value1}のレッスンを完了",
+      "one": "{value2}のうち{value1}のレッスンを完了",
+      "few": "{value2}のうち{value1}のレッスンを完了",
+      "other": "{value2}のうち{value1}のレッスンを完了"
+    },
+    "Completed": "学習済み: 100%",
+    "Number": "レベル{number}",
+    "Select": "はじめる",
+    "InvocationStart": "最初のレッスンをはじめる",
+    "InvocationFinish": "レッスンを終了しよう",
+    "InvocationContinue": "レッスンをはじめる"
+  },
+  "Report": {
+    "IncorrectSound": "音声が正しくない",
+    "IncorrectTranslation": "訳が正しくない",
+    "AnswerWasCorrect": "私の解答は正しい",
+    "Send": "バグを報告",
+    "ReportSent": "バグの報告が送信されました",
+    "Comment": "コメント"
+  },
+  "Training": {
+    "RepeatWords": "単語の復習をする",
+    "DisableAudio": {
+      "Title": "音声を使用するレッスンが\n無効になります",
+      "SubTitle": "有効にすることで英会話での理解力を\nより早く向上させられます",
+      "Enable": "音声レッスンを有効にする",
+      "Disable": "音声レッスンは無効のまま続行する"
+    }
+  },
+  "SuperDay": {
+    "Title": "特別な日",
+    "Description": "おめでとう！新しい単語を覚えて、単語の復習をして、新しい文法を学んで、練習もしました。",
+    "GetStickers": "Telegramのステッカーを手に入れる",
+    "Days": {
+      "zero": "{value} 日間",
+      "one": "{value} 日",
+      "few": "{value} 日間",
+      "other": "{value} 日間"
+    },
+    "ForWeek": "今週",
+    "AtAll": "合計"
+  },
+  "TrainingDashBoard": {
+    "Title": "スキルを磨く",
+    "LockTrainingDescription": "最初のレッスンを完了すると、演習レッスンがアンロックされます",
+    "LockSubTitle": "現在は受講できません",
+    "ReturnToStudy": "レッスンに戻る",
+    "YourCollectionTitle": "コレクション",
+    "WordsCount": {
+      "zero": "語",
+      "one": "語",
+      "few": "語",
+      "other": "語"
+    },
+    "RulesCount": {
+      "zero": "個の文法",
+      "one": "個の文法",
+      "few": "個の文法",
+      "other": "個の文法"
+    },
+    "TrainingDialog": {
+      "Title": "モードを選択",
+      "SimpleModeTitle": "シンプル",
+      "WordsTraining": {
+        "AdvancedModeTitle": "上級",
+        "AdvancedModeSubTitle": "テストと間違い直し"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "復習すべき単語が{amount}個残っています",
+      "Button": "{amount}個の単語を復習する"
+    }
+  },
+  "Goal": {
+    "Days": {
+      "one": "日連続",
+      "few": "日連続",
+      "many": "日連続",
+      "other": "日連続"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "今日"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "一般知識のチェック"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "現在",
+        "PopUpTrial": {
+          "Title": "ちょっと待って…",
+          "SubTitle": "<b>14日間無料</b>ではじめられます",
+          "ButtonTitle": "お試しを開始する",
+          "Info": "無料の14日間終了後は年払い{price}です"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "プレミアム機能にアクセス",
+    "Profitable": "お得",
+    "NoSubscription": "定期購入なし",
+    "PerMonthJust": "{amount}/月",
+    "PerYear": "/年",
+    "PerMonth": "/月",
+    "PerForever": "/の１回払い切り",
+    "Title": "各レッスンの実践的な演習で、\n学習速度は３倍に！",
+    "TitleDetective": "心躍る探偵物語で5,000語の単語を覚えて、語彙力を向上させましょう。",
+    "TitleChest": "語彙の力をパワーアップ。1カ月で最大600語を学びます",
+    "TitleTraining": "新しい演習と単語で勉強を続けましょう",
+    "TitleDialog": "英会話に没頭しましょう。日常会話から疑似的な対話を体験",
+    "TitleCheckpoint": "英語の知識をチェックして学習の進捗状況を確認",
+    "Hot": "特別価格"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "あなた",
+      "RightColumnHeader": "プレミアムの学習者"
+    },
+    "SaleScreen": {
+      "Title": "プレミアムプランで\n英語の習得をスピードアップ",
+      "Monthly": "月額",
+      "Yearly": "年額",
+      "Forever": "１回払いきり",
+      "PerMonth": "{price} / 月",
+      "FooterTitle": "より効率的に より楽しく より実践的に",
+      "ButtonTitle": "プレミアムを手に入れる",
+      "Benefits": "お得",
+      "TotalPrice": "12カ月 * {price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "あなたの学習時間",
+    "HeaderTime": {
+      "one": "{time} 分",
+      "few": "{time} 分",
+      "many": "{time} 分",
+      "other": "{time} 分"
+    },
+    "SubTitleV1": "あなたが習得に{secondTime}分かかる課題をプレミアムプランのユーザーは{firstTime}分で達成しています",
+    "SubTitleV2": "プレミアムの学習者はたった{firstTime}分であなたと同じだけの成果をあげています({secondTime}分速い)",
+    "SubTitleV3": "プレミアムプランの学習者は2倍楽しく学び\n2倍の速さで同じだけの成果をあげています",
+    "ButtonTitle": "効率的に学ぶ",
+    "YourProgress": "あなたの成果",
+    "ProgressWithPremiumV1": "プレミアム\nでの成果",
+    "FooterTitleV1": "時間を有効利用しよう！",
+    "ToStayButton": "そのまま",
+    "FooterTitleV2": "みんなと一緒なら頑張れる！",
+    "Progress": "成果",
+    "ProgressWithPremiumV2": "プレミアムの学習者",
+    "ProgressWithPremiumV3": "プレミアムの学習者",
+    "FooterTitleV3": "隠れた可能性を解き放ちましょう"
+  },
+  "CloseApp": {
+    "Title": "もうやめちゃう？",
+    "CancelButton": "もう少し練習する",
+    "ConfirmButton": "終了"
+  },
+  "FirstTest": {
+    "CardHeader": "これで正しいですか"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "アプリをより多くの人に知ってもらうため、評価にご協力ください"
+    },
+    "V1": {
+      "title": "Simplerをお楽しみですか？",
+      "bad": "より良いアプリ開発のためにレビューにご協力ください",
+      "good": "素敵な回答ありがとうございます！{store}でレビューを投稿してもっと皆に広めましょう"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "サーバーに接続中…RocketCoinがありません",
+    "Failure": "サーバーに接続できません…RocketCoinは追加されませんでした"
+  },
+  "RatingPosition": {
+    "PositionUp": "昇格しました！",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "で続ける",
+    "OpenOpportunities": "全機能にアクセス",
+    "SalePurchase": {
+      "Hint": "１２カ月プランの場合"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "特別割引",
+      "ForeNewUsers": "新規ユーザー限定",
+      "GetOffer": "割引を受ける",
+      "PerMonth": "/ 月"
+    },
+    "ThemeSale": {
+      "Default": "やる気満々なユーザーへ特別割引",
+      "Halloween": "英語学習を恐れぬあなたに特別割引をご用意しました",
+      "Columbus": "視野を広げ特別価格で英語を学びましょう",
+      "NewYear": "新しいスタートを切りましょう！割引価格で英語学習",
+      "ValentinesDay": "英語に恋しよう！この割引がお助けします",
+      "LunarNewYear": "願いを叶えましょう！この割引が後押しします",
+      "StPatricDay": "英語を学ぼう…アイルランド人のように楽しく",
+      "EarthHour": "電力消費を抑えつつ特別割引で出費も抑えよう",
+      "SpaceDay": "英語…それは最後のフロンティア！この特割で克服しよう",
+      "AprilFools": "この機会に割引特典を活用しよう",
+      "ChildrenDay": "子どもの内に学ぶのは良い事ですがあなたにはSimplerの割引があります",
+      "LanguageDay": "特別割引を欧州言語の日のためにご用意しました",
+      "BlackDay": "英語コースを特別価格ではじめましょう",
+      "WomenDay": "喜びをお届けするにあたり、割引特典もご用意しました！Simplerで英語の達人になりましょう",
+      "SpringSale": "新しい季節は新しい可能性をもたらします。英語コースの春の特別割引で、可能性を解き放ちましょう！",
+      "LaborDay": "仕事から少し離れて自分に投資しませんか？英語学習コースのレイバー・デー割引を活用しましょう。",
+      "SummerSale": "夏割のシーズン到来です！この機会に、Simplerで英語を向上させましょう。",
+      "SolsticeDay": "１年で１番長い１日は、Simplerのステキな割引でお祝いしましょう！",
+      "ChocolateDay": "チョコレートの日を一緒にお祝いましょう！英語コースの割引をぜひ活用ください。",
+      "FriendsDay": "友情は英語と同じように私たちを１つにします！特別割引特典でフレンドシップ・デーをお祝いましょう。",
+      "CatsDay": "Premiumプランのもふもふ割引を活用するニャ！ネコの日のために特別にご用意しました。",
+      "HarvestDay": "収穫祭の日の特別割引を活用して、実りある知識をたっぷり収穫しましょう！",
+      "SchoolDay": "勉強し直すことに遅すぎることなどありません。この特別割引を活用してPremiumプランにアクセスしましょう！",
+      "FallSale": "木の葉が色づくと、特別割引価格が赤く色づきます！この機械に勉強の秋を満喫しましょう。",
+      "CyberMonday": "テクノロジーは生活を向上させますが、このサイバー・マンデーで向上するのは英語のスキルかもしれません。特別割引をぜひご活用ください！",
+      "WinterSale": "寒さなんかに負けていられません。英語コースの熱い冬の割引で、懐も心も暖めましょう！",
+      "StarsFestival": "英語の旅もキラキラと先行きが明るくなりそうです。七夕祭りの特別割引をお届けします！",
+      "StarWarsDay": "割引と共にあらんことを！"
+    },
+    "Banner": {
+      "Title": "特典は活用しませんか？",
+      "SubTitle": "本セールは間もなく終了します。今のうちに\n{value}%の割引特典を受けましょう。",
+      "PriceTitle": "<t>{fakePrice}</t> {price} / 月"
+    },
+    "NewSale": {
+      "TitleV1": "大幅割引のチャンスを活用して\n英語学習を始めましょう",
+      "TitleV2": "プレミアム機能の\nロック解除",
+      "EndSale": "🔥 特典の有効期限切れまで {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/月",
+      "PriceTitleAbout": "１２カ月プランの場合",
+      "ButtonLabel": "80%オフをゲット！"
+    },
+    "SuccessfulPurchase": {
+      "Title": "Simplerクラブへようこそ",
+      "Subtitle": "毎日練習して、語学力をすばやく向上させましょう",
+      "Button": "学習を続ける"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "{store}でいつでも解約できます"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "5000以上の文法練習問題",
+        "SecondReason": "伝説の探偵物語",
+        "ThirdReason": "リーディングとリスニングの練習",
+        "FourthReason": "単語のセット数2倍",
+        "FifthReason": "復習は無制限",
+        "SixthReason": "定期的な進捗チェック"
+      },
+      "V11Title": "プレミアム機能のロック解除",
+      "FirstPurchaseTitle": "1回買い切り",
+      "SecondPurchaseTitle": "月額",
+      "PerMonth": "1カ月あたり",
+      "V11ThirdPurchaseTitle": "12カ月",
+      "HotSale": "特別価格",
+      "V11Label": "特別割引"
+    },
+    "DemoPopup": {
+      "Title": "「練習」にアクセスするには\nプレミアムを有効化しましょう",
+      "Subtitle": "「練習」を活用すると言語の習得スピードが4倍に加速させられます",
+      "StopPractice": "練習を終了",
+      "DialogTitle": "「対話」にアクセスするために\nプレミアムを有効化しましょう",
+      "DialogSubtitle": "「対話」は実践的な会話の練習になります",
+      "StopDialog": "対話を終了",
+      "CheckpointTitle": "チェックポイントにアクセスするために\nプレミアムを有効化しましょう",
+      "CheckpointSubtitle": "チェックポイントは何を学び、何を学ぶ必要があるかを把握するのに役立ちます",
+      "StopCheckpoint": "チェックポイントを終了",
+      "DetectiveTitle": "目撃者に質問するために プレミアムを有効化しましょう",
+      "DetectiveSubtitle": "本格的な練習をして、リスニング力を鍛え、新しい単語を学びましょう",
+      "StopDetective": "捜査をやめる"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "Premiumの支払いにあたり、次の文書に記載された支払いと自動更新の条件に同意します： ",
+      "Offer": "申込条件",
+      "Button": "条件に同意する"
+    },
+    "EmailVerification": {
+      "Title": "レシートを送るため、emailアドレスを入力してください",
+      "FieldHint": "Email",
+      "Confirm": "条件に同意して支払う"
+    },
+    "Beeline": {
+      "HasBeelineButton": "すでにPremiumを利用中",
+      "GetPremiumButton": "Premiumを利用したい",
+      "ActivationTitle": "Premiumアクセスの\n有効化",
+      "EnterPhone": "電話番号を入力してください",
+      "PremiumNotAllowed": "申し訳ありません。この電話番号ではPremiumを利用できません。有効にするには、お使いの電話で*282#をダイヤルしてください。",
+      "EnterCode": "SMSのコードを入力してください",
+      "ResenedCode": "{value}秒後に再送信",
+      "GetNewCode": "新しいコードを取得",
+      "WrongCode": "コードが正しくありません。もう一度お試しください",
+      "Continue": "次へ",
+      "CheckAgain": "もう一度確認",
+      "ViewRates": "料金プランを見る",
+      "ServerNotResponce": "サーバーが応答していません。もう一度、またはしばらくしてからお試しください。",
+      "Repeate": "再試行"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "もう１つ…",
+        "SubTitle": "サブスクリプションを好まない方のために\nギフトを用意しました",
+        "NoThanks": "いいえ、いりません"
+      },
+      "SaleScreen": {
+        "Title": "千載一遇のチャンス",
+        "SaleTitle": "{amount}% 割引",
+        "SubTitleV1": "今回の特典を逃すと同じ特典は\n二度と表示されません",
+        "SubTitleV2": "サブスクリプションを好まない方のために\nギフトを用意しました",
+        "SubscriptionAbout": "サブスクリプションなし。全機能に無期限アクセス。",
+        "ButtonTitle": "サブスクなしでPremiumプランを購入"
+      }
+    },
+    "Status": {
+      "Lifetime": "Premiumを無期限で利用",
+      "Active": "Premiumが有効になりました",
+      "Gift": "Premiumのギフト",
+      "Limited": "制限付きバージョン",
+      "PurchaseInformation": "購入情報",
+      "Status": "ステータス",
+      "PurchasedThrough": "購入元",
+      "PurchaseDate": "購入日",
+      "CancelSubscriptionHint": "サブスクリプションは、登録に利用したサービスで解約できます",
+      "NoPurchasesFound": "このアカウントでの購入が見つかりませんでした"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "新しい単語の宝箱を開けよう！",
+      "Subtitle": "新しい単語は毎日登場します。ノートで確認しましょう。"
+    },
+    "Detective": {
+      "Title": "ハラハラドキドキの捜査をしながら新しい単語を発見！",
+      "Subtitle": "ワンタップで単語を翻訳"
+    },
+    "Rating": {
+      "Title": "他のユーザーと競い合ってみよう！"
+    },
+    "Goal": {
+      "Days": {
+        "one": "日連続",
+        "few": "日連続",
+        "many": "日連続",
+        "other": "日連続"
+      },
+      "Title": "気をつけて！明日練習を怠ると記録に穴が空いてしまいますよ。",
+      "IdealWeekTitle": "<b>1週間連続記録おめでとう！</b>\nその調子です。継続すれば結果は\n自ずとついてきます",
+      "ProtectionRestoredTitle": "盾が補充されました",
+      "ProtectionRestoredSubtitle": "連続記録を更新したご褒美として、記録維持の盾を補充しました",
+      "Active": "有効 2/2",
+      "ProtectionTitle": "記録維持の盾",
+      "ProtectionSubtitle": "学習できない日があっても、連続記録を維持できます",
+      "FirstDayTitle": "<b>連続記録</b>では連続で練習をした\n日数を記録します",
+      "Button": "モチベーションを上げる"
+    },
+    "SetMotivation": {
+      "Title": "モチベーションを上げるために\n目標を設定しましょう",
+      "Days": {
+        "three": "連続３日間",
+        "seven": "連続７日間",
+        "fourteen": "連続１４日間",
+        "thirty": "連続３０日間"
+      },
+      "Good": "簡単",
+      "Ideal": "ほどほど",
+      "Difficult": "完ぺき",
+      "Unbelievable": "極み",
+      "GoalDescription": "具体的な目標を設定することはコースを<b>完全制覇</b>する助けとなります。",
+      "GoalDescriptionSelected": {
+        "First": "コースを完了する可能性が<b>２倍</b>になります。楽に達成できますよ！",
+        "Second": "コースを完了する可能性が<b>３倍</b>になります。あなたならきっと達成できます！",
+        "Third": "コースを完了する可能性が<b>５倍</b>になります。心の準備をして挑みましょう！",
+        "Last": "コースを完了する可能性が<b>７倍</b>になります。その決意がきっとゴールに導いてくれるでしょう！"
+      }
+    },
+    "GoodChoice": {
+      "Title": "良い選択ですね！",
+      "Subtitle": "科学的研究とユーザーの皆さまの\n経験によると<b>毎日の学習</b>が\n最良の結果をもたらすとされています"
+    },
+    "Reminder": {
+      "Title": "連続記録の通知は何時が\nよろしいですか？",
+      "Subtitle": "５〜１５分の時間が取れる時間帯がおすすめ",
+      "Morning": "朝",
+      "Afternoon": "昼",
+      "Evening": "夜",
+      "Remind": "通知する時刻は…"
+    },
+    "ThankYouPage": {
+      "Title": "ご回答ありがとうございます",
+      "Subtitle": "毎日学習して<b>連続記録を維持</b>し\n<span>英語を習得</span>しましょう",
+      "FirstStep": "はじめの一歩\nを達成！",
+      "HoldOn": {
+        "three": "３日間\n続けましょう",
+        "seven": "７日間\n続けましょう",
+        "fourteen": "１４日間\n続けましょう",
+        "thirty": "３０日間\n続けましょう"
+      },
+      "Remind": "<b>{time}に</b>レッスンの通知をお届けします"
+    },
+    "AdmittedToTheTeam": {
+      "Title": "チームに参加しました！",
+      "Subtitle": "他のユーザーと競い合えるようになりました"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "単語をもっと追加",
+      "Subtitle": "探偵物語を完了して新しい単語を覚えましょう"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "Simplerを使った学習はどれくらい簡単だと思いますか？",
+      "VeryEasy": "超簡単！私のお気に入り！",
+      "PrettyEasy": "すごく簡単",
+      "INeedMoreTime": "もう少し使ってみないとわからない"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "この演習をするにはPremiumアカウントが必要です",
+      "PracticalExercices": "各レッスンの実践的な演習で、学習<b>速度は３倍</b>に！",
+      "ContinueWithPremiumFinish": "Premiumで続ける"
+    },
+    "DailyGoal": {
+      "Title": "１日の目標",
+      "MinutesShort": "{minutes} 分",
+      "Stats": {
+        "Title": "毎日<b>{value}</b>分の\n積み重ねが習得を\n加速させます",
+        "TimePerDay": "今日学習した時間",
+        "TimePerWeek": "今週学習した時間",
+        "Minutes": {
+          "zero": "{value} 分",
+          "one": "{value} 分",
+          "few": "{value} 分",
+          "other": "{value} 分"
+        },
+        "MinutesYesterday": {
+          "zero": "昨日 {value} 分",
+          "one": "昨日 {value} 分",
+          "few": "昨日 {value} 分",
+          "other": "昨日 {value} 分"
+        },
+        "MinutesLastWeek": {
+          "zero": "先週 {value} 分",
+          "one": "先週 {value} 分",
+          "few": "先週 {value} 分",
+          "other": "先週 {value} 分"
+        },
+        "ChangeGoal": "目標を変更する",
+        "CompletedGoalLabel": "すごい！"
+      },
+      "SetGoal": {
+        "Title": "１日の目標を設定",
+        "MinutesPerDay": "１日あたり{value}分",
+        "EasyLevel": "こつこつ",
+        "MediumLevel": "着実に",
+        "HighLevel": "気合満点",
+        "DifficultLevel": "攻めます",
+        "SpeakingMessage": "アプリに費やす<b>１分１分</b>が\n英語の習得目標の達成へと\nあなたを導きます"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "お友だちとシェアしよう",
+      "Subtitle1": "みんなにもSimplerを知ってもらおう",
+      "Title2": "記録をシェアしましょう",
+      "Subtitle2": "友だちをアッと言わせよう",
+      "Title3": "進捗をシェアしよう",
+      "Subtitle3": "お友だちにお手本を見せよう",
+      "Title4": "成果を実感していますか？",
+      "Subtitle4": "その気持をシェアしよう",
+      "Title5": "勉強を楽しんでいますか？",
+      "Subtitle5": "周りのみんなも巻き込もう",
+      "Title6": "すばらしい結果です！",
+      "Subtitle6": "成果をシェアしましょう",
+      "ShareButton": "シェアする",
+      "ContinueButton": "続ける"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "日連続",
+        "few": "日連続!",
+        "many": "日連続!",
+        "other": "日連続!"
+      },
+      "Title1": "英語力は毎日着実に向上中",
+      "Title2": "英語を\n話せるようになりたい",
+      "Title3": "コツコツ英語力上昇中",
+      "Title4": "ゴールに向かって毎日\n猛進中！"
+    },
+    "SuperDay": {
+      "Title": "Simplerアプリと過ごした\n特別な{number} 日間！",
+      "Subtitle": "新しい単語: {words}"
+    },
+    "Planet": {
+      "Title": "上位の座を獲得したので {planetname}惑星に行ってきます"
+    },
+    "Rating": {
+      "Title2": "上位10位以内に到達!",
+      "Title3": "上位３位以内に入りました!",
+      "Title1": "１位の座を目指します!",
+      "Title4": "トップに立ちました!",
+      "Subtitle": "ぜひ私の英語学習を応援してください"
+    },
+    "Detective": {
+      "Title": "今回私が解決した事件は —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "伝説の探偵物語",
+      "Subtitle": "捜査する事件を選びリーディングとリスニングを向上させましょう",
+      "A2Title": "初心者向け",
+      "B1Title": "チャレンジ",
+      "B2Title": "プロレベル",
+      "C1Title": "難関レベル",
+      "CasesSolved": "解決済の事件 {current}/{total}",
+      "Recomend": "おすすめします！",
+      "ReadNow": "今読んでいます",
+      "StarsAmount": "{earned}/{total}個の星"
+    },
+    "Phrase": {
+      "IntroTitle": "概要",
+      "TrueFalseQuestionTitle": "今のところ何がわかりましたか？",
+      "ExplanationTitle": "もっと詳しく知る",
+      "CheckYourself": "実力テスト"
+    },
+    "Person": {
+      "SuspectStatus": "疑わしい",
+      "InnocentStatus": "無実"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "課題を完了しました！",
+        "SubtitleNeutral": {
+          "zero": "問題を0つ正解しました",
+          "one": "問題を{stars}つ正解しました",
+          "few": "問題を{stars}つ正解しました",
+          "other": "問題を{stars}つ正解しました"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "３度目で事件を解決しました。報酬はドーナツ1個です！",
+        "SubtitleGood": "２度目で事件を解決しました。報酬はドーナツ２個です！",
+        "SubtitleExcellent": "初挑戦で事件を解決しました。報酬はドーナツ３個です！"
+      },
+      "WitnessStatus": {
+        "Title": "目撃者に質問しました",
+        "Subtitle": "あなたの見解は？"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "誰を逮捕しますか？",
+        "DonutsInfoText": "正解すると以下を手に入れます\n",
+        "DonutsInfoDialogTitle": "正答を見つけてドーナツを 手に入れよう",
+        "DonutsInfoFirstTry": "初挑戦で",
+        "DonutsInfoSecondTry": "2度目の挑戦で",
+        "DonutsInfoThirdTry": "3度目以上の挑戦で",
+        "Donuts": {
+          "one": "{value} ドーナツ",
+          "few": "{value} ドーナツ",
+          "other": "{value} ドーナツ"
+        },
+        "ResultRightTitle": "事件解決！",
+        "ResultWrongTitle": "間違った容疑者を逮捕しました"
+      }
+    },
+    "Rate": {
+      "rateTitle": "物語はお楽しみいただけましたか？",
+      "rateSubtitle": "どれくらい面白く 役立ったと 思われますか？",
+      "rateButtonLabel": "評価する",
+      "goodRateTitle": "ご意見ありがとうございます！",
+      "goodRateSubtitle": "次の事件での健闘を祈ります！"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "文章の理解度",
+      "WordsCountStatTitle": "読んだ単語",
+      "ChooseSuspect": "犯人を指名する",
+      "OrContinue": "もしくは 捜査を 続けましょう",
+      "Caught": "捕まえた！",
+      "Finished": "捜査は完了しました",
+      "TakeMinimum2": "尋問で最低{amount}個のスターを獲得して容疑者を選択してください",
+      "Stars": "{current} / {total} スター",
+      "StarsCollected": "スターを{amount}個集めました ✅",
+      "Interrogate": "尋問を開始",
+      "InterrogateWitness": "目撃者{name}<br><b>に話を聞く</b>"
+    },
+    "Translation": {
+      "Article": {
+        "a": "不定冠詞 a/anは、不特定のものを示します",
+        "the": "定冠詞 theは、そのものが読者/視聴者に知られていることを示します"
+      },
+      "ProperName": "固有名詞は翻訳されません"
+    },
+    "Tutorial": {
+      "Words": "馴染みのない単語を見つけたら👆 を押して、学習リストに追加しましょう",
+      "Audio": "目撃者の証言の再生速度を遅くして 🐢 内容をよりよく理解できるようにしましょう"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "今日の単語が入った\n宝箱を開けましょう",
+    "CompletePreviousTaskPopup": "まずは前の課題を完了させましょう",
+    "LessonRing": {
+      "OpenButton": "選択"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "言語学習の成績表"
+    },
+    "Certificate": {
+      "Certificate": "履修証明",
+      "GetCertificate": "修了証を受け取る",
+      "PopUpNote": "すべての課題で星3つを獲得して、修了証を受け取りましょう",
+      "ShareButton": "共有",
+      "YourCertificateHeader": "あなたの履修証明",
+      "LinkToCertificate": "あなたの履修証明へのリンク:",
+      "EnterDataText": "履修証明に記載するあなたの名前を入力してください",
+      "CopiedToClipboard": "コピーしました",
+      "SavedToCameraRoll": "写真に保存しました",
+      "ErrorSaveToCameraRoll": "エラー：履修証明書が保存できませんでした。 設定を確認し、写真へのアクセスが有効であることをご確認ください。",
+      "ErrorCreate": "エラー：履修証明書が作成できませんでした。",
+      "BannerDescription": "履修証明を取得するために全てのレッスン、練習レッスン、チェックポイントを完了しましょう",
+      "ActiveLevel": "現在のレベル",
+      "Download": "ダウンロード",
+      "AppBarTitle": "あなたの履修証明",
+      "Proficiency": "レベル {value}"
+    }
+  },
+  "Lesson": {
+    "Words": "単語",
+    "Rule": "文法",
+    "Training": "練習",
+    "CancelTaskTitle": "終了しますか？",
+    "CancelTaskSubtitle": "現在の進行状況は失われます。",
+    "WordPartTitle": "新しい単語",
+    "WordPartSubTitle": "<b>独自のイラスト</b>が記憶への定着を\n助けます",
+    "RulePartTitle": "新しい文法",
+    "RulePartSubTitle": "<b>独自のメソッド</b>が文法を簡単に\n理解するお手伝いをします",
+    "RuleTrainingPartTitle": "練習",
+    "RuleTrainingPartPremiumLockedTitle": "練習",
+    "RuleTrainingPartSubTitle": "<b>独自の練習問題</b>が自然に使える英語の\n習得をお手伝いします",
+    "WordsFinishTitle": "新しい単語を覚えました！",
+    "WordsFinishSubTitle": "学んだ単語は単語帳に追加されます",
+    "RuleFinishTitle": "新しい文法を学びました！",
+    "RuleFinishSubTitle": "さっそく練習しましょう",
+    "RuleTrainingFinishTitle": "レッスン完了！",
+    "RuleTrainingFinishSubTitle": "単語を{words}語と、{rules}個の文法を学びました",
+    "Finish": {
+      "AllRc": "報酬",
+      "Moment": "超速",
+      "Fast": "速い",
+      "Slow": "順調",
+      "Ideal": "完ぺき",
+      "Great": "素晴らしい",
+      "Good": "良い"
+    },
+    "InsertWord": {
+      "MuteTitle": "訳を完成させましょう",
+      "SoundTitle": "何と言っていますか？"
+    },
+    "Dialog": {
+      "Title": "聴いて解答しましょう",
+      "ChooseAnswer": "適切な返事を選択してください",
+      "GoodAnswer": "この調子です！"
+    },
+    "AnswersStreak": "{amount}回連続で正答中！"
+  },
+  "ChestOpen": {
+    "LearnWords": "単語を学ぶ",
+    "OpenNewWords": "新しい単語を開く",
+    "ThemeOfTheDay": "今日のトピック:"
+  },
+  "ChestFutureReminder": {
+    "Title": "明日のために<b>今日の単語</b>を\nカスタマイズしましょう",
+    "SubTitle": "ご自身に適した方法で\n学べるようになります"
+  },
+  "ChestSurvey": {
+    "Title1": "新しい単語を覚えるのは\n簡単だと思う",
+    "Title2": "今日の単語は学習に\n役立つと思う",
+    "Title3": "明日は新しいトピックの単語を\n覚えたい。新鮮さが欲しい！",
+    "SubTitle": "この意見にどのくらい\n同意されますか？",
+    "SaveTitle": "回答を保存しています"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "朝には、今日の新しい単語が\nあなたを待っています",
+    "ButtonTitle": "リマインダーをオン"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "新しい単語",
+    "FindeWordsPairsTitle": "正しい訳を選択",
+    "Smashed": "シャッフル",
+    "AudioTaskBtnTitle": "リスニングの練習",
+    "TryAutioTaskForFree": "リスニングの練習を\n無料でお試し"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "新しい単語を\n覚えましょう！",
+    "OpenSecondSubtitle": "Premium宝箱を開いて２倍の今日の単語を\n学びましょう",
+    "OpenSecondSubtitlePremium": "今日の単語の残り半分を\n開きましょう",
+    "Premium": "Premiumの場合"
+  },
+  "SelectAudioTask": {
+    "Title": "何と言っていますか？"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "もう一度確認してみましょう",
+    "WelcomePopupSubtitle": "不正解だった単語は赤色で示されています"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "正しい訳を選択しましょう"
+    },
+    "PairTask": {
+      "InitialTitle": "復習しましょう"
+    },
+    "AddWords": {
+      "Header": "後で復習したい単語を選択しましょう",
+      "DoNotAddWordsButtonText": "単語を追加しない",
+      "AddWordsButtonText": {
+        "one": "{value} 語追加",
+        "few": "{value} 語追加",
+        "other": "{value} 語追加"
+      },
+      "SelectAllButtonText": "全単語を選択",
+      "UnselectAllButtonText": "選択をキャンセル"
+    },
+    "AddedWords": {
+      "one": "ノートに新しく{value}語追加しました",
+      "few": "ノートに新しく{value}語追加しました",
+      "other": "ノートに新しく{value}語追加しました"
+    },
+    "WriteWord": {
+      "TaskTitle": "訳を入力しましょう",
+      "Help": "ヘルプ"
+    },
+    "SpeechWord": {
+      "TaskTitle": "これを英語で言ってみましょう",
+      "ErrorTitle": "エラー",
+      "NoSoundService": "お使いのデバイスで音声入力機能はご利用いただけないようです",
+      "PermissionPopup": "練習問題を開くには、マイクへのアクセスを有効化し、イヤホンのBluetooth接続をオンにしてください",
+      "PermissionPopupConfirmBtn": "了解",
+      "GoToSettings": "設定を開く",
+      "SoundRecognitionDisabled": "マイクへのアクセスが無効です。設定で有効化してください",
+      "DictationPopup": "設定で音声入力を有効にして、対応言語に英語を追加してください。"
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "{value}を連続回答",
+      "few": "{value}を連続回答",
+      "other": "{value}を連続回答"
+    },
+    "Bonus": "ボーナス <b>+{count}</b> Rocketcoin"
+  },
+  "RulesTask": {
+    "CreatePhrase": "文を作成してみましょう",
+    "CreatePhrases": "文章を完成させましょう",
+    "PopupNewWord": "新しい単語"
+  },
+  "Practice": {
+    "ChouseTranslation": "正しい訳を選択しましょう",
+    "DisableSoundButtonTurnOff": "今は聞けない",
+    "DisableSoundButtonTurnOn": "サウンドをオン"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "演習を完了しました！",
+    "FinishCheckPassed": "テストを完了しました！",
+    "TryBetter": "演習を完了してより良い結果を叩き出しましょう",
+    "WellDone": "レッスン内容をしっかり学べました"
+  },
+  "Dialog": {
+    "FinishComplete": "演習を完了しました！",
+    "FinishPassed": "会話を完了しました！"
+  },
+  "Vocabulary": {
+    "CancelLearned": "単語を学習済に移動しました",
+    "CancelLearning": "単語を学習中に移動しました",
+    "Learning": "学習中",
+    "Knew": "学習済",
+    "SortDateDescending": "古い",
+    "SortDate": "新しい",
+    "SortAlphabetDescending": "A→Z",
+    "SortAlphabet": "Z→A",
+    "Test": "復習する",
+    "Sort": "並べ替え",
+    "SortFinished": {
+      "one": "{value}個の単語を学習済に移動しました",
+      "two": "{value}個の単語を学習済に移動しました",
+      "few": "{value}個の単語を学習済に移動しました",
+      "other": "{value}個の単語を学習済に移動しました"
+    },
+    "SortFinishedNoWords": "その調子！すべての単語が学習中に保存されています",
+    "SortRemaining": "確認すべき単語が{value}個残っています",
+    "SortWords": "{value}個の単語を確認",
+    "BackToWords": "終了する",
+    "ContinueSort": "前回の並べ替えのまま続けますか？",
+    "ResetSort": "やり直す",
+    "SelectPairs": "正しい訳を選択",
+    "SelectLearning": "学習中に戻したい単語を選択",
+    "LearnWordsAdded": {
+      "one": "{value}個の単語を学習中に移動しました",
+      "few": "{value}個の単語を学習中に移動しました",
+      "other": "{value}個の単語を学習中に移動しました"
+    },
+    "TestFinishedNoWords": "すごい！たくさんの単語を覚えました",
+    "WordsTestRemain": {
+      "one": "復習すべき単語が{value}個残っています",
+      "few": "復習すべき単語が{value}個残っています",
+      "other": "復習すべき単語が{value}個残っています"
+    },
+    "NextTest": {
+      "one": "{value}個の単語を確認",
+      "few": "{value}個の単語を確認",
+      "other": "{value}個の単語を確認"
+    },
+    "ContinueTest": "前回の復習問題を続けますか？",
+    "Words": "あなたの単語",
+    "Rules": "あなたの文法",
+    "EmptyHeader": "ここにはまだ何もありません",
+    "CompleteFirstLesson": "レッスン１を完了して練習レッスンを手に入れましょう",
+    "RulesExample": "例:",
+    "SortRepeat": "復習までの期間",
+    "Headers": {
+      "Today": "今日",
+      "Yesterday": "昨日",
+      "DaysAgo": {
+        "few": "{amount}日前",
+        "other": "{amount}日前"
+      },
+      "LastWeek": "先週",
+      "WeekAgo": "{amount}週間前",
+      "MoreThenMonthAgo": "1カ月以上前",
+      "DaysUntilRepeat": {
+        "one": "次の復習まで1日",
+        "few": "次の復習まで{amount}日",
+        "other": "次の復習まで{amount}日"
+      },
+      "WeeksUntilRepeat": {
+        "one": "次の復習まで1週間",
+        "few": "次の復習まで{amount}週間",
+        "other": "次の復習まで{amount}週間"
+      },
+      "TimeToRepeat": "復習をする日です"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "単語を{amount}語復習しました",
+      "SuccsessfulRepeatRules": {
+        "one": "文法を{value}つ学習しました：",
+        "other": "文法を {value} 個学習しました："
+      }
+    },
+    "MarkAsLearned": "学習済にする",
+    "ReturnToStudy": "学習に戻る",
+    "LearnedTititleWords": {
+      "one": "{value}語学びました",
+      "few": "{value}語学びました",
+      "other": "{value}語学びました"
+    },
+    "LearnedTititleRules": {
+      "one": "文法を{value}つ学びました",
+      "few": "文法を{value} つ学びました",
+      "other": "文法を{value} 個学びました"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "宝箱から単語を{value}語追加しよう",
+        "few": "宝箱から単語を{value}語追加しよう",
+        "other": "宝箱から単語を{value}語追加しよう"
+      },
+      "Subtitle": {
+        "one": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です",
+        "few": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です",
+        "other": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です"
+      },
+      "Button": "宝箱を開ける"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "探偵物語から単語を{value}語追加しよう",
+        "few": "探偵物語から単語を{value}語追加しよう",
+        "other": "探偵物語から単語を{value}語追加しよう"
+      },
+      "Subtitle": {
+        "one": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です",
+        "few": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です",
+        "other": "新しい練習レッスンを始めるには少なくとも単語が{value} 語必要です"
+      },
+      "Button": "物語を開く"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours}時間",
+        "other": "{hours}時間"
+      },
+      "GoodLabel": "良い",
+      "GreatLabel": "素晴らしい",
+      "RecordLabel": "記録",
+      "NewWordsTitle": "新しい単語",
+      "NewRulesTitle": "新しい文法",
+      "RepeatRulesTitle": "学習した文法",
+      "RepeatWordsTitle": "復習した単語",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "すでに知っている単語は学習済に移動させよう",
+        "CheckLearnedWords": "これらの単語をどれくらい知っているか確認してみよう"
+      }
+    },
+    "AddNewWords": {
+      "Title": "新しい単語を追加",
+      "Story": "物語",
+      "Lesson": "レッスン"
+    },
+    "BengauseDescription": "次の復習までの時間が徐々に長くなっていきます。こうすることで、単語の定着率が向上します。",
+    "CorrectMistakes": "間違い直し",
+    "CollectWordTask": {
+      "Title": "翻訳してください",
+      "Subtitle": "難しい単語のトレーニング"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "名前を編集",
+      "Description": "他のユーザーと競い合うために名前を設定してください"
+    },
+    "Settings": {
+      "ChangeLevel": "レベルを変更しますか？",
+      "RateApp": "多くの人にアプリを知ってもらうためにアプリの評価にご協力ください。"
+    }
+  },
+  "Settings": {
+    "Title": "設定",
+    "Level": "レベル",
+    "Problem": "よくあるご質問",
+    "SuggestText": "Simplerの改善のために、ご意見・ご要望をお寄せください ...",
+    "Premium": {
+      "Title": "プレミアム機能を活用してより速く習得",
+      "Action": "今すぐアップグレード"
+    },
+    "SelectLevel": {
+      "Completed": "学習済み: {percent}%",
+      "Themes": "各レベルのテーマ"
+    },
+    "Faq": {
+      "NoSameProblem": "上記で解決しませんでしたか？",
+      "WriteToUs": "メールで問い合わせ",
+      "CantFindQuestion": "解決しませんでしたか？"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "Eメール",
+    "RegisterButton": "登録"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "プロフィール画像を追加",
+    "ChangeAvatarButton": "プロフィール画像を変更",
+    "NamePlaceholder": "お名前",
+    "NameHint": "お名前",
+    "TakePhoto": "写真を撮る",
+    "ChousePhoto": "写真から選択する",
+    "NameError": "名前を入力",
+    "EditTitle": "編集"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "勝者ゾーン",
+      "BottomDivider": "降格者ゾーン",
+      "FirstGrade": "船長",
+      "SecondGrade": "一等航海士",
+      "ThirdGrade": "航海長",
+      "FourthGrade": "機関長",
+      "FifthGrade": "料理長",
+      "Earn": "Rocketcoinsを稼ぐ"
+    },
+    "Avatar": {
+      "Title": "プロフィール画像を追加",
+      "Subtitle": "<b>10 Rocketcoins</b>を獲得できます。Rocketcoinsを稼げば稼ぐほど、スコアボードでの順位が上がりますよ！",
+      "AddPhoto": "写真を追加して報酬を獲得",
+      "SkipPhoto": "報酬なしのまま続行する"
+    },
+    "Messages": {
+      "MessageFrom": "{name}からのメッセージ"
+    },
+    "Register": {
+      "AuthText": "他のユーザーと競い合いながら英語を学びましょう"
+    },
+    "Rating": {
+      "ToStartNotification": "{days} で、上位 {number} 人のユーザーが惑星{planet}に飛びます",
+      "ToStart": "発射まであと {value}",
+      "Time": {
+        "Days": {
+          "one": "{value} 日",
+          "few": "{value} 日",
+          "many": "{value} 日",
+          "other": "{value} 日"
+        },
+        "Hours": {
+          "one": "{value} 時間",
+          "few": "{value} 時間",
+          "many": "{value} 時間",
+          "other": "{value} 時間"
+        },
+        "Minute": {
+          "one": "{value} 分",
+          "few": "{value} 分",
+          "other": "{value} 分"
+        }
+      },
+      "Compete": "ランキングの上位を\n目指しましょう！",
+      "Planet": "惑星 {name}",
+      "BestHeader": "上位 {number} がこの惑星に飛びます",
+      "TrainingButton": "練習する",
+      "Analyze": {
+        "Tittle": "練習を作成しています",
+        "Description1": "もっとレッスンを完了して新しい練習を手に入れましょう",
+        "Description2": "練習すればするほど暗記力も鍛えられます",
+        "Description3": "成功の秘訣は定期的な練習です。その調子！",
+        "Description4": "英語学習は難しくありません。あなたならできる！"
+      },
+      "NoInternet": {
+        "Tittle": "接続が切断されました…",
+        "Description": "スコアボードの順位を確認するには、インターネットの接続を確認してください"
+      },
+      "Minimum": {
+        "TitleLesson": "レッスン完了",
+        "Description": "これは乗組員であるあなたの順位判定に役立ちます",
+        "LessonButton": "Go!",
+        "GetCoins": "レッスンや探偵物語、またはノートで練習を完了して{count} RocketCoins獲得しましょう",
+        "MinimumTitle": "こつこつ稼ぐ"
+      },
+      "NeedLicence": {
+        "Title": "ライセンスを取り戻そう",
+        "Description": "{count} RocketCoins 獲得してライセンスを取り戻し、探索を続けましょう"
+      },
+      "Completed": {
+        "RepeatButton": "もう一度する",
+        "GoodResult": "素晴らしい働きです！{place}カ所の探索を完了しました",
+        "ExploreButton": "惑星を探索",
+        "OhNo": "あらまあ、あなたを残して飛んでいってしまいました！",
+        "BadRsult": "{place} カ所の探索を完了しました。どやら次のミッションまでここに滞在することになりそうです。"
+      },
+      "LostLicence": {
+        "Title": "残念ですが…",
+        "Description": "あなたは{place} で終了し、宇宙飛行士のライセンスを失いました。次のミッションに参加するためには{coins} RocketCoins を獲得する必要があります。"
+      },
+      "LicenceReturned": {
+        "Title": "ライセンスが再交付されました！",
+        "Description": "素晴らしい働きです！新しいテクノロジーの探索ミッションを再開できるようになりました。"
+      },
+      "PlanetInfo": {
+        "HintText": "会話の最後で単語をノートに追加できます",
+        "CompleteTaskButton": "終了"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "クイック選択練習",
+          "Description": "正しい単語の形式を素早く選択できるようになりましょう"
+        },
+        "Association": {
+          "Title": "単語の関連付け",
+          "Description": "英語で考える能力を養う"
+        },
+        "ReadingAndPerception": {
+          "Title": "オックスフォードテスト",
+          "Description": "読解力と細部への注意力を養いましょう"
+        },
+        "TrueOrFalse": {
+          "Title": "正誤問題",
+          "Description": "読解力と合理的な思考力を向上させましょう"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "気を抜かずに頑張って！"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "すべてのヒーローを見つけよう！",
+      "Description": "競争に勝ち、10の惑星を探索。すべてのヒーローとテクノロジーを見つけ出し、宇宙船を改良しましょう。",
+      "Counter": "見つけたヒーロー: {earned}/{count}",
+      "Award": "報酬",
+      "Details": "詳細"
+    }
+  },
+  "AlienInfo": {
+    "Button": "会話を開始"
+  },
+  "AlienDialog": {
+    "CompleteButton": "終了",
+    "FriendlinessTitle": "友好度",
+    "FriendlinessDescription": "新しいテクノロジーを手に入れるために、{name}の友好度に注目してください",
+    "SuccessButton": "報酬を獲得",
+    "FailTitle": "あなたが去らなければこの惑星は宣戦を布告します",
+    "FailButton": "惑星を去る",
+    "NewTechnology": "新しいテクノロジー！",
+    "StudyButton": "調べる"
+  },
+  "TruthTask": {
+    "Question": "この文の内容は正しいですか？"
+  },
+  "OxfordTask": {
+    "Question": "最も適した答えを選択してください"
+  },
+  "AssociationTask": {
+    "Question": "以下に関連深い単語を選択してください"
+  },
+  "QuickTask": {
+    "Question": "空欄を埋めてください"
+  },
+  "GoalProgress": {
+    "Title": "進捗状況",
+    "Banners": {
+      "ComeBackTomorrow": "連続記録更新のために、また明日も頑張りましょう",
+      "TakeLessons": "コースの全てのトピックを学習し、レッスンを完了しましょう",
+      "ScoreCoins": "レッスン、ノート、探偵物語でポイントを獲得しましょう"
+    },
+    "CoinStats": {
+      "SingleHeader": "{value} RC持っています",
+      "SingleCaption": "今週 {value} RC",
+      "SingleCaptionLocked": "コンテストに参加してRocketCoinを獲得しましょう",
+      "MultiHeader": "ここ１週間のRC",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "現在の連続達成記録",
+      "CurrentStreak": "現在の連続記録",
+      "MaxStreak": "連続学習記録",
+      "Days": {
+        "one": "{value} 日",
+        "few": "{value} 日",
+        "many": "{value} 日",
+        "other": "{value} 日"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "レベルを変更"
+    },
+    "LearnProgressCompare": {
+      "Title": "進捗状況"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "大人と子どものための良い習慣"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "マイクへのアクセスを\n許可してください",
+      "BodyIos": "レッスンを完了するにはSimplerにマイクへの アクセスを許可する必要があります. デバイスの【設定】>【プライバシー】>【マイク】で Simplerにアクセスを許可してください.",
+      "BodyAndroid": "レッスンを完了するにはSimplerにマイクへの アクセスを許可する必要があります"
+    },
+    "Title": "音声を聞き復唱してください",
+    "SkipIt": "今はスキップする",
+    "AlmostHappened": "良いですね！",
+    "TryAgain": "もう一度やってみましょう",
+    "PressAndSpeak": "ここを押して話す",
+    "CantSpeak": "復唱できません",
+    "GoodSpeaker": "話すのが上手ですね！",
+    "YouTrainingManyTimes": {
+      "few": "発音を{count}回練習しました。",
+      "other": "発音を{count}回練習しました。"
+    }
+  },
+  "LessonLoading": {
+    "Title": "レッスンを読み込み中",
+    "1": "努力に勝る天才なし 継続がカギです",
+    "2": "この調子です！",
+    "3": "毎日コツコツ",
+    "4": "単語の復習で間違わないように頑張ってみて"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "何を間違えたの？",
+    "ButtonCorrect": "答えの解説",
+    "AnswerDescription": "答えの解説",
+    "ContinueLesson": "レッスンを続ける",
+    "Error": "問題が発生しました…後ほど\nもう一度お試しください。",
+    "Onboarding": "ボタンをタップして間違いの\n解説を確認しましょう",
+    "Premium": {
+      "Title": "間違いに応じた個別解説を\n手に入れましょう",
+      "Description": "間違いを認識することで同じ間違いを繰り返す\n可能性が74％減少すると言われています",
+      "Reason1Title": "間違いに応じた個別解説",
+      "Reason1Description": "レッスンでの間違いを\nAIが個別に解説します",
+      "Reason2Title": "演習問題をより深く理解",
+      "Reason2Description": "正答の理解を深めるため AIが\n詳細を解説します",
+      "Get": "手に入れる",
+      "MainReason": "間違いに応じた個別解説"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "レッスンの時間だよ！",
+    "ReadyToLearn": "学ぶ準備はできた？",
+    "Have3Minutes": "3分ある？",
+    "GoToLesson": "レッスンへ行こう！",
+    "TrainNow": "今すぐ練習する？",
+    "LetsLearn": "一緒に学ぼう！",
+    "TrainPlease": "練習してね！",
+    "SaveYourProgress": "進捗を保存しよう",
+    "DontBreakStreak": "連続記録を切らさないで",
+    "TooLate": "もう遅いよ",
+    "ProtectStreak": "連続記録を守ろう！",
+    "LastChance": "ラストチャンス！",
+    "Completed": "連続記録が続いた！",
+    "TimeToPractice": "練習の時間だよ！",
+    "ReadyContinue": "続ける準備はできた？",
+    "WakeSimplerUp": "Simplerを起こそう",
+    "WeMissYou": "会いたかったよ！",
+    "ProtectYourStreak": "連続記録を守ろう",
+    "BurnYourStreak": "連続記録に火をつけよう",
+    "KnowledgeFire": "知識の火を灯そう",
+    "AddWidgetTitle": "ウィジェットを追加",
+    "AddWidgetDescription": "連続記録がいつでも\n見えるよ！",
+    "AddWidgetInstructionTitle": "ウィジェットの追加方法 💡",
+    "AddWidgetStep1": "ホーム画面の空いている場所を長押しする",
+    "AddWidgetStep2": "「＋」ボタンまたは「ウィジェット」をタップする",
+    "AddWidgetStep3": "「Simpler」ウィジェットを探して「追加」をタップする",
+    "AddWidgetReady": "完了！",
+    "AddWidget": "ウィジェット追加"
+  }
+}

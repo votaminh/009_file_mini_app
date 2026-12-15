@@ -1,0 +1,1302 @@
+{
+  "Common": {
+    "Yes": "Có",
+    "No": "Không",
+    "Ok": "OK",
+    "Confirm": "Xác Nhận",
+    "CorrectPlateText": "Chính Xác",
+    "WrongPlateCommonText": "Sai",
+    "GoodJob": "Xin chúc mừng!",
+    "Ideal": "Hoàn Hảo!",
+    "RightPlateText": "Câu trả lời chính xác",
+    "NextButton": "Tiếp Theo",
+    "ContinueButton": "Tiếp tục",
+    "Close": "Đóng",
+    "InternetError": "Không có kết nối với máy chủ. Vui lòng thử lại sau",
+    "GooglePlayUnavailable": "Google Play không khả dụng. Hãy kiểm tra xem cửa hàng đã được bật chưa rồi thử lại.",
+    "GeneralError": "Đã có sự cố xảy ra... Vui lòng thử lại sau.",
+    "PaymentError": "Thanh toán thất bại. Vui lòng thử lại sau.",
+    "TrueButtonTitle": "Đúng",
+    "FalseButtonTitle": "Sai",
+    "Try": "Thử",
+    "Great": "Quá đã!",
+    "Begin": "Bắt đầu",
+    "Repeate": "Thử Lại",
+    "Skip": "Bỏ Qua",
+    "Lesson": "Bài Học",
+    "Understand": "Đã Hiểu",
+    "Congratulations": "Xin chúc mừng!",
+    "Save": "Lưu",
+    "RuleNumber": "Quy Tắc {number}",
+    "NotNow": "Không phải bây giờ",
+    "Check": "Kiểm Tra",
+    "Cancel": "Hủy",
+    "Registration": "Đăng Ký",
+    "RestorePurchases": "Khôi phục đơn mua",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "Mở",
+    "You": "Bạn",
+    "Percent": "{value}%",
+    "GetPremium": "Mua Premium",
+    "TermsOfService": "Điều khoản dịch vụ",
+    "PrivacyPolicy": "Chính sách riêng tư",
+    "ContinueWithPremium": "Tiếp tục với Premium",
+    "Learn": "Học",
+    "ChangesSaved": "Đã lưu thay đổi",
+    "UserNamePlaceholder": "Tên người dùng",
+    "RetryAfterMinutes": {
+      "other": "Vui lòng thử lại sau {minutes} phút"
+    }
+  },
+  "StoryTask": {
+    "Title": "Đọc và trả lời"
+  },
+  "LiveActivity": {
+    "Title": "Hãy hoàn thành nhiệm vụ!",
+    "FinishTitle": "Hãy trở lại để duy trì chuỗi học liên tục!",
+    "ContinueLesson": "Tiếp tục"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> hay <b>{word2}</b>",
+    "FinishIdeal": "Bạn đã trả lời đúng toàn bộ câu hỏi!",
+    "FinishTitle0": "Bạn đã trả lời đúng gần như toàn bộ câu hỏi!",
+    "FinishTitle1": "Ngữ pháp dễ thế đấy!",
+    "FinishTitle2": "Bạn đã lĩnh hội kiến thức rất tốt!",
+    "FinishTitle3": "Dù đây chủ đề khó nhưng bạn vẫn xử lý tốt.",
+    "FinishTitle4": "Kho kiến thức của bạn nay lại có thêm quy tắc mới!",
+    "FinishTitle5": "Có vẻ như chẳng có gì làm khó được bạn cả!",
+    "FinishSubtitle0": "Quá giỏi nè!",
+    "FinishSubtitle1": "Giữ vững phong độ nhé!",
+    "FinishSubtitle2": "Siêu ghê!",
+    "FinishSubtitle3": "Bạn sao mà giỏi thế!"
+  },
+  "Level": {
+    "Title": "Chọn cấp độ",
+    "Description": {
+      "zero": "{value1} trên {value2} bài học đã hoàn thành",
+      "one": "{value1} trên {value2} bài học đã hoàn thành",
+      "few": "{value1} trên {value2} bài học đã hoàn thành",
+      "other": "{value1} trên {value2} bài học đã hoàn thành"
+    },
+    "Completed": "Đã hoàn thành: 100%",
+    "Number": "Cấp độ {number}",
+    "Select": "Đến đây",
+    "InvocationStart": "Bắt đầu bài học đầu tiên",
+    "InvocationFinish": "Hoàn thành bài học",
+    "InvocationContinue": "Bắt đầu bài học"
+  },
+  "Report": {
+    "IncorrectSound": "Âm thanh không chính xác",
+    "IncorrectTranslation": "Bản dịch không chính xác",
+    "AnswerWasCorrect": "Đáp án của tôi đã chính xác",
+    "Send": "Báo cáo lỗi",
+    "ReportSent": "Báo cáo lỗi đã được gửi đi",
+    "Comment": "Bình luận"
+  },
+  "Training": {
+    "RepeatWords": "Ôn lại các từ",
+    "DisableAudio": {
+      "Title": "Các bài tập audio sẽ bị vô hiệu hóa trong phần còn lại",
+      "SubTitle": "Hãy kích hoạt các bài tập này để nhanh chóng tiếp thu văn nói tiếng Anh",
+      "Enable": "Kích hoạt các bài tập audio",
+      "Disable": "Tiếp tục mà không cần bài tập audio"
+    }
+  },
+  "SuperDay": {
+    "Title": "Ngày xuất sắc",
+    "Description": "Chúc mừng! Bạn đã học các từ mới, ôn lại từ của bạn, học các quy tắc ngữ pháp mới và luyện tập!",
+    "GetStickers": "Nhận nhãn dán Telegram",
+    "Days": {
+      "zero": "{value} ngày",
+      "one": "{value} ngày",
+      "few": "{value} ngày",
+      "other": "{value} ngày"
+    },
+    "ForWeek": "trong tuần này",
+    "AtAll": "tổng"
+  },
+  "TrainingDashBoard": {
+    "Title": "Mài dũa kỹ năng",
+    "LockTrainingDescription": "Hoàn thành bài học đầu tiên để mở khóa các bài học đào tạo",
+    "LockSubTitle": "Hiện không khả dụng",
+    "ReturnToStudy": "Trở lại các bài học",
+    "YourCollectionTitle": "Bộ sưu tập của bạn",
+    "WordsCount": {
+      "zero": "từ",
+      "one": "từ",
+      "few": "từ",
+      "other": "từ"
+    },
+    "RulesCount": {
+      "zero": "quy tắc",
+      "one": "quy tắc",
+      "few": "quy tắc",
+      "other": "quy tắc"
+    },
+    "TrainingDialog": {
+      "Title": "Chọn chế độ",
+      "SimpleModeTitle": "Đơn giản",
+      "WordsTraining": {
+        "AdvancedModeTitle": "Nâng cao",
+        "AdvancedModeSubTitle": "Kiểm tra và sửa lỗi"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "Còn lại {amount} từ để ôn luyện",
+      "Button": "Ôn luyện thêm {amount} từ"
+    }
+  },
+  "Goal": {
+    "Days": {
+      "one": "chuỗi ngày",
+      "few": "chuỗi ngày",
+      "many": "chuỗi ngày",
+      "other": "chuỗi ngày"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "Hôm nay"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "Kiểm tra thường xuyên"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "Hiện tại",
+        "PopUpTrial": {
+          "Title": "Khoan đã...",
+          "SubTitle": "Bạn có thể nhận <b>14 ngày miễn phí</b>!",
+          "ButtonTitle": "Bắt đầu thời gian dùng thử",
+          "Info": "14 ngày miễn phí, sau đó sẽ là {price}/năm"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "Truy cập Premium",
+    "Profitable": "Tiết kiệm",
+    "NoSubscription": "Không gói đăng ký",
+    "PerMonthJust": "{amount}/tháng",
+    "PerYear": "/năm",
+    "PerMonth": "/tháng",
+    "PerForever": "/trọn đời",
+    "Title": "Các bài tập thực hành trong mọi bài học sẽ giúp bạn học nhanh hơn gấp ba lần!",
+    "TitleDetective": "Những câu chuyện trinh thám ly kỳ giúp bạn bổ sung thêm 5,000 từ mới vào vốn từ của mình!",
+    "TitleChest": "Khám phá sức mạnh của từ vựng. Tiếp thu thêm tới 600 từ mới trong vòng một tháng!",
+    "TitleTraining": "Bài tập và từ vựng mới u là chời",
+    "TitleDialog": "Hăng say với những cuộc đối thoại tiếng Anh. Từ các tình huống thường ngày cho tới nhập vai",
+    "TitleCheckpoint": "Kiểm tra kiến thức tiếng Anh và theo dõi quá trình tiến bộ của bạn",
+    "Hot": "Giảm sốc"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "BẠN",
+      "RightColumnHeader": "HỌC VIÊN PREMIUM"
+    },
+    "SaleScreen": {
+      "Title": "Kích hoạt Premium để đẩy nhanh tốc độ học của bạn",
+      "Monthly": "Tháng",
+      "Yearly": "Năm",
+      "Forever": "Vĩnh Viễn",
+      "PerMonth": "{price}/tháng",
+      "FooterTitle": "Hiệu quả hơn, vui hơn và nhanh hơn nhiều",
+      "ButtonTitle": "Tiếp tục với Premium",
+      "Benefits": "NÊN CHỌN",
+      "TotalPrice": "12 tháng*{price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "Bạn đã học được",
+    "HeaderTime": {
+      "one": "{time} phút",
+      "few": "{time} phút",
+      "many": "{time} phút",
+      "other": "{time} phút"
+    },
+    "SubTitleV1": "Học viên Premium chỉ mất {firstTime} phút để chạm đến mốc tiến độ đòi hỏi bạn phải bỏ ra {secondTime} phút",
+    "SubTitleV2": "Học viên Premium sẽ thành tựu tiến độ giống như bạn chỉ sau {firstTime} phút (nhanh hơn {secondTime} phút)",
+    "SubTitleV3": "Học viên Premium đạt mốc tiến độ giống bạn nhanh hơn gấp hai lần với niềm vui nhân đôi",
+    "ButtonTitle": "Tăng tốc độ học ngay",
+    "YourProgress": "Tiến độ của bạn",
+    "ProgressWithPremiumV1": "Tiến độ\ncó Premium",
+    "FooterTitleV1": "Đừng để phí thời gian!",
+    "ToStayButton": "Vẫn ở đây",
+    "FooterTitleV2": "Đừng để người khác vượt mặt bạn!",
+    "Progress": "Tiến độ",
+    "ProgressWithPremiumV2": "Học viên Premium",
+    "ProgressWithPremiumV3": "HỌC VIÊN PREMIUM",
+    "FooterTitleV3": "Giải phóng siêu năng lực bên trong bạn!"
+  },
+  "CloseApp": {
+    "Title": "Rời đi sớm vậy?",
+    "CancelButton": "Thực hành thêm",
+    "ConfirmButton": "Thoát"
+  },
+  "FirstTest": {
+    "CardHeader": "Câu được sắp xếp đã chính xác chưa?"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "Đánh giá ứng dụng và giúp người dùng khác tìm ra ứng dụng này!"
+    },
+    "V1": {
+      "title": "Yêu Thích Simpler?",
+      "bad": "Hãy để lại một đánh giá để chúng tôi có thể cải thiện nó thậm chí tốt hơn nữa!",
+      "good": "Chúng tôi nghĩ bạn cũng rất tuyệt vời! Hãy giúp những người dùng khác tìm thấy chúng tôi bằng cách để lại một đánh giá trên {store}"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "Kết nối tới máy chủ... RocketCoins không khả dụng",
+    "Failure": "Không thể kết nối tới máy chủ. RocketCoins chưa được thêm vào"
+  },
+  "RatingPosition": {
+    "PositionUp": "Bạn đã dịch chuyển lên!",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "Tiếp tục với",
+    "OpenOpportunities": "Có toàn quyền truy cập",
+    "SalePurchase": {
+      "Hint": "gói 12 tháng"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "Ưu đãi đặc biệt",
+      "ForeNewUsers": "Chỉ dành cho người dùng mới!",
+      "GetOffer": "Nhận ưu đãi",
+      "PerMonth": "/ tháng"
+    },
+    "ThemeSale": {
+      "Default": "Siêu giảm giá chỉ dành cho những sinh viên triển vọng",
+      "Halloween": "Phát quà giảm giá, đẩy lùi nỗi sợ học Tiếng Anh",
+      "Columbus": "Khai phá chân trời mới và học Tiếng Anh bằng ưu đãi hiếm có khó tìm từ chúng tôi",
+      "NewYear": "Khởi đầu chương mới! Học Tiếng Anh nhờ chiết khấu tuyệt vời",
+      "ValentinesDay": "Yêu thêm Tiếng Anh. Ưu đãi giảm giá thương lắm người ơi!",
+      "LunarNewYear": "Biến ước mơ thành hiện thực! Ưu đãi giảm giá thần thánh!",
+      "StPatricDay": "Học Tiếng Anh mãi vui như người Ireland",
+      "EarthHour": "Giảm tiêu thụ năng lượng và tiết kiệm tiền cùng ưu đãi đặc biệt này",
+      "SpaceDay": "Tiếng Anh là đỉnh cao tối thượng! Chinh phục nó bằng ưu đãi siêu tuyệt này nhé",
+      "AprilFools": "Bắt lấy chiết khấu này ngay khi còn có thể",
+      "ChildrenDay": "Trẻ thơ ham học đến thế. Simpler ủng hộ bằng ưu đãi khủng giảm giá cực sâu",
+      "LanguageDay": "Siêu giảm giá Ngày Ngôn Ngữ của Châu Âu",
+      "BlackDay": "Giảm giá ngay khóa học Tiếng Anh hay nhất",
+      "WomenDay": "Tặng bạn chiết khấu lan tỏa yêu thương! Hãy trở thành bậc thầy Tiếng Anh cùng Simpler!",
+      "SpringSale": "Lì xì mừng xuân. Nắm lấy cơ hội hưởng ưu đãi chiết khấu đặc biệt dịp đầu năm cho khóa học Tiếng Anh tốt nhất!",
+      "LaborDay": "Nghỉ ngơi xả hơi và đầu tư cho chính bạn - ưu đãi giảm giá khóa học Tiếng Anh tốt nhất nhân Ngày Quốc Tế Lao Động!",
+      "SummerSale": "Chiết khấu mùa hè cực cháy. Nâng tầm kỹ năng Tiếng Anh của bạn với Simpler!",
+      "SolsticeDay": "Mừng ngày dài nhất của năm với ưu đãi giảm giá quá đã từ Simpler!",
+      "ChocolateDay": "Chúc Mừng Ngày Sô Cô La! Cắn một miếng chiết khấu ngon lành cho khóa học Tiếng Anh tuyệt vời nhất thôi nào!",
+      "FriendsDay": "Tình bạn kết nối tất cả chúng ta hệt như Tiếng Anh vậy! Chào mừng Ngày Tình Bạn với ưu đãi giảm giá độc quyền!",
+      "CatsDay": "Meow! Nhanh tay vồ ngay ưu đãi giảm giá hấp dẫn cho gói Premium – đừng để vụt mất!",
+      "HarvestDay": "Gặt hái kiến thức đồ sộ từ chiết khấu đặc biệt trong Lễ Hội Mùa Gặt này!",
+      "SchoolDay": "Học - học nữa - học mãi. Trở lại trường đầy hứng khởi với ưu đãi giảm giá dành cho truy cập Premium!",
+      "FallSale": "Khi mùa thu rụng lá, chiết khấu rơi đầy nhà! Nâng cấp trình độ Tiếng Anh với ưu đãi mùa thu đặc biệt của chúng tôi!",
+      "CyberMonday": "Công nghệ cải thiện cuộc sống và chiết khấu Thứ Hai Công Nghệ ở đây để cải thiện kỹ năng Tiếng Anh của bạn!",
+      "WinterSale": "Đừng để mùa đông lạnh giá đóng băng sự tiến bộ của bạn - hãy làm ấm khóa học Tiếng Anh bằng ưu đãi cuối năm nào!",
+      "StarsFestival": "Tỏa sáng trên hành trình học Tiếng Anh bằng ưu đãi rực rỡ nhân dịp Lễ Hội Các Vì Sao!",
+      "StarWarsDay": "Mong ưu đãi giảm giá sẽ va vào bạn!"
+    },
+    "Banner": {
+      "Title": "Bạn có chắc chắn muốn bỏ qua ưu đãi này không?",
+      "SubTitle": "Sale sắp kết thúc rồi. Hãy nhận khoản chiết khấu {value}% ngay khi còn có thể.",
+      "PriceTitle": "<t>{fakePrice}</t> {price} / tháng"
+    },
+    "NewSale": {
+      "TitleV1": "Bắt đầu học Tiếng Anh với ưu đãi giảm giá siêu to",
+      "TitleV2": "Mở khóa\ntính năng Premium",
+      "EndSale": "🔥 Ưu đãi kết thúc sau {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/tháng",
+      "PriceTitleAbout": "gói 12 tháng",
+      "ButtonLabel": "Nhận ưu đãi 80%"
+    },
+    "SuccessfulPurchase": {
+      "Title": "Chào mừng đến với Câu Lạc Bộ Simpler",
+      "Subtitle": "Thực hành hàng ngày và tiến bộ tức thì trong việc học ngôn ngữ của bạn!",
+      "Button": "Tiếp tục học"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "Hủy bất kỳ lúc nào trong {store}"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "Hơn 5000 bài tập ngữ pháp",
+        "SecondReason": "Các câu chuyện trinh thám gay cấn",
+        "ThirdReason": "Thực hành đọc và nghe",
+        "FourthReason": "Gấp đôi số lượng bộ từ vựng",
+        "FifthReason": "Ôn tập không giới hạn",
+        "SixthReason": "Các điểm kiểm tra thường xuyên"
+      },
+      "V11Title": "Mở khóa tính năng Premium",
+      "FirstPurchaseTitle": "Vĩnh viễn",
+      "SecondPurchaseTitle": "1 tháng",
+      "PerMonth": "mỗi tháng",
+      "V11ThirdPurchaseTitle": "12 tháng",
+      "HotSale": "Ưu đãi hấp dẫn",
+      "V11Label": "Giá ưu đãi"
+    },
+    "DemoPopup": {
+      "Title": "Để truy cập Thực Hành, hãy kích hoạt Premium",
+      "Subtitle": "Với Thực Hành, bạn có thể học ngôn ngữ nhanh gấp 4 lần!",
+      "StopPractice": "Thoát Thực Hành",
+      "DialogTitle": "Kích hoạt Premium để truy cập các Hội Thoại",
+      "DialogSubtitle": "Các Hội Thoại giúp bạn thực hành nói chuyện như đời thực",
+      "StopDialog": "Thoát Hội Thoại",
+      "CheckpointTitle": "Kích hoạt Premium để truy cập các Checkpoint",
+      "CheckpointSubtitle": "Các Checkpoint giúp bạn hiểu rõ những gì mình đã học tốt và những gì cần trau dồi",
+      "StopCheckpoint": "Thoát Checkpoint",
+      "DetectiveTitle": "Để hỏi nhân chứng, hãy kích hoạt Premium",
+      "DetectiveSubtitle": "Thực hành theo thực tế, cải thiện các kỹ năng nghe của bạn và học từ mới",
+      "StopDetective": "Dừng cuộc điều tra"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "Khi thanh toán Premium, tôi đồng ý với các điều kiện thanh toán và tự động gia hạn được nêu trong ",
+      "Offer": "đề nghị giao kết hợp đồng",
+      "Button": "Đồng ý điều kiện"
+    },
+    "EmailVerification": {
+      "Title": "Nhập email để chúng tôi gửi biên lai cho bạn",
+      "FieldHint": "Email",
+      "Confirm": "Đồng ý điều kiện và thanh toán"
+    },
+    "Beeline": {
+      "HasBeelineButton": "Tôi đã có Premium",
+      "GetPremiumButton": "Tôi muốn có Premium",
+      "ActivationTitle": "Kích hoạt quyền truy cập\nPremium",
+      "EnterPhone": "Nhập số điện thoại của bạn",
+      "PremiumNotAllowed": "Rất tiếc, số điện thoại này không có quyền truy cập Premium. Để kích hoạt, hãy bấm *282# trên điện thoại của bạn.",
+      "EnterCode": "Nhập mã trong SMS",
+      "ResenedCode": "Gửi lại sau {value} giây",
+      "GetNewCode": "Nhận mã mới",
+      "WrongCode": "Mã không đúng. Vui lòng thử lại",
+      "Continue": "Tiếp theo",
+      "CheckAgain": "Kiểm tra lại",
+      "ViewRates": "Xem các gói cước",
+      "ServerNotResponce": "Máy chủ không phản hồi. Vui lòng thử lại ngay hoặc thử lại sau.",
+      "Repeate": "Thử lại"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "Còn nữa",
+        "SubTitle": "Chúng tôi có món quà dành tặng cho những người không thích đăng ký gói",
+        "NoThanks": "Không, cảm ơn"
+      },
+      "SaleScreen": {
+        "Title": "Cơ hội duy nhất",
+        "SaleTitle": "Giảm {amount}% vĩnh viễn",
+        "SubTitleV1": "Nếu không tranh thủ tận dụng ưu đãi ngay bây giờ, bạn sẽ không bao giờ thấy nó nữa!",
+        "SubTitleV2": "Chúng tôi có món quà dành tặng cho những người không thích đăng ký gói",
+        "SubscriptionAbout": "Không gói đăng ký. Truy cập trọn đời.",
+        "ButtonTitle": "Mua Premium mà không phải đăng ký"
+      }
+    },
+    "Status": {
+      "Lifetime": "Premium trọn đời",
+      "Active": "Đã kích hoạt Premium",
+      "Gift": "Quà tặng Premium",
+      "Limited": "Phiên bản giới hạn",
+      "PurchaseInformation": "Thông tin mua hàng",
+      "Status": "Trạng thái",
+      "PurchasedThrough": "Đăng ký qua",
+      "PurchaseDate": "Ngày mua",
+      "CancelSubscriptionHint": "Bạn có thể hủy gói đăng ký trên dịch vụ đã dùng để đăng ký",
+      "NoPurchasesFound": "Không tìm thấy giao dịch mua nào qua tài khoản của bạn"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "Mở rương chứa từ mới!",
+      "Subtitle": "Từ mới xuất hiện hàng ngày! Ôn lại các từ này trong Sổ Tay."
+    },
+    "Detective": {
+      "Title": "Khám phá từ vựng mới trong một cuộc điều tra gay cấn!",
+      "Subtitle": "Dịch từ ngữ chỉ với một chạm"
+    },
+    "Rating": {
+      "Title": "Thử thi đua với những người dùng khác!"
+    },
+    "Goal": {
+      "Days": {
+        "one": "chuỗi ngày liên tiếp",
+        "few": "chuỗi ngày liên tiếp",
+        "many": "chuỗi ngày liên tiếp",
+        "other": "chuỗi ngày liên tiếp"
+      },
+      "Title": "Lưu ý! Bạn sẽ mất tiến trình của mình nếu bạn bỏ lỡ hoạt động thực hành ngày mai!",
+      "IdealWeekTitle": "<b>Chúc mừng bạn có tuần học trọn vẹn!</b> Giữ vững tinh thần này nhé! Thành tựu mới đang chờ bạn phía trước",
+      "ProtectionRestoredTitle": "Bảo Vệ Đã Được Khôi Phục",
+      "ProtectionRestoredSubtitle": "Chúng tôi đã phục hồi quyền bảo vệ chuỗi của bạn thông qua phần thưởng có được từ thành tích kéo dài chuỗi học",
+      "Active": "KHẢ DỤNG 2/2",
+      "ProtectionTitle": "Bảo Vệ Chuỗi",
+      "ProtectionSubtitle": "Bảo vệ chuỗi trong trường hợp bạn bỏ lỡ một ngày học",
+      "FirstDayTitle": "<b>Chuỗi liên tiếp</b> đếm số ngày bạn đã học liên tục",
+      "Button": "Nhân đôi động lực"
+    },
+    "SetMotivation": {
+      "Title": "Nhân đôi động lực –\nthiết lập mục tiêu cá nhân",
+      "Days": {
+        "three": "3 ngày liên tục",
+        "seven": "7 ngày liên tục",
+        "fourteen": "14 ngày liên tục",
+        "thirty": "30 ngày liên tục"
+      },
+      "Good": "Dễ",
+      "Ideal": "Giỏi",
+      "Difficult": "Hoàn Hảo",
+      "Unbelievable": "Siêu Đẳng",
+      "GoalDescription": "Xác định mục tiêu cụ thể sẽ giúp bạn hoàn thành <b>trọn vẹn</b> khóa học!",
+      "GoalDescriptionSelected": {
+        "First": "Cơ hội hoàn thành khóa học sẽ tăng <b>gấp đôi</b>. Quá dễ với bạn!",
+        "Second": "Cơ hội hoàn thành khóa học sẽ tăng <b>gấp ba</b>. Bạn làm được mà!",
+        "Third": "Cơ hội hoàn thành khóa học sẽ tăng <b>gấp năm</b>. Thử thách là đây, bạn hẳn đã sẵn sàng rồi!",
+        "Last": "Cơ hội hoàn thành khóa học sẽ tăng <b>gấp bảy</b>. Sức mạnh ý chí của bạn xứng danh siêu anh hùng đó!"
+      }
+    },
+    "GoodChoice": {
+      "Title": "Lựa chọn thông thái!",
+      "Subtitle": "Các nghiên cứu khoa học và trải nghiệm thực tế cho thấy rằng <b>học liên tục mỗi ngày</b> đưa tới kết quả tốt nhất"
+    },
+    "Reminder": {
+      "Title": "Khi nào tôi nên nhắc nhở bạn về chuỗi liên tiếp?",
+      "Subtitle": "Bạn sẽ cần khoảng từ 5 đến 15 phút",
+      "Morning": "Sáng",
+      "Afternoon": "Trưa",
+      "Evening": "Tối",
+      "Remind": "Tôi sẽ nhắc bạn về chuỗi vào lúc..."
+    },
+    "ThankYouPage": {
+      "Title": "Cảm ơn bạn đã trả lời!",
+      "Subtitle": "Học mỗi ngày, <b>duy trì chuỗi liên tục của bạn</b> để <span>làm chủ Tiếng Anh</span>",
+      "FirstStep": "Bước đầu tiên đã hoàn thành!",
+      "HoldOn": {
+        "three": "Cam kết chăm học trong 3 ngày",
+        "seven": "Cam kết chăm học trong 7 ngày",
+        "fourteen": "Cam kết chăm học trong 14 ngày",
+        "thirty": "Cam kết chăm học trong 30 ngày"
+      },
+      "Remind": "Tôi sẽ nhắc nhở bạn về bài học <b>vào lúc {time}</b>"
+    },
+    "AdmittedToTheTeam": {
+      "Title": "Bạn đã tham gia vào một nhóm!",
+      "Subtitle": "Giờ bạn có thể thi đua với những người dùng khác"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "Thêm nhiều từ hơn",
+      "Subtitle": "Hoàn thành câu chuyện Trinh Thám để thêm từ mới vào vốn từ vựng của bạn"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "Học bằng simpler dễ như thế nào đối với bạn?",
+      "VeryEasy": "Rất dễ! Tôi thích lắm!",
+      "PrettyEasy": "Khá là dễ",
+      "INeedMoreTime": "Tôi cần thêm thời gian để trả lời câu hỏi này"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "Bạn cần gói Premium để truy cập vào bài tập này",
+      "PracticalExercices": "Các bài tập thực hành trong mọi bài học sẽ giúp bạn học <b>nhanh hơn gấp ba lần</b>!",
+      "ContinueWithPremiumFinish": "Tiếp tục với Premium"
+    },
+    "DailyGoal": {
+      "Title": "Mục tiêu ngày",
+      "MinutesShort": "{minutes} phút",
+      "Stats": {
+        "Title": "Học <b>{value}</b> phút mỗi ngày để tiến bộ nhanh hơn",
+        "TimePerDay": "Đã học hôm nay",
+        "TimePerWeek": "Đã học tuần này",
+        "Minutes": {
+          "zero": "{value} phút",
+          "one": "{value} phút",
+          "few": "{value} phút",
+          "other": "{value} phút"
+        },
+        "MinutesYesterday": {
+          "zero": "Hôm qua: {value} phút",
+          "one": "Hôm qua: {value} phút",
+          "few": "Hôm qua: {value} phút",
+          "other": "Hôm qua: {value} phút"
+        },
+        "MinutesLastWeek": {
+          "zero": "Tuần trước: {value} phút",
+          "one": "Tuần trước: {value} phút",
+          "few": "Tuần trước: {value} phút",
+          "other": "Tuần trước: {value} phút"
+        },
+        "ChangeGoal": "Thay đổi mục tiêu",
+        "CompletedGoalLabel": "Tuyệt vời!"
+      },
+      "SetGoal": {
+        "Title": "Đặt mục tiêu hàng ngày",
+        "MinutesPerDay": "{value} phút mỗi ngày",
+        "EasyLevel": "Từ từ",
+        "MediumLevel": "Tự tin",
+        "HighLevel": "Bản lĩnh",
+        "DifficultLevel": "Bất khuất",
+        "SpeakingMessage": "<b>Mỗi một phút</b> khám phá ứng dụng sẽ giúp bạn hiểu sâu hơn về tiếng Anh!"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "Chia sẻ với bạn bè!",
+      "Subtitle1": "Giúp họ tìm hiểu về Simpler",
+      "Title2": "Chia sẻ kỷ lục!",
+      "Subtitle2": "Truyền cảm hứng cho bạn bè của bạn",
+      "Title3": "Chia sẻ quá trình tiến bộ!",
+      "Subtitle3": "Hãy là tấm gương cho bạn bè của bạn",
+      "Title4": "Bạn thấy mình có tiến bộ?",
+      "Subtitle4": "Hãy chia sẻ ấn tượng của mình",
+      "Title5": "Bạn thích học?",
+      "Subtitle5": "Hãy biến nó thành trào lưu",
+      "Title6": "Kết quả xuất sắc!",
+      "Subtitle6": "Hãy chia sẻ về thành tích của bạn",
+      "ShareButton": "Chia sẻ",
+      "ContinueButton": "Tiếp tục"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "chuỗi ngày liên tiếp",
+        "few": "chuỗi ngày liên tiếp!",
+        "many": "chuỗi ngày liên tiếp!",
+        "other": "chuỗi ngày liên tiếp!"
+      },
+      "Title1": "Tôi trau dồi tiếng Anh mỗi ngày",
+      "Title2": "Tôi muốn nói tiếng Anh thật hay",
+      "Title3": "Tiếng Anh của tôi tiến bộ từng ngày",
+      "Title4": "Tôi đến gần hơn với mục tiêu của mình mỗi ngày!"
+    },
+    "SuperDay": {
+      "Title": "Đây là {number} Super Day của tôi trong app Simpler!",
+      "Subtitle": "Các từ vựng mới của tôi: {words}"
+    },
+    "Planet": {
+      "Title": "Tôi đã chiến thắng thứ hạng và bay đến hành tinh {planetname}"
+    },
+    "Rating": {
+      "Title2": "Tôi đang trong top mười!",
+      "Title3": "Tôi đang trong top ba!",
+      "Title1": "Tôi sẽ lên tới ngôi vị đầu bảng!",
+      "Title4": "Tôi đang ở đỉnh cao đầu bảng!",
+      "Subtitle": "Hãy hỗ trợ tôi trong quá trình học tiếng Anh"
+    },
+    "Detective": {
+      "Title": "Tôi đã giải được vụ —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "Những câu chuyện trinh thám",
+      "Subtitle": "Chọn vụ án và cải thiện kỹ năng đọc - nghe của bạn",
+      "A2Title": "Dành cho lính mới",
+      "B1Title": "Thử thách hơn nữa",
+      "B2Title": "Trình độ Pro",
+      "C1Title": "Dành cho thiên tài",
+      "CasesSolved": "SỐ VỤ ĐÃ GIẢI {current}/{total}",
+      "Recomend": "Gợi ý cho bạn!",
+      "ReadNow": "Đang đọc",
+      "StarsAmount": "{earned}/{total} sao"
+    },
+    "Phrase": {
+      "IntroTitle": "Tóm Tắt",
+      "TrueFalseQuestionTitle": "Bạn biết gì cho đến tận bây giờ?",
+      "ExplanationTitle": "Tìm hiểu thêm",
+      "CheckYourself": "Tự kiểm tra"
+    },
+    "Person": {
+      "SuspectStatus": "Đang bị nghi ngờ",
+      "InnocentStatus": "Vô tội"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "Nhiệm vụ hoàn thành!",
+        "SubtitleNeutral": {
+          "zero": "Bạn đã trả lời đúng <g>0 câu hỏi</g>",
+          "one": "Bạn đã trả lời đúng <g>{stars} câu hỏi</g>",
+          "few": "Bạn đã trả lời đúng <g>{stars} câu hỏi</g>",
+          "other": "Bạn đã trả lời đúng <g>{stars} câu hỏi</g>"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "Bạn đã giải quyết tình huống này trong lần thử thứ ba. Phần thưởng là bạn là 1 doughnut!",
+        "SubtitleGood": "Bạn đã giải quyết tình huống này trong lần thử thứ hai. Phần thưởng là bạn là 2 doughnut!",
+        "SubtitleExcellent": "Bạn đã giải quyết tình huống này trong lần thử đầu tiên. Phần thưởng của bạn là 3 doughnut!"
+      },
+      "WitnessStatus": {
+        "Title": "Bạn đã đặt câu hỏi cho nhân chứng",
+        "Subtitle": "Chọn trạng thái khả thi"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "Bạn dự định sẽ bắt giữ ai?",
+        "DonutsInfoText": "Câu trả lời chính xác sẽ mang lại cho bạn \n",
+        "DonutsInfoDialogTitle": "Nhận các doughnut khi trả lời chính xác",
+        "DonutsInfoFirstTry": "Ở lần thử đầu tiên",
+        "DonutsInfoSecondTry": "Ở lần thử thứ hai",
+        "DonutsInfoThirdTry": "Ở lần thử thứ ba hoặc nhiều hơn",
+        "Donuts": {
+          "one": "{value} doughnut",
+          "few": "{value} doughnut",
+          "other": "{value} doughnut"
+        },
+        "ResultRightTitle": "Tình huống đã được giải quyết!",
+        "ResultWrongTitle": "Bạn đã bắt giữ sai nghi phạm"
+      }
+    },
+    "Rate": {
+      "rateTitle": "Bạn có thích câu chuyện này không?",
+      "rateSubtitle": "Bạn thấy nó thú vị và hữu ích như thế nào?",
+      "rateButtonLabel": "Đánh giá",
+      "goodRateTitle": "Cám ơn bạn đã phản hồi!",
+      "goodRateSubtitle": "Chúc may mắn với tình huống tiếp theo của bạn!"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "Đọc hiểu văn bản",
+      "WordsCountStatTitle": "Đọc từ",
+      "ChooseSuspect": "Chọn thủ phạm",
+      "OrContinue": "hoặc tiếp tục điều tra",
+      "Caught": "Lộ tẩy!",
+      "Finished": "Hoàn tất điều tra",
+      "TakeMinimum2": "Thu thập tối thiểu {amount} sao trong Các Cuộc Phỏng Vấn để tìm ra thủ phạm",
+      "Stars": "{current} / {total} SAO",
+      "StarsCollected": "Bạn đã thu thập được {amount} sao ✅",
+      "Interrogate": "Phỏng vấn",
+      "InterrogateWitness": "Phỏng vấn nhân chứng<br><b>{name}</b>"
+    },
+    "Translation": {
+      "Article": {
+        "a": "mạo từ không xác định a/an chỉ một đối tượng không xác định",
+        "the": "mạo từ xác định the chỉ cho đối tượng mà người đọc/người nghe đã biết tới"
+      },
+      "ProperName": "Tên riêng không được dịch"
+    },
+    "Tutorial": {
+      "Words": "Ấn 👆 lên các từ mà bạn không biết để xem bản dịch và thêm vào danh sách học",
+      "Audio": "Giảm chậm 🐢 tốc độ phát lời khai của nhân chứng để hiểu rõ hơn nội dung họ đang nói!"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "Mở rương chứa từ vựng trong ngày",
+    "CompletePreviousTaskPopup": "Trước tiên phải hoàn tất nhiệm vụ trước đó",
+    "LessonRing": {
+      "OpenButton": "Chọn"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "Đánh giá việc học ngôn ngữ"
+    },
+    "Certificate": {
+      "Certificate": "Chứng chỉ",
+      "GetCertificate": "Nhận chứng chỉ",
+      "PopUpNote": "Nhận 3 sao ở tất cả bài tập để nhận chứng chỉ của bạn",
+      "ShareButton": "Chia sẻ",
+      "YourCertificateHeader": "Chứng chỉ của bạn",
+      "LinkToCertificate": "Liên kết đến chứng chỉ của bạn:",
+      "EnterDataText": "Nhập tên của bạn để lấy chứng chỉ",
+      "CopiedToClipboard": "Đã được sao chép",
+      "SavedToCameraRoll": "Đã lưu vào Hình Ảnh",
+      "ErrorSaveToCameraRoll": "Có lỗi xảy ra: chứng chỉ đã không được lưu. Hãy kiểm tra mục cài đặt của bạn và đảm bảo bạn đã kích hoạt quyền truy cập vào Hình Ảnh.",
+      "ErrorCreate": "Có lỗi xảy ra: không thể tạo chứng chỉ",
+      "BannerDescription": "Hoàn thành tất cả Bài Học, các bài học Thực Hành và điểm kiểm tra để lấy chứng chỉ",
+      "ActiveLevel": "Cấp hiện tại",
+      "Download": "Tải xuống",
+      "AppBarTitle": "Chứng chỉ của bạn",
+      "Proficiency": "Cấp {value}"
+    }
+  },
+  "Lesson": {
+    "Words": "Từ",
+    "Rule": "Ngữ Pháp",
+    "Training": "Thực hành",
+    "CancelTaskTitle": "Bạn có muốn thoát?",
+    "CancelTaskSubtitle": "Tiến trình hiện tại sẽ bị mất.",
+    "WordPartTitle": "Từ vựng mới",
+    "WordPartSubTitle": "<b>Các hình minh họa của chúng tôi</b> sẽ giúp bạn ghi nhớ từ mới vĩnh viễn",
+    "RulePartTitle": "Ngữ pháp mới",
+    "RulePartSubTitle": "<b>Các công thức của chúng tôi</b> sẽ giúp bạn hiểu rõ ngữ pháp nhanh chóng",
+    "RuleTrainingPartTitle": "Thực hành",
+    "RuleTrainingPartPremiumLockedTitle": "Thực hành",
+    "RuleTrainingPartSubTitle": "<b>Các bài tập của chúng tôi</b> sẽ giúp bạn biến kiến thức thành phản xạ",
+    "WordsFinishTitle": "Bạn vừa học thêm từ vựng mới!",
+    "WordsFinishSubTitle": "Chúng đã được bổ sung vào Từ Điển của bạn",
+    "RuleFinishTitle": "Bạn vừa học thêm ngữ pháp mới!",
+    "RuleFinishSubTitle": "Thực hành thôi nào",
+    "RuleTrainingFinishTitle": "Bài học hoàn tất!",
+    "RuleTrainingFinishSubTitle": "Bạn đã học được thêm {words} từ và {rules} quy tắc ngữ pháp",
+    "Finish": {
+      "AllRc": "THƯỞNG",
+      "Moment": "RẤT NHANH",
+      "Fast": "NHANH",
+      "Slow": "ỔN",
+      "Ideal": "HOÀN HẢO",
+      "Great": "TUYỆT VỜI",
+      "Good": "TỐT"
+    },
+    "InsertWord": {
+      "MuteTitle": "Hoàn thành bản dịch",
+      "SoundTitle": "Bạn nghe thấy gì?"
+    },
+    "Dialog": {
+      "Title": "Nghe và trả lời",
+      "ChooseAnswer": "Chọn đáp án phù hợp",
+      "GoodAnswer": "Bạn đang thể hiện rất tốt!"
+    },
+    "AnswersStreak": "{amount} đáp án đúng liên tiếp!"
+  },
+  "ChestOpen": {
+    "LearnWords": "Học các từ vựng",
+    "OpenNewWords": "Mở các từ mới",
+    "ThemeOfTheDay": "Chủ đề trong ngày:"
+  },
+  "ChestFutureReminder": {
+    "Title": "Cùng tùy biến <b>số từ trong ngày</b> cho ngày mai thôi nào",
+    "SubTitle": "Thao tác này sẽ giúp việc học của bạn thêm phần thú vị và thuận tiện"
+  },
+  "ChestSurvey": {
+    "Title1": "Học từ vựng mới đối với tôi thật dễ làm sao",
+    "Title2": "Từ vựng hôm nay thật bổ ích đối với tôi",
+    "Title3": "Ngày mai, tôi muốn học tự vựng thuộc chủ đề mới!",
+    "SubTitle": "Bạn đồng ý với khẳng định này như thế nào?",
+    "SaveTitle": "Đang lưu phần trả lời của bạn"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "Từ vựng mới trong ngày sẽ chào đón bạn vào buổi sáng",
+    "ButtonTitle": "Nhắc nhở tôi nhé"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "Từ vựng mới",
+    "FindeWordsPairsTitle": "Ghép từ tương ứng",
+    "Smashed": "Xáo trộn",
+    "AudioTaskBtnTitle": "Thực hành nghe",
+    "TryAutioTaskForFree": "Thử thực hành nghe miễn phí"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "Học thêm từ vựng mới!",
+    "OpenSecondSubtitle": "Mở rương Premium và nhận thêm gấp đôi số từ vựng trong ngày",
+    "OpenSecondSubtitlePremium": "Mở ra phần thứ hai của kho từ vựng trong ngày",
+    "Premium": "Với Premium"
+  },
+  "SelectAudioTask": {
+    "Title": "Bạn nghe thấy gì?"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "Được đề xuất ôn tập",
+    "WelcomePopupSubtitle": "Màu đỏ chỉ những từ bạn đã chọn sai"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "Chọn bản dịch"
+    },
+    "PairTask": {
+      "InitialTitle": "Cùng ôn lại nào"
+    },
+    "AddWords": {
+      "Header": "Chọn từ vựng để ôn lại sau",
+      "DoNotAddWordsButtonText": "Đừng thêm từ",
+      "AddWordsButtonText": {
+        "one": "Thêm {value} từ",
+        "few": "Thêm {value} từ",
+        "other": "Thêm {value} từ"
+      },
+      "SelectAllButtonText": "Chọn tất cả từ",
+      "UnselectAllButtonText": "Hủy lựa chọn"
+    },
+    "AddedWords": {
+      "one": "Bạn đã thêm {value} từ mới vào Sổ Tay",
+      "few": "Bạn đã thêm {value} từ mới vào Sổ Tay",
+      "other": "Bạn đã thêm {value} từ mới vào Sổ Tay"
+    },
+    "WriteWord": {
+      "TaskTitle": "Nhập vào bản dịch",
+      "Help": "Trợ giúp"
+    },
+    "SpeechWord": {
+      "TaskTitle": "Nói bằng tiếng Anh",
+      "ErrorTitle": "Có lỗi xảy ra",
+      "NoSoundService": "Đọc chính tả không khả dụng trên thiết bị của bạn",
+      "PermissionPopup": "Để mở bài tập này, hãy cấp quyền truy cập cho mic đàm thoại và Bluetooth để kết nối tới tai nghe",
+      "PermissionPopupConfirmBtn": "Tốt",
+      "GoToSettings": "Đi đến mục Cài Đặt",
+      "SoundRecognitionDisabled": "Truy cập vào mic đàm thoại đã bị vô hiệu hóa. Hãy đi đến mục Cài Đặt để kích hoạt quyền truy cập",
+      "DictationPopup": "Vui lòng vào Cài đặt để bật tính năng đọc chính tả và thêm hỗ trợ ngôn ngữ tiếng Anh"
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "{value} đáp án liên tục",
+      "few": "{value} đáp án liên tục",
+      "other": "{value} đáp án liên tục"
+    },
+    "Bonus": "Thưởng <b>+{count}</b> Rocketcoins"
+  },
+  "RulesTask": {
+    "CreatePhrase": "Tạo một cụm từ",
+    "CreatePhrases": "Xếp thành cụm từ",
+    "PopupNewWord": "Từ mới"
+  },
+  "Practice": {
+    "ChouseTranslation": "Chọn bản dịch",
+    "DisableSoundButtonTurnOff": "Tôi không thể lắng nghe ngay lúc này",
+    "DisableSoundButtonTurnOn": "Bật âm thanh"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "Bài tập toàn tất!",
+    "FinishCheckPassed": "Kiểm tra hoàn tất!",
+    "TryBetter": "Hãy cố gắng hoàn thành bài tập với kết quả tốt hơn",
+    "WellDone": "Bạn đã học nội dung tài liệu rất tốt"
+  },
+  "Dialog": {
+    "FinishComplete": "Bài tập toàn tất!",
+    "FinishPassed": "Hội thoại hoàn tất!"
+  },
+  "Vocabulary": {
+    "CancelLearned": "Từ đã đưa vào Đã Học",
+    "CancelLearning": "Từ đã đưa vào Đang Học",
+    "Learning": "Tôi đang học",
+    "Knew": "Đã học",
+    "SortDateDescending": "Cũ nhất",
+    "SortDate": "Gần đây nhất",
+    "SortAlphabetDescending": "Bảng chữ cái A-Z",
+    "SortAlphabet": "Bảng chữ cái Z-A",
+    "Test": "Kiểm tra",
+    "Sort": "Sắp xếp theo",
+    "SortFinished": {
+      "one": "{value} từ đã được chuyển sang Đã học",
+      "two": "{value} từ đã được chuyển sang Đã học",
+      "few": "{value} từ đã được chuyển sang Đã học",
+      "other": "{value} từ đã được chuyển sang Đã học"
+    },
+    "SortFinishedNoWords": "Tuyệt vời! Tất cả các từ vựng còn trong mục \"Tôi đang học\"",
+    "SortRemaining": "Còn lại {value} từ để kiểm tra",
+    "SortWords": "Kiểm tra thêm {value} từ vựng nữa",
+    "BackToWords": "Thoát",
+    "ContinueSort": "Tiếp tục kiểu sắp xếp trước đó?",
+    "ResetSort": "Bắt đầu lại",
+    "SelectPairs": "Ghép từ tương ứng",
+    "SelectLearning": "Chọn từ vựng để đưa về Đang học",
+    "LearnWordsAdded": {
+      "one": "{value} từ đã được chuyển sang Đang học",
+      "few": "{value} từ đã được chuyển sang Đang học",
+      "other": "{value} từ đã được chuyển sang Đang học"
+    },
+    "TestFinishedNoWords": "Xuất sắc! Bạn hiểu hết toàn bộ các từ!",
+    "WordsTestRemain": {
+      "one": "Còn lại {value} từ để kiểm tra",
+      "few": "Còn lại {value} từ để kiểm tra",
+      "other": "Còn lại {value} từ để kiểm tra"
+    },
+    "NextTest": {
+      "one": "Kiểm tra thêm {value} từ vựng nữa",
+      "few": "Kiểm tra thêm {value} từ vựng nữa",
+      "other": "Kiểm tra thêm {value} từ vựng nữa"
+    },
+    "ContinueTest": "Tiếp tục bài kiểm tra trước đó?",
+    "Words": "Từ vựng của bạn",
+    "Rules": "Ngữ pháp của bạn",
+    "EmptyHeader": "Chưa có gì ở đây",
+    "CompleteFirstLesson": "Hoàn thành Bài Học 1 để có các bài học thực hành",
+    "RulesExample": "Ví Dụ:",
+    "SortRepeat": "Thời gian chờ để ôn lại",
+    "Headers": {
+      "Today": "Hôm nay",
+      "Yesterday": "Ngày mai",
+      "DaysAgo": {
+        "few": "{amount} ngày trước",
+        "other": "{amount} ngày trước"
+      },
+      "LastWeek": "Tuần trước",
+      "WeekAgo": "{amount} tuần trước",
+      "MoreThenMonthAgo": "Hơn một tháng trước",
+      "DaysUntilRepeat": {
+        "one": "Còn 1 ngày nữa là ôn lại",
+        "few": "Còn {amount} ngày nữa là ôn lại",
+        "other": "Còn {amount} ngày nữa là ôn lại"
+      },
+      "WeeksUntilRepeat": {
+        "one": "Còn 1 tuần nữa là ôn lại",
+        "few": "Còn {amount} tuần nữa là ôn lại",
+        "other": "Còn {amount} tuần nữa là ôn lại"
+      },
+      "TimeToRepeat": "Đã đến lúc để ôn lại"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "Bạn đã ôn lại {amount} từ",
+      "SuccsessfulRepeatRules": {
+        "one": "Bạn đã thực hành thành công {value} quy tắc:",
+        "other": "Bạn đã thực hành thành công {value} quy tắc:"
+      }
+    },
+    "MarkAsLearned": "Đánh dấu đã học",
+    "ReturnToStudy": "Đưa trở lại bài học",
+    "LearnedTititleWords": {
+      "one": "{value} từ đã học",
+      "few": "{value} từ đã học",
+      "other": "{value} từ đã học"
+    },
+    "LearnedTititleRules": {
+      "one": "{value} quy tắc đã học",
+      "few": "{value} quy tắc đã học",
+      "other": "{value} quy tắc đã học"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "Thêm {value} từ nữa từ một rương",
+        "few": "Thêm {value} từ nữa từ một rương",
+        "other": "Thêm {value} từ nữa từ một rương"
+      },
+      "Subtitle": {
+        "one": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ",
+        "few": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ",
+        "other": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ"
+      },
+      "Button": "Mở một rương"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "Thêm {value} từ nữa từ các câu chuyện Trinh Thám",
+        "few": "Thêm {value} từ nữa từ các câu chuyện Trinh Thám",
+        "other": "Thêm {value} từ nữa từ các câu chuyện Trinh Thám"
+      },
+      "Subtitle": {
+        "one": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ",
+        "few": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ",
+        "other": "Để bắt đầu bài học thực hành mới, bạn cần tối thiểu {value} từ"
+      },
+      "Button": "Mở một câu chuyện"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours} tiếng",
+        "other": "{hours} tiếng"
+      },
+      "GoodLabel": "TỐT",
+      "GreatLabel": "TUYỆT VỜI",
+      "RecordLabel": "KỶ LỤC",
+      "NewWordsTitle": "Từ mới",
+      "NewRulesTitle": "Quy tắc ngữ pháp mới",
+      "RepeatRulesTitle": "Quy tắc ngữ pháp đã thực hành",
+      "RepeatWordsTitle": "Từ đã ôn tập",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "Chuyển từ bạn đã biết vào mục Đã Học",
+        "CheckLearnedWords": "Kiểm tra mức độ hiểu biết các từ vựng này"
+      }
+    },
+    "AddNewWords": {
+      "Title": "Thêm từ mới",
+      "Story": "Câu chuyện",
+      "Lesson": "Bài học"
+    },
+    "BengauseDescription": "Thời gian chờ đến nhiệm vụ ôn tập tiếp theo sẽ tăng dần. Như vậy, bạn sẽ nhớ từ vựng tốt hơn!",
+    "CorrectMistakes": "Sửa lại các lỗi sai",
+    "CollectWordTask": {
+      "Title": "Thực hành dịch",
+      "Subtitle": "Luyện từ vựng khó"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "Chỉnh sửa tên",
+      "Description": "Tạo một cái tên độc nhất để thi đua với những người dùng khác"
+    },
+    "Settings": {
+      "ChangeLevel": "Bạn có muốn thay đổi cấp độ của mình không?",
+      "RateApp": "Đánh giá ứng dụng để giúp người dùng khác tìm thấy nó!"
+    }
+  },
+  "Settings": {
+    "Title": "Cài đặt",
+    "Level": "Cấp độ",
+    "Problem": "Tôi có một vấn đề",
+    "Premium": {
+      "Title": "Học nhanh hơn nhờ các tính\nnăng Premium",
+      "Action": "Nâng cấp ngay"
+    },
+    "SuggestText": "Hãy gửi cho chúng tôi ý tưởng cải thiện Simpler của bạn ...",
+    "SelectLevel": {
+      "Completed": "Đã hoàn thành: {percent}%",
+      "Themes": "Chủ đề cấp độ"
+    },
+    "Faq": {
+      "NoSameProblem": "Không cái nào trên đây?",
+      "WriteToUs": "Gửi email cho chúng tôi",
+      "CantFindQuestion": "Không hữu ích?"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "Email",
+    "RegisterButton": "Đăng ký"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "Thêm ảnh hồ sơ",
+    "ChangeAvatarButton": "Thay đổi ảnh hồ sơ",
+    "NamePlaceholder": "Tên",
+    "NameHint": "Tên",
+    "TakePhoto": "Chụp một ảnh",
+    "ChousePhoto": "Chọn từ Hình Ảnh",
+    "NameError": "Nhập tên",
+    "EditTitle": "Chỉnh sửa"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "KHU VỰC QUÁN QUÂN",
+      "BottomDivider": "KHU VỰC GIÁNG CẤP",
+      "FirstGrade": "Thuyền trưởng",
+      "SecondGrade": "Thuyền phó",
+      "ThirdGrade": "Hoa tiêu trưởng",
+      "FourthGrade": "Kỹ sư trưởng",
+      "FifthGrade": "Bếp trưởng",
+      "Earn": "Nhận Rocketcoin"
+    },
+    "Avatar": {
+      "Title": "Thêm ảnh hồ sơ",
+      "Subtitle": "Bạn sẽ được thưởng bằng <b>10 Rocketcoin</b>. Càng kiếm được nhiều Rocketcoin, bạn sẽ càng có vị trí cao hơn trong bảng điểm!",
+      "AddPhoto": "Thêm ảnh và nhận thưởng",
+      "SkipPhoto": "Tiếp tục và không nhận thưởng"
+    },
+    "Messages": {
+      "MessageFrom": "Tin nhắn từ {name}"
+    },
+    "Register": {
+      "AuthText": "Học tiếng Anh và thi đua với những người dùng khác"
+    },
+    "Rating": {
+      "ToStartNotification": "Trong {days} {number} người dùng giỏi nhất sẽ bay đến hành tinh {planet}",
+      "ToStart": "{value} đến khi triển khai",
+      "Time": {
+        "Days": {
+          "one": "{value} ngày",
+          "few": "{value} ngày",
+          "many": "{value} ngày",
+          "other": "{value} ngày"
+        },
+        "Hours": {
+          "one": "{value} giờ",
+          "few": "{value} giờ",
+          "many": "{value} giờ",
+          "other": "{value} giờ"
+        },
+        "Minute": {
+          "one": "{value} phút",
+          "few": "{value} phút",
+          "other": "{value} phút"
+        }
+      },
+      "Compete": "Đua top trong bảng xếp hạng!",
+      "Planet": "Hành tinh {name}",
+      "BestHeader": "Top {number} sẽ bay đến hành tinh này",
+      "TrainingButton": "Bài học thực hành",
+      "Analyze": {
+        "Tittle": "Tạo bài tập...",
+        "Description1": "Hoàn thành nhiều bài học hơn để mở khóa các bài tập mới",
+        "Description2": "Bạn càng thực hành nhiều, bạn càng nhớ nội dung tốt hơn",
+        "Description3": "Bí quyết đưa tới thành công là thực hành thường xuyên. Bạn đang thể hiện rất tuyệt vời!",
+        "Description4": "Học tiếng Anh không hề khó. Bạn có thể làm được!"
+      },
+      "NoInternet": {
+        "Tittle": "Mất kết nối...",
+        "Description": "Để xem vị trí của bạn trên bảng điểm, hãy kiểm tra kết nối Internet"
+      },
+      "Minimum": {
+        "TitleLesson": "Hoàn thành bài học",
+        "Description": "Nó sẽ giúp bạn xác định vị trí của mình trên phi hành đoàn",
+        "LessonButton": "Đi thôi!",
+        "GetCoins": "Kiếm {count} RocketCoins để hoàn thành các bài học và câu chuyện Trinh Thám hoặc thực hành trong Sổ Tay",
+        "MinimumTitle": "Kiếm tối thiểu"
+      },
+      "NeedLicence": {
+        "Title": "Nhận lại giấy phép của bạn",
+        "Description": "Kiếm {count} RocketCoins để nhận lại giấy phép của bạn và tiếp tục nhiệm vụ nghiên cứu"
+      },
+      "Completed": {
+        "RepeatButton": "Thực hiện lần nữa",
+        "GoodResult": "Bạn đã làm tốt ngoài sức tưởng tượng và giành được vị trí {place}!",
+        "ExploreButton": "Khám phá hành tinh",
+        "OhNo": "Ôi không, họ đang bay đi xa mà không có bạn!",
+        "BadRsult": "Bạn đã giành được vị trí {place}. Có vẻ như bạn sẽ giữ vị trí này cho tới nhiệm vụ tiếp theo."
+      },
+      "LostLicence": {
+        "Title": "Chúng tôi rất tiếc!",
+        "Description": "Bạn đã hoàn thành ở vị trí {place} và để mất giấy phép phi hành gia của mình. Kiếm {coins} RocketCoin để tham gia vào nhiệm vụ kế tiếp."
+      },
+      "LicenceReturned": {
+        "Title": "Giấy phép đã được khôi phục!",
+        "Description": "Bạn đã làm rất tốt! Giờ đây bạn có thể tiếp tục nhiệm vụ tìm kiếm công nghệ mới của mình."
+      },
+      "PlanetInfo": {
+        "HintText": "Vào cuối cuộc hội thoại, bạn có thể thêm từ vào Sổ Tay",
+        "CompleteTaskButton": "Hoàn tất"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "Thực hành nhanh",
+          "Description": "Học cách chọn ra hình thức từ chính xác một cách nhanh chóng"
+        },
+        "Association": {
+          "Title": "Các liên kết từ",
+          "Description": "Học cách suy nghĩ bằng tiếng Anh"
+        },
+        "ReadingAndPerception": {
+          "Title": "Kiểm tra Oxford",
+          "Description": "Phát triển các kỹ năng đọc và chút ý chi tiết của bạn"
+        },
+        "TrueOrFalse": {
+          "Title": "Đúng hay sai",
+          "Description": "Cải thiện các kỹ năng đọc và suy nghĩ có logic"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "Đừng để tụt lại phía sau!"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "Hãy tìm tất cả các anh hùng!",
+      "Description": "Giành chiến thắng trong các cuộc thi và khám phá 10 hành tinh. Tìm ra mọi anh hùng cũng như công nghệ của họ để nâng cấp tàu vũ trụ của bạn.",
+      "Counter": "Số anh hùng đã tìm thấy: {earned}/{count}",
+      "Award": "Thưởng",
+      "Details": "Thông tin chi tiết"
+    }
+  },
+  "AlienInfo": {
+    "Button": "Bắt đầu cuộc hội thoại"
+  },
+  "AlienDialog": {
+    "CompleteButton": "Hoàn tất",
+    "FriendlinessTitle": "Mức độ thân thiện",
+    "FriendlinessDescription": "Để có được công nghệ mới. hãy xem chỉ báo mức độ thân thiện của {name}",
+    "SuccessButton": "Nhận phần thưởng",
+    "FailTitle": "Nếu bạn không rời đi, hành tinh này sẽ tuyên bố chiến tranh",
+    "FailButton": "Rời khỏi hành tinh này",
+    "NewTechnology": "Công nghệ mới!",
+    "StudyButton": "Kiểm tra"
+  },
+  "TruthTask": {
+    "Question": "Tuyên bố này có đúng không?"
+  },
+  "OxfordTask": {
+    "Question": "Chọn đáp án đúng nhất"
+  },
+  "AssociationTask": {
+    "Question": "Chọn từ phù hợp với những kết hợp này"
+  },
+  "QuickTask": {
+    "Question": "Điền vào chỗ trống"
+  },
+  "GoalProgress": {
+    "Title": "Tiến trình",
+    "Banners": {
+      "ComeBackTomorrow": "Quay trở lại vào ngày mai để duy trì chuỗi của bạn",
+      "TakeLessons": "Hoàn thành các bài học để học mọi chủ đề trong khóa học",
+      "ScoreCoins": "Kiếm thêm điểm trong các bài học, Sổ Tay và chuyện Trinh Thám"
+    },
+    "CoinStats": {
+      "SingleHeader": "Bạn có {value} RC",
+      "SingleCaption": "{value} RC tuần này",
+      "SingleCaptionLocked": "Tham gia vào cuộc thi để kiếm thêm RocketCoins",
+      "MultiHeader": "RC trong một tuần",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "Chuỗi liên tiếp hiện tại",
+      "CurrentStreak": "Chuỗi\nhiện tại",
+      "MaxStreak": "Chuỗi\nkỷ lục",
+      "Days": {
+        "one": "{value} ngày",
+        "few": "{value} ngày",
+        "many": "{value} ngày",
+        "other": "{value} ngày"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "Đổi cấp"
+    },
+    "LearnProgressCompare": {
+      "Title": "Tiến trình của bạn"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "Thói quen tốt cho\ntrẻ em và người lớn!"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "Cấp quyền truy cập vào mic đàm thoại",
+      "BodyIos": "Để hoàn thành bài tập này, Simpler cần có quyền truy cập vào mic đàm thoại. Vui lòng bật quyền truy cập cho Simpler trong mục Cài Đặt > Riêng Tư > Micro.",
+      "BodyAndroid": "Để hoàn thành bài tập này, Simpler cần có quyền truy cập vào mic đàm thoại"
+    },
+    "Title": "Nghe và lặp lại",
+    "SkipIt": "Tạm thời bỏ qua",
+    "AlmostHappened": "Gần đúng rồi!",
+    "TryAgain": "Thử lần nữa nhé",
+    "PressAndSpeak": "Ấn và nói",
+    "CantSpeak": "Tôi không thể nói",
+    "GoodSpeaker": "Diễn giả xuất sắc!",
+    "YouTrainingManyTimes": {
+      "few": "Bạn đã luyện phát âm {count} lần!",
+      "other": "Bạn đã luyện phát âm {count} lần!"
+    }
+  },
+  "LessonLoading": {
+    "Title": "Đang tải bài học",
+    "1": "Chìa khóa thành công là không ngừng học",
+    "2": "Bạn đang thể hiện rất tốt!",
+    "3": "Rèn luyện mỗi ngày",
+    "4": "Cố gắng ôn lại từ mà không mắc lỗi"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "Lỗi sai của tôi là gì?",
+    "ButtonCorrect": "Giải thích đáp án của tôi",
+    "AnswerDescription": "Giải thích đáp án",
+    "ContinueLesson": "Tiếp tục bài học",
+    "Error": "Đã có sự cố xảy ra... Vui lòng thử lại sau.",
+    "Onboarding": "Ấn vào nút này để biết lỗi sai",
+    "Premium": {
+      "Title": "Lấy lời giải thích cặn kẽ về bất kỳ lỗi sai nào",
+      "Description": "Hiểu rõ lỗi sai của bản thân giúp giảm thiểu khả năng mắc lỗi trở lại đến 74%",
+      "Reason1Title": "Giải thích lỗi sai được cá nhân hóa",
+      "Reason1Description": "Tiếp nhận các phản hồi cá nhân hóa trong quá trình học từ AI",
+      "Reason2Title": "Hiểu sâu các bài tập",
+      "Reason2Description": "Lấy thông tin giải thích chi tiết về các đáp án đúng từ AI",
+      "Get": "Lấy",
+      "MainReason": "Giải thích lỗi sai được cá nhân hóa"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "Đến giờ học rồi!",
+    "ReadyToLearn": "Sẵn sàng học chưa?",
+    "Have3Minutes": "Bạn có 3 phút không?",
+    "GoToLesson": "Vào bài học thôi!",
+    "TrainNow": "Luyện tập ngay nhé?",
+    "LetsLearn": "Cùng học nào!",
+    "TrainPlease": "Hãy luyện tập nhé!",
+    "SaveYourProgress": "Lưu tiến trình của bạn",
+    "DontBreakStreak": "Giữ chuỗi liên tiếp",
+    "TooLate": "Đã quá muộn rồi",
+    "ProtectStreak": "Bảo vệ chuỗi liên tiếp nhé!",
+    "LastChance": "Cơ hội cuối cùng!",
+    "Completed": "Chuỗi liên tiếp được kéo dài!",
+    "TimeToPractice": "Đến giờ luyện tập!",
+    "ReadyContinue": "Sẵn sàng tiếp tục chưa?",
+    "WakeSimplerUp": "Đánh thức Simpler",
+    "WeMissYou": "Chúng tôi nhớ bạn!",
+    "ProtectYourStreak": "Bảo vệ chuỗi liên tiếp",
+    "BurnYourStreak": "Thắp sáng chuỗi liên tiếp",
+    "KnowledgeFire": "Thắp sáng ngọn lửa tri thức",
+    "AddWidgetTitle": "Thêm tiện ích",
+    "AddWidgetDescription": "Chuỗi liên tiếp của bạn luôn hiển thị trước mắt!",
+    "AddWidgetInstructionTitle": "Cách thêm tiện ích 💡",
+    "AddWidgetStep1": "Nhấn và giữ vào khoảng trống trên màn hình chính",
+    "AddWidgetStep2": "Nhấn nút «+» hoặc «Tiện ích»",
+    "AddWidgetStep3": "Tìm tiện ích «Simpler» và nhấn «Thêm»",
+    "AddWidgetReady": "Xong rồi!",
+    "AddWidget": "Thêm tiện ích"
+  }
+}

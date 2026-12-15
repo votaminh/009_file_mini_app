@@ -1,0 +1,1302 @@
+{
+  "Common": {
+    "Yes": "是",
+    "No": "否",
+    "Ok": "好",
+    "Confirm": "确认",
+    "CorrectPlateText": "正确",
+    "WrongPlateCommonText": "错误",
+    "GoodJob": "干得漂亮！",
+    "Ideal": "完美！",
+    "RightPlateText": "正确答案",
+    "NextButton": "继续",
+    "ContinueButton": "继续",
+    "Close": "关闭",
+    "InternetError": "无法连接到服务器。请稍后重试",
+    "GooglePlayUnavailable": "Google Play 暂不可用。请确认应用商店已启用，然后重试。",
+    "GeneralError": "出了点问题... 请稍后再试",
+    "PaymentError": "付款失败。请稍后再试",
+    "TrueButtonTitle": "正确",
+    "FalseButtonTitle": "错误",
+    "Try": "试一试",
+    "Great": "太好了！",
+    "Begin": "开始",
+    "Repeate": "重试",
+    "Skip": "跳过",
+    "Lesson": "课程",
+    "Understand": "明白",
+    "Congratulations": "恭喜！",
+    "Save": "保存",
+    "RuleNumber": "语法 {number}",
+    "NotNow": "现在不",
+    "Check": "检查",
+    "Cancel": "取消",
+    "Registration": "注册",
+    "RestorePurchases": "恢复购买",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "打开",
+    "You": "您",
+    "Percent": "{value}%",
+    "GetPremium": "获得“高级版”",
+    "TermsOfService": "服务条款",
+    "PrivacyPolicy": "隐私政策",
+    "ContinueWithPremium": "继续使用“高级版”",
+    "Learn": "学习",
+    "ChangesSaved": "更改已保存",
+    "UserNamePlaceholder": "用户名",
+    "RetryAfterMinutes": {
+      "other": "请在 {minutes} 分钟后重试"
+    }
+  },
+  "StoryTask": {
+    "Title": "阅读并回答"
+  },
+  "LiveActivity": {
+    "Title": "完成任务！",
+    "FinishTitle": "回来继续保持学习“连续充电”纪录！",
+    "ContinueLesson": "继续"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> 或 <b>{word2}</b>",
+    "FinishIdeal": "您答对了所有问题！",
+    "FinishTitle0": "您几乎答对了所有问题！",
+    "FinishTitle1": "语法应该很简单！",
+    "FinishTitle2": "您很好地掌握了学习资料！",
+    "FinishTitle3": "这是一个很难的题目，但您处理得很好。",
+    "FinishTitle4": "您的知识库中又多了一条法则！",
+    "FinishTitle5": "看来这对您来说一点也不难！",
+    "FinishSubtitle0": "干得漂亮！",
+    "FinishSubtitle1": "继续保持！",
+    "FinishSubtitle2": "超棒！",
+    "FinishSubtitle3": "您做得很好！"
+  },
+  "Level": {
+    "Title": "选择您的水平",
+    "Description": {
+      "zero": "在已完成课程中，已通过 {value1} / {value2}",
+      "one": "在已完成课程中，已通过 {value1} / {value2}",
+      "few": "在已完成课程中，已通过 {value1} / {value2}",
+      "other": "在已完成课程中，已通过 {value1} / {value2}"
+    },
+    "Completed": "已完成：100%",
+    "Number": "第 {number} 关",
+    "Select": "前往此处",
+    "InvocationStart": "开始第一课",
+    "InvocationFinish": "完成课程",
+    "InvocationContinue": "开始课程"
+  },
+  "Report": {
+    "IncorrectSound": "音频错误",
+    "IncorrectTranslation": "翻译错误",
+    "AnswerWasCorrect": "我的答案正确",
+    "Send": "报告错误",
+    "ReportSent": "错误报告已发出",
+    "Comment": "评论"
+  },
+  "Training": {
+    "RepeatWords": "复习单词",
+    "DisableAudio": {
+      "Title": "音频任务将在剩余课程中禁用",
+      "SubTitle": "启用它们可以快速提高听力技能",
+      "Enable": "启用音频任务",
+      "Disable": "继续不执行音频任务"
+    }
+  },
+  "SuperDay": {
+    "Title": "超级日",
+    "Description": "恭喜！您学习了新词，复习了单词，学了新语法，还进行了练习！",
+    "GetStickers": "获取 Telegram 贴纸",
+    "Days": {
+      "zero": "{value} 天",
+      "one": "{value} 天",
+      "few": "{value} 天",
+      "other": "{value} 天"
+    },
+    "ForWeek": "本周",
+    "AtAll": "总计"
+  },
+  "TrainingDashBoard": {
+    "Title": "磨练技巧",
+    "LockTrainingDescription": "完成第一课，解锁培训课程",
+    "LockSubTitle": "暂不可用",
+    "ReturnToStudy": "返回课程",
+    "YourCollectionTitle": "您的收藏",
+    "WordsCount": {
+      "zero": "个单词",
+      "one": "个单词",
+      "few": "个单词",
+      "other": "个单词"
+    },
+    "RulesCount": {
+      "zero": "条语法",
+      "one": "条语法",
+      "few": "条语法",
+      "other": "条语法"
+    },
+    "TrainingDialog": {
+      "Title": "选择模式",
+      "SimpleModeTitle": "简单",
+      "WordsTraining": {
+        "AdvancedModeTitle": "进阶",
+        "AdvancedModeSubTitle": "测试和纠错"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "还有{amount}个单词需要复习",
+      "Button": "再复习{amount}个单词"
+    }
+  },
+  "Goal": {
+    "Days": {
+      "one": "天连续“充电”",
+      "few": "天连续“充电”",
+      "many": "天连续“充电”",
+      "other": "天连续“充电”"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "今天"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "定期知识检查"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "现在",
+        "PopUpTrial": {
+          "Title": "等等...",
+          "SubTitle": "您可以获得<b>14 天免费试用</b>",
+          "ButtonTitle": "开始试用",
+          "Info": "14 天免费，然后 {price}/年"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "获得“高级版”访问权限",
+    "Profitable": "史低",
+    "NoSubscription": "无需订阅",
+    "PerMonthJust": "{amount}/月",
+    "PerYear": "/年",
+    "PerMonth": "/月",
+    "PerForever": "/永远",
+    "Title": "每一节课的实践练习可帮助您学习快三倍！",
+    "TitleDetective": "扣人心弦的侦探故事，帮助您的词汇量增加多达5000个新词",
+    "TitleChest": "发现词汇的力量。每月学习多达600个新词！",
+    "TitleTraining": "通过新的练习和单词不断学习",
+    "TitleDialog": "沉浸式英语对话。从日常情况到角色扮演",
+    "TitleCheckpoint": "检验您的英语知识并记录您的进步",
+    "Hot": "热卖"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "您",
+      "RightColumnHeader": "高级版学员"
+    },
+    "SaleScreen": {
+      "Title": "激活高级版来加快学习进度",
+      "Monthly": "每月",
+      "Yearly": "每年",
+      "Forever": "永久",
+      "PerMonth": "{price} /月",
+      "FooterTitle": "更高效、更有趣、更快速",
+      "ButtonTitle": "获取高级版",
+      "Benefits": "物超所值",
+      "TotalPrice": "12 个月 * {price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "您已学习",
+    "HeaderTime": {
+      "one": "{time} 分钟",
+      "few": "{time} 分钟",
+      "many": "{time} 分钟",
+      "other": "{time} 分钟"
+    },
+    "SubTitleV1": "高级版学员在 {firstTime} 分钟内取得的进步相当于您在 {secondTime} 分钟内的进步",
+    "SubTitleV2": "高级版学员只需 {firstTime} 分钟就能取得与您相同的进步（少用 {secondTime} 分钟）",
+    "SubTitleV3": "高级版学员的进步速度是您的两倍，并且乐趣加倍",
+    "ButtonTitle": "加快学习速度",
+    "YourProgress": "您的进步",
+    "ProgressWithPremiumV1": "使用高级版\n的进步",
+    "FooterTitleV1": "不要浪费时间！",
+    "ToStayButton": "留在这里",
+    "FooterTitleV2": "别让他人超过您！",
+    "Progress": "进度",
+    "ProgressWithPremiumV2": "高级版学员",
+    "ProgressWithPremiumV3": "高级版学员",
+    "FooterTitleV3": "释放您的真正潜能"
+  },
+  "CloseApp": {
+    "Title": "这么快就要离开吗？",
+    "CancelButton": "再练习一下",
+    "ConfirmButton": "离开"
+  },
+  "FirstTest": {
+    "CardHeader": "句子正确吗？"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "给该应用程序评分，帮助其他用户找到它！"
+    },
+    "V1": {
+      "title": "喜欢Simpler吗？",
+      "bad": "请留下评论，以便我们可以使它变得更好！",
+      "good": "我们也觉得您很棒！请在{store}留下评论帮助其他用户找到我们"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "正在连接到服务器……RocketCoin不可用",
+    "Failure": "无法连接到服务器。RocketCoin尚未添加。"
+  },
+  "RatingPosition": {
+    "PositionUp": "您的排名上升！",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "继续使用",
+    "OpenOpportunities": "获得完全访问权限",
+    "SalePurchase": {
+      "Hint": "按12个月计划"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "特别优惠",
+      "ForeNewUsers": "仅限新用户",
+      "GetOffer": "获取优惠",
+      "PerMonth": "/月"
+    },
+    "ThemeSale": {
+      "Default": "只为有前途的学生提供超级折扣",
+      "Halloween": "如果您不怕学英语，就抓住这个大折扣机会",
+      "Columbus": "开拓新视野，用我们的特别优惠学习英语",
+      "NewYear": "开启人生新篇章！以超值折扣学习英语",
+      "ValentinesDay": "爱上英语。这个折扣将助您一臂之力！",
+      "LunarNewYear": "让您梦想成真！这个折扣将助您一臂之力！",
+      "StPatricDay": "学习英语——像爱尔兰人那样享受快乐",
+      "EarthHour": "用这个特别优惠节能减排并节省开支",
+      "SpaceDay": "英语是您最后的边疆！利用这个惊人的折扣征服它",
+      "AprilFools": "趁现在还来得及抓住这个折扣机会",
+      "ChildrenDay": "童年是学习的好时光。但是，您可以在 Simpler 上享受超值折扣。",
+      "LanguageDay": "在欧洲语言日获得超级折扣",
+      "BlackDay": "享受最佳英语课程的超值优惠",
+      "WomenDay": "我们为您送上欢乐……以及学习折扣！用 Simpler 成为英语高手！",
+      "SpringSale": "新的季节带来新的可能。我们为您提供春季最佳英语课程特别折扣，让您尽情释放一切可能！",
+      "LaborDay": "从工作中抽身出来，投资自己——享受最佳英语课程的劳动节折扣！",
+      "SummerSale": "夏季折扣火热进行中。用 Simpler 提高您的英语技能！",
+      "SolsticeDay": "庆祝一年中最长的一天，享受 Simpler 的绝佳折扣！",
+      "ChocolateDay": "与我们一起庆祝巧克力日——享受最佳英语课程折扣！",
+      "FriendsDay": "友谊让我们走到一起，就像英语一样！用我们的独家折扣优惠庆祝友谊日吧！",
+      "CatsDay": "喵~！立即享受高级访问权限的舒适折扣——就等您了！",
+      "HarvestDay": "在这个收获节用特别折扣收获您的知识！",
+      "SchoolDay": "重新拥抱教育，永远不会太晚。现在就抓住专属于您的高级版特别折扣！",
+      "FallSale": "秋叶落，储蓄忙！在这个秋天，用我们的特别优惠潜入英语世界！",
+      "CyberMonday": "科技改善了我们的生活，而我们的赛博周一折扣为的就是提升您的英语技能！",
+      "WinterSale": "不要让寒冷冻结您的进步——用我们火爆的英语课程冬季折扣来取暖吧！",
+      "StarsFestival": "用我们的“星星节”特别优惠让您的英语之旅熠熠生辉！",
+      "StarWarsDay": "愿折扣与您同在！"
+    },
+    "Banner": {
+      "Title": "您确定要错过这次优惠吗？",
+      "SubTitle": "促销即将结束。趁现在还可以享受{value}%的折扣减免。",
+      "PriceTitle": "<t>{fakePrice}</t> {price} /月"
+    },
+    "NewSale": {
+      "TitleV1": "以大折扣开始学习英语",
+      "TitleV2": "解锁“高级版”功能",
+      "EndSale": "🔥 直至优惠期结束 {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/月",
+      "PriceTitleAbout": "按12个月计划",
+      "ButtonLabel": "领取 80% 折扣"
+    },
+    "SuccessfulPurchase": {
+      "Title": "欢迎来到Simpler俱乐部",
+      "Subtitle": "每天练习，您的语言学习一定会有立竿见影的效果！",
+      "Button": "继续学习"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "在{store}中随时取消"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "5000 多个语法练习",
+        "SecondReason": "传奇侦探故事",
+        "ThirdReason": "阅读和听力练习",
+        "FourthReason": "双倍单词量",
+        "FifthReason": "无限制复习",
+        "SixthReason": "常规检查点"
+      },
+      "V11Title": "解锁“高级版”功能",
+      "FirstPurchaseTitle": "永久",
+      "SecondPurchaseTitle": "1个月",
+      "PerMonth": "1个月",
+      "V11ThirdPurchaseTitle": "12个月",
+      "HotSale": "惊爆秒杀",
+      "V11Label": "折扣价"
+    },
+    "DemoPopup": {
+      "Title": "如需进入操练，请激活“高级版”",
+      "Subtitle": "通过操练，您可以将语言的学习速度提高4倍！",
+      "StopPractice": "退出操练",
+      "DialogTitle": "如需进入会话，请激活“高级版”",
+      "DialogSubtitle": "会话可以帮助您练习现实生活中的对话",
+      "StopDialog": "退出会话",
+      "CheckpointTitle": "如需进入检查点，请激活“高级版”",
+      "CheckpointSubtitle": "检查点可以帮助您了解哪些内容已经学得很好，哪些内容需要更多练习",
+      "StopCheckpoint": "退出检查点",
+      "DetectiveTitle": "如需向证人提问，请激活“高级版”",
+      "DetectiveSubtitle": "进行真正的练习，提高您的听力技能，学习新单词",
+      "StopDetective": "停止调查"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "支付 Premium 费用即表示我同意付款和自动续费条款，详见 ",
+      "Offer": "要约",
+      "Button": "同意条款"
+    },
+    "EmailVerification": {
+      "Title": "请输入你的 email 地址，以便我们发送收据",
+      "FieldHint": "Email",
+      "Confirm": "同意条款并付款"
+    },
+    "Beeline": {
+      "HasBeelineButton": "我已有 Premium",
+      "GetPremiumButton": "我想获取 Premium",
+      "ActivationTitle": "激活\nPremium 使用权限",
+      "EnterPhone": "请输入你的手机号码",
+      "PremiumNotAllowed": "很抱歉，此号码没有 Premium 使用权限。要激活权限，请在手机上拨打 *282#。",
+      "EnterCode": "请输入 SMS 中的验证码",
+      "ResenedCode": "{value} 秒后重新发送",
+      "GetNewCode": "获取新验证码",
+      "WrongCode": "验证码错误。请重试",
+      "Continue": "下一步",
+      "CheckAgain": "重新检查",
+      "ViewRates": "查看套餐",
+      "ServerNotResponce": "服务器无响应。请重试或稍后再试。",
+      "Repeate": "重试"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "还有一件事",
+        "SubTitle": "我们为那些不喜欢订阅的人准备了一份礼物",
+        "NoThanks": "不，谢谢"
+      },
+      "SaleScreen": {
+        "Title": "独一无二的机会",
+        "SaleTitle": "永久折减{amount}%",
+        "SubTitleV1": "机不可失，时不再来！",
+        "SubTitleV2": "我们为那些不喜欢订阅的人准备了一份礼物",
+        "SubscriptionAbout": "无需订阅。永久完全访问。",
+        "ButtonTitle": "无需订阅即可获得Premium（高级版）"
+      }
+    },
+    "Status": {
+      "Lifetime": "终身 Premium",
+      "Active": "Premium 已激活",
+      "Gift": "Premium 礼物",
+      "Limited": "受限版本",
+      "PurchaseInformation": "购买信息",
+      "Status": "状态",
+      "PurchasedThrough": "订阅渠道",
+      "PurchaseDate": "购买日期",
+      "CancelSubscriptionHint": "你可以前往办理订阅的服务平台取消订阅",
+      "NoPurchasesFound": "未找到通过你的账号进行的购买"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "打开一个新的单词箱！",
+      "Subtitle": "每天都有新单词出现！在“笔记本”中复习它们。"
+    },
+    "Detective": {
+      "Title": "在激动人心的调查中发现新单词！",
+      "Subtitle": "只需轻轻一点即可翻译单词"
+    },
+    "Rating": {
+      "Title": "尝试与其他用户一较高下！"
+    },
+    "Goal": {
+      "Days": {
+        "one": "天连续“充电”",
+        "few": "天连续“充电”",
+        "many": "天连续“充电”",
+        "other": "天连续“充电”"
+      },
+      "Title": "注意！如果您错过了明天的练习，您将失去您的进度！",
+      "IdealWeekTitle": "<b>祝贺您本周表现完美！</b>\n继续保持。骄人成就指日可待！",
+      "ProtectionRestoredTitle": "恢复保护",
+      "ProtectionRestoredSubtitle": "作为对您延长连续学习时间的奖励，我们为您补充了保护储备。",
+      "Active": "激活 2/2",
+      "ProtectionTitle": "连续“充电”记录保护",
+      "ProtectionSubtitle": "保护您的连续“充电”纪录，以防您某天错过上课",
+      "FirstDayTitle": "<b>连续“充电”</b>计算您连续练习了多少天",
+      "Button": "加倍激励"
+    },
+    "SetMotivation": {
+      "Title": "让您的学习动力加倍—\n为自己设定一个目标",
+      "Days": {
+        "three": "连续 3 天",
+        "seven": "连续 7 天",
+        "fourteen": "连续 14 天",
+        "thirty": "连续 30 天"
+      },
+      "Good": "轻松",
+      "Ideal": "不错",
+      "Difficult": "完美",
+      "Unbelievable": "极好",
+      "GoalDescription": "明确的目标将有助于您<b>完全</b>完成课程！",
+      "GoalDescriptionSelected": {
+        "First": "您完成课程的机会将增加<b>2 倍</b>。对您来说小菜一碟！",
+        "Second": "您完成课程的机会将增加<b>2 倍</b>。您可以应付！",
+        "Third": "您完成课程的机会将增加 <b>5 倍</b>。这是一个真正的挑战，但您已经做好了准备！",
+        "Last": "您完成课程的机会将增加<b>7 倍</b>。您的意志力堪比超级英雄！"
+      }
+    },
+    "GoodChoice": {
+      "Title": "不错的选择！",
+      "Subtitle": "科学研究和学生经验证明，<b>每天学习</b>能取得最佳效果"
+    },
+    "Reminder": {
+      "Title": "我应该在什么时候提醒您保持连续“充电”纪录？",
+      "Subtitle": "您大约需要 5 到 15 分钟",
+      "Morning": "上午",
+      "Afternoon": "下午",
+      "Evening": "晚上",
+      "Remind": "我会把提醒时间定在..."
+    },
+    "ThankYouPage": {
+      "Title": "感谢您的回答！",
+      "Subtitle": "只要每天学习，\n<b>维持连续“充电”纪录</b>，\n<span>您将学会英语</span>",
+      "FirstStep": "第一步已经完成！",
+      "HoldOn": {
+        "three": "坚持 3 天",
+        "seven": "坚持 7 天",
+        "fourteen": "坚持 14 天",
+        "thirty": "坚持 30 天"
+      },
+      "Remind": "我会在<b>{time}</b>提醒您上课的"
+    },
+    "AdmittedToTheTeam": {
+      "Title": "您加入了一个团队！",
+      "Subtitle": "现在您可以和其他用户一较高下了"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "增加更多的单词",
+      "Subtitle": "完成一个侦探故事，增加您的词汇量"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "用Simpler学习对您来说有多容易？",
+      "VeryEasy": "非常简单！我超喜欢！",
+      "PrettyEasy": "还算简单",
+      "INeedMoreTime": "我需要更多时间来回答此问题"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "您需要Premium（高级版）才能访问此练习",
+      "PracticalExercices": "每一节课的实践练习可帮助您学习<b>快三倍</b>！",
+      "ContinueWithPremiumFinish": "继续使用Premium（高级版）"
+    },
+    "DailyGoal": {
+      "Title": "每日目标",
+      "MinutesShort": "{minutes} 分钟",
+      "Stats": {
+        "Title": "每天学习 <b>{value}</b> 分钟来加快学习进度",
+        "TimePerDay": "今日时间",
+        "TimePerWeek": "每周时间",
+        "Minutes": {
+          "zero": "{value} 分钟",
+          "one": "{value} 分钟",
+          "few": "{value} 分钟",
+          "other": "{value} 分钟"
+        },
+        "MinutesYesterday": {
+          "zero": "昨天 {value} 分钟",
+          "one": "昨天 {value} 分钟",
+          "few": "昨天 {value} 分钟",
+          "other": "昨天 {value} 分钟"
+        },
+        "MinutesLastWeek": {
+          "zero": "上周 {value} 分钟",
+          "one": "上周 {value} 分钟",
+          "few": "上周 {value} 分钟",
+          "other": "上周 {value} 分钟"
+        },
+        "ChangeGoal": "更改目标",
+        "CompletedGoalLabel": "太棒了！"
+      },
+      "SetGoal": {
+        "Title": "设定每日目标",
+        "MinutesPerDay": "每天 {value} 分钟",
+        "EasyLevel": "循序渐进",
+        "MediumLevel": "自信满满",
+        "HighLevel": "雷厉风行",
+        "DifficultLevel": "锲而不舍",
+        "SpeakingMessage": "您花在这款应用上的<b>每一分钟</b>都会让您离掌握英语更近一步！"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "分享给朋友！",
+      "Subtitle1": "帮助他们了解 Simpler",
+      "Title2": "分享纪录！",
+      "Subtitle2": "激励您的朋友",
+      "Title3": "分享进步！",
+      "Subtitle3": "成为朋友们的榜样",
+      "Title4": "感受到进步了吗？",
+      "Subtitle4": "分享您的感受",
+      "Title5": "享受学习的过程吗？",
+      "Subtitle5": "让它成为潮流",
+      "Title6": "成绩优异！",
+      "Subtitle6": "分享您的成就",
+      "ShareButton": "分享",
+      "ContinueButton": "继续"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "天连续“充电”",
+        "few": "天连续“充电”!",
+        "many": "天连续“充电”!",
+        "other": "天连续“充电”!"
+      },
+      "Title1": "我每天都在提高英语水平",
+      "Title2": "我想说一口流利的英语",
+      "Title3": "我的英语每天都在进步",
+      "Title4": "我每天都在朝着目标前进！"
+    },
+    "SuperDay": {
+      "Title": "这是我在 Simpler 应用中的第 {number} 个 “超级日”！",
+      "Subtitle": "我的新单词：{words}"
+    },
+    "Planet": {
+      "Title": "我赢得了排名，飞向了 {planetname} 星球"
+    },
+    "Rating": {
+      "Title2": "我冲进前十啦!",
+      "Title3": "我挤进前三啦!",
+      "Title1": "我快要登顶了!",
+      "Title4": "终凌绝顶！勇夺第一!",
+      "Subtitle": "请在英语学习方面给我支持"
+    },
+    "Detective": {
+      "Title": "我破案了 —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "传奇侦探故事",
+      "Subtitle": "选择一起案件，提高阅读和听力能力",
+      "A2Title": "适合初学者",
+      "B1Title": "更具挑战性",
+      "B2Title": "适合专业水平",
+      "C1Title": "适合有天赋的学生",
+      "CasesSolved": "破案  {current}/{total}",
+      "Recomend": "我们为你推荐！",
+      "ReadNow": "正在阅读",
+      "StarsAmount": "{earned}/{total}颗星"
+    },
+    "Phrase": {
+      "IntroTitle": "摘要",
+      "TrueFalseQuestionTitle": "到目前为止您知道什么？",
+      "ExplanationTitle": "了解更多",
+      "CheckYourself": "自我测试"
+    },
+    "Person": {
+      "SuspectStatus": "有嫌疑",
+      "InnocentStatus": "无辜"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "任务完成！",
+        "SubtitleNeutral": {
+          "zero": "您答对了 0 个问题",
+          "one": "您答对了 {stars} 个问题",
+          "few": "您答对了 {stars} 个问题",
+          "other": "您答对了 {stars} 个问题"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "您尝试了三次就破案了。您的奖励是1个甜甜圈！",
+        "SubtitleGood": "您尝试了二次就破案了。您的奖励是2个甜甜圈！",
+        "SubtitleExcellent": "您尝试了一次就破案了。您的奖励是3个甜甜圈！"
+      },
+      "WitnessStatus": {
+        "Title": "您询问了证人",
+        "Subtitle": "选择可能的状态"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "您要逮捕谁？",
+        "DonutsInfoText": "正确答案将为您赢得\n",
+        "DonutsInfoDialogTitle": "回答正确可获得甜甜圈",
+        "DonutsInfoFirstTry": "在第一次尝试中",
+        "DonutsInfoSecondTry": "在第二次尝试中",
+        "DonutsInfoThirdTry": "在第三次或更多尝试中",
+        "Donuts": {
+          "one": "{value}个甜甜圈",
+          "few": "{value}个甜甜圈",
+          "other": "{value}个甜甜圈"
+        },
+        "ResultRightTitle": "结案了！",
+        "ResultWrongTitle": "您抓错嫌疑人了"
+      }
+    },
+    "Rate": {
+      "rateTitle": "您喜欢这个故事吗？",
+      "rateSubtitle": "您觉得它有多有趣和有用？",
+      "rateButtonLabel": "评分",
+      "goodRateTitle": "感谢您的反馈！",
+      "goodRateSubtitle": "祝您下一个案件好运！"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "文本理解",
+      "WordsCountStatTitle": "所读单词",
+      "ChooseSuspect": "选择罪犯",
+      "OrContinue": "或继续调查",
+      "Caught": "捉拿归案！",
+      "Finished": "调查结束",
+      "TakeMinimum2": "在讯问中获得至少 {amount} 颗星，以选择罪犯",
+      "Stars": "{current} / {total} 星",
+      "StarsCollected": "您已经收集了 {amount} 颗星星 ✅",
+      "Interrogate": "讯问",
+      "InterrogateWitness": "讯问目击者<br><b>{name}</b>"
+    },
+    "Translation": {
+      "Article": {
+        "a": "不定冠词a/an表示一个不确定的对象",
+        "the": "定冠词The表示读者/听众知道该对象"
+      },
+      "ProperName": "专有名词无须翻译"
+    },
+    "Tutorial": {
+      "Words": "点击👆不熟悉的单词以进行翻译，并将其添加到您的学习列表。",
+      "Audio": "放慢 🐢 目击者证词的播放速度，以便更好地理解他们所说的内容！"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "用今天的单词打开宝箱",
+    "CompletePreviousTaskPopup": "先完成上一个任务",
+    "LessonRing": {
+      "OpenButton": "选择"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "语言学习评估"
+    },
+    "Certificate": {
+      "Certificate": "证书",
+      "GetCertificate": "领取证书",
+      "PopUpNote": "在所有任务中获得 3 颗星，即可领取你的证书",
+      "ShareButton": "分享",
+      "YourCertificateHeader": "您的证书",
+      "LinkToCertificate": "您的证书链接：",
+      "EnterDataText": "输入您的证书名称",
+      "CopiedToClipboard": "已复制",
+      "SavedToCameraRoll": "已保存至相册",
+      "ErrorSaveToCameraRoll": "错误：证书未保存。请检查您的设置，并确保已启用对照片的访问。",
+      "ErrorCreate": "错误：无法创建证书",
+      "BannerDescription": "完成所有课程、练习课和关卡来获得证书",
+      "ActiveLevel": "当前等级",
+      "Download": "下载",
+      "AppBarTitle": "您的证书",
+      "Proficiency": "等级{value}"
+    }
+  },
+  "Lesson": {
+    "Words": "单词",
+    "Rule": "语法",
+    "Training": "操练",
+    "CancelTaskTitle": "您想退出吗？",
+    "CancelTaskSubtitle": "当前进度将丢失。",
+    "WordPartTitle": "新单词",
+    "WordPartSubTitle": "<b>我们的插图</b>将帮助您永远记住单词",
+    "RulePartTitle": "新语法",
+    "RulePartSubTitle": "<b>我们的公式</b>将帮助您轻松理解语法",
+    "RuleTrainingPartTitle": "操练",
+    "RuleTrainingPartPremiumLockedTitle": "操练",
+    "RuleTrainingPartSubTitle": "<b>我们的练习</b>将帮助您将知识变成第二天性",
+    "WordsFinishTitle": "您学会了新单词！",
+    "WordsFinishSubTitle": "它们已被添加到您的“词典”中",
+    "RuleFinishTitle": "您已经学会了新语法！",
+    "RuleFinishSubTitle": "我们来练习一下",
+    "RuleTrainingFinishTitle": "课程完成！",
+    "RuleTrainingFinishSubTitle": "您学会了 {words} 个单词和 {rules} 条语法",
+    "Finish": {
+      "AllRc": "奖励",
+      "Moment": "快",
+      "Fast": "快",
+      "Slow": "稳",
+      "Ideal": "完美",
+      "Great": "棒",
+      "Good": "好"
+    },
+    "InsertWord": {
+      "MuteTitle": "完成翻译",
+      "SoundTitle": "您听到了什么？"
+    },
+    "Dialog": {
+      "Title": "听并回答",
+      "ChooseAnswer": "选择合适的答案",
+      "GoodAnswer": "您做得很棒！"
+    },
+    "AnswersStreak": "连续答对 {amount} 次！"
+  },
+  "ChestOpen": {
+    "LearnWords": "学习单词",
+    "OpenNewWords": "开启新单词",
+    "ThemeOfTheDay": "今日话题:"
+  },
+  "ChestFutureReminder": {
+    "Title": "让我们为明天定制<b>每日单词</b>",
+    "SubTitle": "它将使您的学习更有用、更有吸引力"
+  },
+  "ChestSurvey": {
+    "Title1": "学习新单词对我来说很容易",
+    "Title2": "今天的单词对我来说似乎很有用",
+    "Title3": "明天我想要一个新话题的单词。给我个惊喜吧！",
+    "SubTitle": "您在多大程度上同意这一说法？",
+    "SaveTitle": "正在保存您的答案"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "每日新词将在早晨等着您",
+    "ButtonTitle": "提醒我"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "新单词",
+    "FindeWordsPairsTitle": "匹配单词",
+    "Smashed": "打乱",
+    "AudioTaskBtnTitle": "听力练习",
+    "TryAutioTaskForFree": "免费 试用听力练习"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "学习更多 新单词！",
+    "OpenSecondSubtitle": "开启 Premium（高级版）宝箱，获取双倍每日单词",
+    "OpenSecondSubtitlePremium": "打开每日单词的第二部分",
+    "Premium": "Premium"
+  },
+  "SelectAudioTask": {
+    "Title": "您听到了什么？"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "建议修改",
+    "WelcomePopupSubtitle": "您未答对的单词将用红色标记"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "选择翻译"
+    },
+    "PairTask": {
+      "InitialTitle": "让我们来复习吧"
+    },
+    "AddWords": {
+      "Header": "选择单词以便日后复习",
+      "DoNotAddWordsButtonText": "不要添加单词",
+      "AddWordsButtonText": {
+        "one": "添加{value}个单词",
+        "few": "添加{value}个单词",
+        "other": "添加{value}个单词"
+      },
+      "SelectAllButtonText": "选择所有单词",
+      "UnselectAllButtonText": "取消选择"
+    },
+    "AddedWords": {
+      "one": "您向“笔记本”中添加了{value}个新单词",
+      "few": "您向“笔记本”中添加了{value}个新单词",
+      "other": "您向“笔记本”中添加了{value}个新单词"
+    },
+    "WriteWord": {
+      "TaskTitle": "输入翻译",
+      "Help": "帮助"
+    },
+    "SpeechWord": {
+      "TaskTitle": "用英语说这个",
+      "ErrorTitle": "错误",
+      "NoSoundService": "您的设备不支持语音输入",
+      "PermissionPopup": "要打开练习，请启用访问麦克风和蓝牙以连接耳机",
+      "PermissionPopupConfirmBtn": "好",
+      "GoToSettings": "前往“设置”",
+      "SoundRecognitionDisabled": "无法访问麦克风。转到“设置”以启用访问",
+      "DictationPopup": "请到“设置”中启用语音输入功能并增加对英语的支持。"
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "连续{value}个回答",
+      "few": "连续{value}个回答",
+      "other": "连续{value}个回答"
+    },
+    "Bonus": "奖金<b>+{count}</b>枚RocketCoin"
+  },
+  "RulesTask": {
+    "CreatePhrase": "造一个短语",
+    "CreatePhrases": "组合短语",
+    "PopupNewWord": "新单词"
+  },
+  "Practice": {
+    "ChouseTranslation": "选择翻译",
+    "DisableSoundButtonTurnOff": "我现在不方便听",
+    "DisableSoundButtonTurnOn": "开启声音"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "练习完成！",
+    "FinishCheckPassed": "测试完成！",
+    "TryBetter": "尝试以更好的成绩完成练习",
+    "WellDone": "您这份资料学得很好"
+  },
+  "Dialog": {
+    "FinishComplete": "练习完成！",
+    "FinishPassed": "对话完成！"
+  },
+  "Vocabulary": {
+    "CancelLearned": "单词已移至“已学习”",
+    "CancelLearning": "单词已移至“正在学习”",
+    "Learning": "正在学习",
+    "Knew": "已学习",
+    "SortDateDescending": "最早",
+    "SortDate": "最新",
+    "SortAlphabetDescending": "按字母A-Z",
+    "SortAlphabet": "按字母Z-A",
+    "Test": "测试",
+    "Sort": "排序方式",
+    "SortFinished": {
+      "one": "{value} 个单词被移至已学习",
+      "two": "{value} 个单词被移至已学习",
+      "few": "{value} 个单词被移至已学习",
+      "other": "{value} 个单词被移至已学习"
+    },
+    "SortFinishedNoWords": "太棒了！所有单词都保留在正在学习部分",
+    "SortRemaining": "{value}个单词待查",
+    "SortWords": "再检查{value}个单词",
+    "BackToWords": "退出",
+    "ContinueSort": "继续之前的排序？",
+    "ResetSort": "重新开始",
+    "SelectPairs": "匹配单词",
+    "SelectLearning": "选择要返回正在学习的单词",
+    "LearnWordsAdded": {
+      "one": "{value}个单词被移至正在学习",
+      "few": "{value}个单词被移至正在学习",
+      "other": "{value}个单词被移至正在学习"
+    },
+    "TestFinishedNoWords": "太棒了！您认识了所有单词！",
+    "WordsTestRemain": {
+      "one": "{value}个单词待查",
+      "few": "{value}个单词待查",
+      "other": "{value}个单词待查"
+    },
+    "NextTest": {
+      "one": "再检查{value}个单词",
+      "few": "再检查{value}个单词",
+      "other": "再检查{value}个单词"
+    },
+    "ContinueTest": "继续之前的测试？",
+    "Words": "您的单词",
+    "Rules": "您的语法",
+    "EmptyHeader": "这里还没有内容",
+    "CompleteFirstLesson": "完成第1课获得练习课",
+    "RulesExample": "示例：",
+    "SortRepeat": "复习倒计时",
+    "Headers": {
+      "Today": "今天",
+      "Yesterday": "昨天",
+      "DaysAgo": {
+        "few": "{amount} 天前",
+        "other": "{amount} 天前"
+      },
+      "LastWeek": "上周",
+      "WeekAgo": "{amount} 周前",
+      "MoreThenMonthAgo": "一个多月前",
+      "DaysUntilRepeat": {
+        "one": "1 天后复习",
+        "few": "{amount} 天后复习",
+        "other": "{amount} 天后复习"
+      },
+      "WeeksUntilRepeat": {
+        "one": "1 周后复习",
+        "few": "{amount} 周后复习",
+        "other": "{amount} 周后复习"
+      },
+      "TimeToRepeat": "该复习了"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "已复习 {amount} 个单词",
+      "SuccsessfulRepeatRules": {
+        "one": "您已成功练习{value}条语法：",
+        "other": "您已成功练习{value}条语法："
+      }
+    },
+    "MarkAsLearned": "标记为已学",
+    "ReturnToStudy": "回去学习",
+    "LearnedTititleWords": {
+      "one": "已学{value}个单词",
+      "few": "已学{value}个单词",
+      "other": "已学{value}个单词"
+    },
+    "LearnedTititleRules": {
+      "one": "已学{value}条语法",
+      "few": "已学{value}条语法",
+      "other": "已学{value}条语法"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "再从箱子中添加{value}个单词",
+        "few": "再从箱子中添加{value}个单词",
+        "other": "再从箱子中添加{value}个单词"
+      },
+      "Subtitle": {
+        "one": "要开始新的练习课，您至少需要{value}个单词",
+        "few": "要开始新的练习课，您至少需要{value}个单词",
+        "other": "要开始新的练习课，您至少需要{value}个单词"
+      },
+      "Button": "打开一个箱子"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "再从侦探故事中添加{value}个单词",
+        "few": "再从侦探故事中添加{value}个单词",
+        "other": "再从侦探故事中添加{value}个单词"
+      },
+      "Subtitle": {
+        "one": "要开始新的练习课，您至少需要{value}个单词",
+        "few": "要开始新的练习课，您至少需要{value}个单词",
+        "other": "要开始新的练习课，您至少需要{value}个单词"
+      },
+      "Button": "打开一个故事"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours} 小时",
+        "other": "{hours} 小时"
+      },
+      "GoodLabel": "好",
+      "GreatLabel": "棒",
+      "RecordLabel": "纪录",
+      "NewWordsTitle": "新单词",
+      "NewRulesTitle": "新语法",
+      "RepeatRulesTitle": "已练习语法",
+      "RepeatWordsTitle": "已复习单词",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "将已认识单词移至“已学习”",
+        "CheckLearnedWords": "检查您对这些单词的掌握程度"
+      }
+    },
+    "AddNewWords": {
+      "Title": "添加新单词",
+      "Story": "故事",
+      "Lesson": "课程"
+    },
+    "BengauseDescription": "距下一次复习任务的时间会逐渐增加。这样您就能更好地记住单词！",
+    "CorrectMistakes": "纠错",
+    "CollectWordTask": {
+      "Title": "完成翻译",
+      "Subtitle": "难词训练"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "编辑名字",
+      "Description": "起一个独特的名字，与其他用户一较高下"
+    },
+    "Settings": {
+      "ChangeLevel": "您想改变您的等级吗？",
+      "RateApp": "给该应用评分，帮助其他用户找到它！"
+    }
+  },
+  "Settings": {
+    "Title": "设置",
+    "Level": "等级",
+    "Problem": "我有一个问题",
+    "Premium": {
+      "Title": "利用高级版快速学习",
+      "Action": "立刻升级"
+    },
+    "SuggestText": "请把您的想法发给我们，告诉我们如何改进 Simpler ...",
+    "SelectLevel": {
+      "Completed": "已完成：{percent}%",
+      "Themes": "等级主题"
+    },
+    "Faq": {
+      "NoSameProblem": "以上都不是？",
+      "WriteToUs": "给我们发邮件",
+      "CantFindQuestion": "没有帮助吗？"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "电子邮件",
+    "RegisterButton": "注册"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "添加个人资料图片",
+    "ChangeAvatarButton": "更改个人资料图片",
+    "NamePlaceholder": "名字",
+    "NameHint": "名字",
+    "TakePhoto": "拍照",
+    "ChousePhoto": "从相册选择",
+    "NameError": "输入名字",
+    "EditTitle": "编辑"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "赢家区",
+      "BottomDivider": "降级区",
+      "FirstGrade": "船长",
+      "SecondGrade": "大副",
+      "ThirdGrade": "首席领航员",
+      "FourthGrade": "首席工程师",
+      "FifthGrade": "厨师长",
+      "Earn": "获得Rocketcoin"
+    },
+    "Avatar": {
+      "Title": "添加头像",
+      "Subtitle": "您将获得<b>10枚Rocketcoin</b>作为奖励。您赚的Rocketcoin越多，您在记分牌上的位置就越高！",
+      "AddPhoto": "添加照片并获得奖励",
+      "SkipPhoto": "无需奖励继续"
+    },
+    "Messages": {
+      "MessageFrom": "来自{name}的消息"
+    },
+    "Register": {
+      "AuthText": "学习英语与其他用户一较高下"
+    },
+    "Rating": {
+      "ToStartNotification": "{days}天后，表现最佳的{number}位用户将飞往{planet}行星",
+      "ToStart": "离发射还有{value}",
+      "Time": {
+        "Days": {
+          "one": "{value}天",
+          "few": "{value}天",
+          "many": "{value}天",
+          "other": "{value}天"
+        },
+        "Hours": {
+          "one": "{value}小时",
+          "few": "{value}小时",
+          "many": "{value}小时",
+          "other": "{value}小时"
+        },
+        "Minute": {
+          "one": "{value}分钟",
+          "few": "{value}分钟",
+          "other": "{value}分钟"
+        }
+      },
+      "Compete": "争夺排名！",
+      "Planet": "星球 {name}",
+      "BestHeader": "前{number}名将飞往这个星球",
+      "TrainingButton": "练习课",
+      "Analyze": {
+        "Tittle": "正在创建练习……",
+        "Description1": "完成更多的课程解锁新的练习",
+        "Description2": "您练习得越多，对材料就记得越牢",
+        "Description3": "成功的秘诀在于经常练习。您做得很好！",
+        "Description4": "学英语并不难。您可以的！"
+      },
+      "NoInternet": {
+        "Tittle": "连接丢失……",
+        "Description": "要看到您在记分牌上的位置，请检查您的网络连接"
+      },
+      "Minimum": {
+        "TitleLesson": "完成一课",
+        "Description": "这将有助于确定您在乘组成员中的位置",
+        "LessonButton": "开始吧！",
+        "GetCoins": "通过完成课程和侦探故事或在“笔记本”中练习获得{count}枚RocketCoin",
+        "MinimumTitle": "您不会一无所获"
+      },
+      "NeedLicence": {
+        "Title": "拿回您的执照",
+        "Description": "获得{count} 枚RocketCoin拿回您的执照，并继续您的研究任务"
+      },
+      "Completed": {
+        "RepeatButton": "再来一次",
+        "GoodResult": "您出色地完成了工作，排名第{place}！",
+        "ExploreButton": "探索星球",
+        "OhNo": "哦，不，他们要抛下您飞走了！",
+        "BadRsult": "您排名第{place}。看来您要在这里一直待到下一个任务了。"
+      },
+      "LostLicence": {
+        "Title": "我们非常抱歉！",
+        "Description": "您排名第{place}，失去了宇航员执照。获得{coins}枚RocketCoin参与下一个任务。"
+      },
+      "LicenceReturned": {
+        "Title": "执照恢复！",
+        "Description": "干得漂亮！现在您可以继续探寻新技术的任务了。"
+      },
+      "PlanetInfo": {
+        "HintText": "在对话结束时，您可以在“笔记本”中添加单词",
+        "CompleteTaskButton": "完成"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "快速练习",
+          "Description": "学习快速选择正确的单词形式"
+        },
+        "Association": {
+          "Title": "单词联想",
+          "Description": "学会用英语思考"
+        },
+        "ReadingAndPerception": {
+          "Title": "牛津测试",
+          "Description": "培养您的阅读技巧和对细节的关注"
+        },
+        "TrueOrFalse": {
+          "Title": "判断正误",
+          "Description": "提高您的阅读能力和理性思维"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "不要慢下来！"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "找到所有英雄！",
+      "Description": "赢得比赛，然后探索 10 个星球。找到所有英雄和他们的技术来改进您的飞船。",
+      "Counter": "找到英雄： {earned}/{count}",
+      "Award": "奖励",
+      "Details": "详细信息"
+    }
+  },
+  "AlienInfo": {
+    "Button": "开始对话"
+  },
+  "AlienDialog": {
+    "CompleteButton": "完成",
+    "FriendlinessTitle": "友好度",
+    "FriendlinessDescription": "要获得该新技术，请注意观察{name}的友好度指标",
+    "SuccessButton": "获得奖励",
+    "FailTitle": "如果您不离开，这个星球将宣战",
+    "FailButton": "离开这个星球",
+    "NewTechnology": "新技术！",
+    "StudyButton": "检查"
+  },
+  "TruthTask": {
+    "Question": "这句话是真的吗？"
+  },
+  "OxfordTask": {
+    "Question": "选择最佳答案"
+  },
+  "AssociationTask": {
+    "Question": "选择符合这些联想的词"
+  },
+  "QuickTask": {
+    "Question": "填空"
+  },
+  "GoalProgress": {
+    "Title": "进度",
+    "Banners": {
+      "ComeBackTomorrow": "明天再来，保持连续“充电”纪录",
+      "TakeLessons": "完成课程，学习课程中的每个话题",
+      "ScoreCoins": "在课程、“笔记本”和侦探故事中获得更多分数"
+    },
+    "CoinStats": {
+      "SingleHeader": "您有{value} RC",
+      "SingleCaption": "本周{value} RC",
+      "SingleCaptionLocked": "加入竞争，获得RocketCoin",
+      "MultiHeader": "一周内的RC",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "目前连续“充电”",
+      "CurrentStreak": "当前连续\n“充电”次数",
+      "MaxStreak": "连续\n“充电”纪录",
+      "Days": {
+        "one": "{value}天",
+        "few": "{value}天",
+        "many": "{value}天",
+        "other": "{value}天"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "改变等级"
+    },
+    "LearnProgressCompare": {
+      "Title": "您的进度"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "孩子和成人的好习惯！"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "允许访问麦克风",
+      "BodyIos": "要完成任务，Simpler 需要访问麦克风。 请在设备 “设置 > 隐私 > 麦克风 ”中为 Simpler 启用访问权限。",
+      "BodyAndroid": "要完成任务，Simpler 需要访问麦克风"
+    },
+    "Title": "听并重复",
+    "SkipIt": "先跳过",
+    "AlmostHappened": "就差一点！",
+    "TryAgain": "再试一次",
+    "PressAndSpeak": "按住说话",
+    "CantSpeak": "我不会说",
+    "GoodSpeaker": "出色的演讲者！",
+    "YouTrainingManyTimes": {
+      "few": "您已经练习了 {count} 次发音！",
+      "other": "您已经练习了 {count} 次发音！"
+    }
+  },
+  "LessonLoading": {
+    "Title": "加载课程",
+    "1": "成功的关键是定期练习",
+    "2": "您做得很棒！",
+    "3": "每日练习",
+    "4": "复习单词尽量别出错"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "我错在哪？",
+    "ButtonCorrect": "解释我的答案",
+    "AnswerDescription": "答案解释",
+    "ContinueLesson": "继续课程",
+    "Error": "出了点问题... 请稍后再试",
+    "Onboarding": "点击按钮了解错误详情",
+    "Premium": {
+      "Title": "获取对任何错误的个性化解释",
+      "Description": "了解错误可将错误重复的可能性降低 74%",
+      "Reason1Title": "个性化的错误解释",
+      "Reason1Description": "在课程中获取来自 AI（人工智能） 的个性化反馈",
+      "Reason2Title": "深入了解练习",
+      "Reason2Description": "获取 AI 对正确答案的详细解释",
+      "Get": "获取",
+      "MainReason": "个性化的错误解释"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "该上课了！",
+    "ReadyToLearn": "准备好学习了吗？",
+    "Have3Minutes": "有3分钟吗？",
+    "GoToLesson": "开始上课吧！",
+    "TrainNow": "现在练习一下？",
+    "LetsLearn": "一起学习吧！",
+    "TrainPlease": "请开始练习！",
+    "SaveYourProgress": "保存你的进度",
+    "DontBreakStreak": "不要中断连续“充电”",
+    "TooLate": "已经很晚了",
+    "ProtectStreak": "保护你的连续“充电”！",
+    "LastChance": "最后的机会！",
+    "Completed": "连续“充电”已延续！",
+    "TimeToPractice": "该练习了！",
+    "ReadyContinue": "准备继续了吗？",
+    "WakeSimplerUp": "叫醒Simpler",
+    "WeMissYou": "我们想你了！",
+    "ProtectYourStreak": "保护你的连续“充电”",
+    "BurnYourStreak": "点燃你的连续“充电”",
+    "KnowledgeFire": "点燃知识之火",
+    "AddWidgetTitle": "添加小组件",
+    "AddWidgetDescription": "你的连续“充电”将随时可见！",
+    "AddWidgetInstructionTitle": "如何添加小组件？💡",
+    "AddWidgetStep1": "在主屏幕空白处长按",
+    "AddWidgetStep2": "点击上方的「+」按钮或「小组件」",
+    "AddWidgetStep3": "找到「Simpler」小组件并点击「添加」",
+    "AddWidgetReady": "完成！",
+    "AddWidget": "添加小组件"
+  }
+}

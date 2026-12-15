@@ -1,0 +1,1303 @@
+{
+  "Common": {
+    "Yes": "Evet",
+    "No": "Hayır",
+    "Ok": "OK",
+    "Confirm": "Onayla",
+    "CorrectPlateText": "Doğru",
+    "WrongPlateCommonText": "Yanlış",
+    "GoodJob": "İyi iş çıkardın!",
+    "Ideal": "Mükemmel!",
+    "RightPlateText": "Doğru cevap",
+    "NextButton": "Sonraki",
+    "ContinueButton": "Devam et",
+    "Close": "Kapat",
+    "InternetError": "Sunucu bağlantısı yok. Daha sonra tekrar dene",
+    "GooglePlayUnavailable": "Google Play kullanılamıyor. Mağazanın etkin olduğundan emin olun ve tekrar deneyin.",
+    "GeneralError": "Bir şeyler yanlış gitti... Lütfen daha sonra tekrar dene.",
+    "PaymentError": "Ödeme başarısız oldu. Lütfen daha sonra tekrar dene.",
+    "TrueButtonTitle": "Doğru",
+    "FalseButtonTitle": "Yanlış",
+    "Try": "Dene",
+    "Great": "Harika!",
+    "Begin": "Başlangıç",
+    "Repeate": "Tekrarla",
+    "Skip": "Atla",
+    "Lesson": "Ders",
+    "Understand": "Anladım",
+    "Congratulations": "Tebrikler!",
+    "Save": "Kaydet",
+    "RuleNumber": "Kural {number}",
+    "NotNow": "Şimdi değil",
+    "Check": "Kontrol et",
+    "Cancel": "İptal et",
+    "Registration": "Üye ol",
+    "RestorePurchases": "Satın alımı geri al",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "Aç",
+    "You": "Sen",
+    "Percent": "{value}%",
+    "GetPremium": "Premium Al",
+    "TermsOfService": "Hizmet Hükümleri",
+    "PrivacyPolicy": "Gizlilik Politikası",
+    "ContinueWithPremium": "Premium olarak devam et",
+    "Learn": "Öğren",
+    "ChangesSaved": "Değişiklikler kaydedildi",
+    "UserNamePlaceholder": "Kullanıcı adı",
+    "RetryAfterMinutes": {
+      "one": "{minutes} dakika sonra tekrar dene",
+      "other": "{minutes} dakika sonra tekrar dene"
+    }
+  },
+  "StoryTask": {
+    "Title": "Oku ve yanıtla"
+  },
+  "LiveActivity": {
+    "Title": "Görevi tamamla!",
+    "FinishTitle": "Öğrenmeye devam etmek için geri gel!",
+    "ContinueLesson": "Devam et"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> veya <b>{word2}</b>",
+    "FinishIdeal": "Tüm soruları doğru cevapladın!",
+    "FinishTitle0": "Neredeyse tüm soruları doğru cevapladın!",
+    "FinishTitle1": "Dilbilgisi kolay olmalı!",
+    "FinishTitle2": "Çalışma materyalini iyi kavradın!",
+    "FinishTitle3": "Zor bir konu ama iyi üstesinden geldin.",
+    "FinishTitle4": "Bir kural daha bilgi dağarcığının parçası oldu!",
+    "FinishTitle5": "Sana hiç de zor gelmemiş gibi görünüyor!",
+    "FinishSubtitle0": "Harika bir iş çıkardın!",
+    "FinishSubtitle1": "Hız kesmeden devam et!",
+    "FinishSubtitle2": "Süper!",
+    "FinishSubtitle3": "Harika bir iş çıkarıyorsun!"
+  },
+  "Level": {
+    "Title": "Seviyeni seç",
+    "Description": {
+      "zero": "Tamamlanan {value2} dersten {value1} ders",
+      "one": "Tamamlanan {value2} dersten {value1} ders",
+      "few": "Tamamlanan {value2} dersten {value1} ders",
+      "other": "Tamamlanan {value2} dersten {value1} ders"
+    },
+    "Completed": "Tamamlandı: %100",
+    "Number": "Seviye {number}",
+    "Select": "Buraya git",
+    "InvocationStart": "İlk dersine başla",
+    "InvocationFinish": "Dersi bitir",
+    "InvocationContinue": "Dersi başlat"
+  },
+  "Report": {
+    "IncorrectSound": "Yanlış ses",
+    "IncorrectTranslation": "Yanlış çeviri",
+    "AnswerWasCorrect": "Cevabım doğruydu",
+    "Send": "Hata bildir",
+    "ReportSent": "Hata raporu iletildi",
+    "Comment": "Yorum"
+  },
+  "Training": {
+    "RepeatWords": "Sözcüklere bak",
+    "DisableAudio": {
+      "Title": "Ses görevleri dersin geri kalanında devre dışı olacak",
+      "SubTitle": "Dinleme becerilerini hızla geliştirmek için sesi etkinleştir",
+      "Enable": "Ses görevlerini etkinleştir",
+      "Disable": "Ses görevleri olmadan devam et"
+    }
+  },
+  "SuperDay": {
+    "Title": "Süper gün",
+    "Description": "Tebrikler! Yeni kelimeler öğrendin, kelimelerini gözden geçirdin, yeni gramer kuralları öğrendin ve pratik yaptın!",
+    "GetStickers": "Telegram çıkartmaları al",
+    "Days": {
+      "zero": "{value} gün",
+      "one": "{value} gün",
+      "few": "{value} gün",
+      "other": "{value} gün"
+    },
+    "ForWeek": "bu hafta",
+    "AtAll": "toplam"
+  },
+  "TrainingDashBoard": {
+    "Title": "Becerini geliştir",
+    "LockTrainingDescription": "Eğitim derslerinin kilidini açmak için ilk dersi tamamla",
+    "LockSubTitle": "Şimdilik kullanılamıyor",
+    "ReturnToStudy": "Derslere geri dön",
+    "YourCollectionTitle": "Koleksiyonlarınız",
+    "WordsCount": {
+      "zero": "kelime",
+      "one": "kelime",
+      "few": "kelime",
+      "other": "kelime"
+    },
+    "RulesCount": {
+      "zero": "kural",
+      "one": "kural",
+      "few": "kural",
+      "other": "kural"
+    },
+    "TrainingDialog": {
+      "Title": "Mod seç",
+      "SimpleModeTitle": "Basit",
+      "WordsTraining": {
+        "AdvancedModeTitle": "Gelişmiş",
+        "AdvancedModeSubTitle": "Test ve hata düzeltme"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "İncelenecek {amount} sözcük kaldı",
+      "Button": "{amount} tane daha sözcük incele"
+    }
+  },
+  "Goal": {
+    "Days": {
+      "one": "günlük seri",
+      "few": "günlük seri",
+      "many": "günlük seri",
+      "other": "günlük seri"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "Bugün"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "Düzenli bilgi kontrolleri"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "Şimdi",
+        "PopUpTrial": {
+          "Title": "Bekle bir dakika...",
+          "SubTitle": "<b>14 gün ücretsiz</b> alabilirsin",
+          "ButtonTitle": "Deneme süremi başlat",
+          "Info": "14 gün ücretsiz, sonra yıllık/{price}"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "Premium erişimi al",
+    "Profitable": "En Avantajli Fiyat",
+    "NoSubscription": "Abonelik yok",
+    "PerMonthJust": "{amount}/ay",
+    "PerYear": "/yıl",
+    "PerMonth": "/ay",
+    "PerForever": "/sonsuza dek",
+    "Title": "Her derste pratik alıştırmalar üç kat daha hızlı öğrenmenize yardımcı olur!",
+    "TitleDetective": "Kelime dağarcığına 5.000'e kadar yeni kelime eklemene yardım eden sürükleyici dedektif hikayeleri!",
+    "TitleChest": "Kelime bilgisinin gücünü keşfet. Ayda 600'e kadar yeni kelime öğren!",
+    "TitleTraining": "Yeni alıştırmalar ve kelimelerle öğrenmeye devam et",
+    "TitleDialog": "İngilizce konuşmalara dalın. Günlük durumlardan rol oyunlarına",
+    "TitleCheckpoint": "İngilizce bilgini kontrol et ve ilerlemeni takip et",
+    "Hot": "Büyük indirim"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "SEN",
+      "RightColumnHeader": "PREMIUM ÖĞRENCİLER"
+    },
+    "SaleScreen": {
+      "Title": "İlerlemeni hızlandırmak için Premium'u etkinleştir",
+      "Monthly": "Aylık",
+      "Yearly": "Yıllık",
+      "Forever": "Sonsuz",
+      "PerMonth": "{price} / ay",
+      "FooterTitle": "Çok daha verimli, daha komik, daha hızlı",
+      "ButtonTitle": "Premium ile devam et",
+      "Benefits": "İYİ DEĞER",
+      "TotalPrice": "12 ay * {price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "Çalıştığın süre:",
+    "HeaderTime": {
+      "one": "{time} dakika",
+      "few": "{time} dakika",
+      "many": "{time} dakika",
+      "other": "{time} dakika"
+    },
+    "SubTitleV1": "Premium öğrenciler, senin {secondTime} dakikanı alan aynı ilerlemeni {firstTime} dakikada gerçekleştirir",
+    "SubTitleV2": "Premium öğrenciler seninle aynı ilerlemeyi sadece {firstTime} dakikada ({secondTime} dakika daha hızlı) elde eder",
+    "SubTitleV3": "Premium öğrenciler aynı ilerlemeyi iki kat daha hızlı ve iki kat daha eğlenceli gerçekleştiriyor",
+    "ButtonTitle": "Öğrenmeni hızlandır",
+    "YourProgress": "Senin ilerlemen",
+    "ProgressWithPremiumV1": "Premium\nile ilerleme",
+    "FooterTitleV1": "Boşa zaman harcama!",
+    "ToStayButton": "Burada kal",
+    "FooterTitleV2": "Başkalarının seni geçmesine izin verme!",
+    "Progress": "İlerleme",
+    "ProgressWithPremiumV2": "Premium öğrenciler",
+    "ProgressWithPremiumV3": "PREMIUM ÖĞRENCİLER",
+    "FooterTitleV3": "Gerçek potansiyelini açığa çıkar!"
+  },
+  "CloseApp": {
+    "Title": "Hemen gidiyor musun?",
+    "CancelButton": "Biraz daha alıştırma yap",
+    "ConfirmButton": "Çık"
+  },
+  "FirstTest": {
+    "CardHeader": "Teklif hazırlandı değil mi?"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "Uygulamayı değerlendir ve diğer kullanıcıların da bulmasına yardımcı ol!"
+    },
+    "V1": {
+      "title": "Simpler'dan keyif alıyor musun?",
+      "bad": "Yorum yaparsan iyileştirebiliriz!",
+      "good": "Biz de senin harika olduğunu düşünüyoruz! Lütfen {store} üzerinde bir yorum bırak"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "Sunucuya bağlanılıyor... RocketCoins mevcut değil",
+    "Failure": "Sunucuya bağlanılamadı. RocketCoins eklenmedi."
+  },
+  "RatingPosition": {
+    "PositionUp": "Yükseldin!",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "ile devam et",
+    "OpenOpportunities": "Tam erişim elde et",
+    "SalePurchase": {
+      "Hint": "12 aylık plan için geçerlidir"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "Özel teklif",
+      "ForeNewUsers": "Sadece yeni kullanıcılara!",
+      "GetOffer": "Teklifi edin",
+      "PerMonth": "/ aylık"
+    },
+    "ThemeSale": {
+      "Default": "Sadece gelecek vaat eden öğrenciler için süper indirim",
+      "Halloween": "İngilizce öğrenmekten korkmuyorsan büyük indirimi yakala!",
+      "Columbus": "Özel teklifimizle yeni ufuklara yelken aç ve İngilizce öğren",
+      "NewYear": "Hayatında yeni bir sayfa aç! Büyük indirimi kap ve İngilizce öğren",
+      "ValentinesDay": "İngilizceyle aşk yaşa. Bu indirim imdadına yetişti!",
+      "LunarNewYear": "Dileklerini gerçekleştir! Bu indirim yardımcı olabilir!",
+      "StPatricDay": "İngilizce öğren - İrlandalı gibi eğlen",
+      "EarthHour": "Sana özel teklifimizle enerji tüketimini azalt ve tasarruf et",
+      "SpaceDay": "İngilizce son hedefin! Bu muhteşem indirimle İngilizce'yi fethet",
+      "AprilFools": "Fırsatın varken bu indirimi yakala",
+      "ChildrenDay": "Öğrenmek için en iyi zaman çocukluk olsa da Simpler'daki bu büyük indirimi kap",
+      "LanguageDay": "Avrupa Dil Günü'nde süper indirim kazan",
+      "BlackDay": "En iyi İngilizce kursundaki harika fırsatı yakala",
+      "WomenDay": "Sana neşe hediye ediyoruz... beraberinde öğreniminde indirimle birlikte! Simpler ile İngilizcenin ustası ol!",
+      "SpringSale": "Yeni mevsim, yeni olasılıklar demektir. En iyi İngilizce kursunda sana özel bahar indirimimizle ihtimalleri keşfet!",
+      "LaborDay": "İşe ara ver ve kendine yatırım yap - en iyi İngilizce kursunda İşçi Bayramı indiriminin tadını çıkart!",
+      "SummerSale": "Yaz indirimi cayır cayır yanıyor. Simpler ile İngilizce becerilerini geliştir!",
+      "SolsticeDay": "Yılın en uzun gününü Simpler'daki muhteşem indirimle kutla!",
+      "ChocolateDay": "Çikolata Günü'nü bizimle kutla! En iyi İngilizce kursunda indirim tadını çıkart!",
+      "FriendsDay": "Arkadaşlık bizi bir araya getirir, tıpkı İngilizce gibi! Dostluk Günü'nü özel indirim teklifimizle kutla!",
+      "CatsDay": "Miyav! Hemen Premium erişimdeki sımsıcak indirimle köşene kıvrıl! Yalnızca seni bekliyor!",
+      "HarvestDay": "Hasat Bayramına özel indirimle bilginin hasadını topla!",
+      "SchoolDay": "Eğitimi yeniden kucaklamak için asla geç değil. Premium erişime özel indirimini şimdi yakala!",
+      "FallSale": "Yapraklar dökülürken, tasarruf yapma zamanı! Sonbahara özel teklifimizle İngilizceye kucak aç!",
+      "CyberMonday": "Teknoloji hayatımızı iyileştirirken, Siber Pazartesi indirimimiz de İngilizce becerilerini ilerletmek için burada!",
+      "WinterSale": "Soğuğun ilerlemeni dondurmasına izin verme! En iyi İngilizce kursundaki sıcak kış indirimimizle ısın!",
+      "StarsFestival": "Yıldızlar Festivali için sunduğumuz yıldız teklifimizle İngilizce yolculuğunda ışılda ve parla!",
+      "StarWarsDay": "İndirim seninle olsun!"
+    },
+    "Banner": {
+      "Title": "Bu teklifi kaçırmak istediğinden emin misin?",
+      "SubTitle": "İndirim yakında bitiyor. Hazır varken %{value} indirimden faydalan.",
+      "PriceTitle": "<t>{fakePrice}</t> {price} / ay"
+    },
+    "NewSale": {
+      "TitleV1": "Büyük bir indirimle İngilizce öğrenmeye başla",
+      "TitleV2": "Premium özelliğin\nkilidini aç",
+      "EndSale": "🔥 Teklif süre bitimine {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/aylık",
+      "PriceTitleAbout": "12 aylık plan için geçerlidir",
+      "ButtonLabel": "%80 indirimi yakalayın"
+    },
+    "SuccessfulPurchase": {
+      "Title": "Simpler Klübüne hoş geldin",
+      "Subtitle": "Her gün alıştırma yap ve dil öğreniminde anında ilerleme göster!",
+      "Button": "Öğrenmeye devam et"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "Istediğin zaman {store}'da iptal et"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "5000+ dilbilgisi alıştırması",
+        "SecondReason": "Efsanevi dedektif hikayeleri",
+        "ThirdReason": "Okuma ve dinleme alıştırmaları",
+        "FourthReason": "İki kat daha fazla kelime seti",
+        "FifthReason": "Sınırsız gözden geçirme",
+        "SixthReason": "Düzenli kontrol noktaları"
+      },
+      "V11Title": "Premium özelliğin kilidini aç",
+      "FirstPurchaseTitle": "Sonsuza Dek",
+      "SecondPurchaseTitle": "1 Aylık",
+      "PerMonth": "aylık",
+      "V11ThirdPurchaseTitle": "12 Aylık",
+      "HotSale": "Sınırlı Teklif",
+      "V11Label": "Kaçırılmayacak Fırsat"
+    },
+    "DemoPopup": {
+      "Title": "Pratik erişimi için Premium'u aktive et",
+      "Subtitle": "Pratik ile dili 4 kat daha hızlı öğrenebilirsin!",
+      "StopPractice": "Pratikten çık",
+      "DialogTitle": "Diyaloglara erişmek için Premium'u etkinleştir",
+      "DialogSubtitle": "Diyaloglar gerçek hayattaki konuşmaların pratiğini yaptırır",
+      "StopDialog": "Diyalogtan Çık",
+      "CheckpointTitle": "Kontrol Noktaları için Premium'u etkinleştir",
+      "CheckpointSubtitle": "Kontrol Noktaları öğrendiklerini veya pratiğe ihtiyacın olduklarını anlamanı sağlar",
+      "StopCheckpoint": "Kontrol Noktasından Çık",
+      "DetectiveTitle": "Tanığı sorgulamak için Premium'u etkinleştir",
+      "DetectiveSubtitle": "Gerçek pratik yapın, dinleme becerilerinizi geliştirin ve yeni kelimeler öğrenin",
+      "StopDetective": "Soruşturmayı durdur"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "Premium için ödeme yaparak şu belgede belirtilen ödeme ve otomatik yenileme koşullarını kabul ediyorum: ",
+      "Offer": "teklif",
+      "Button": "Koşulları kabul et"
+    },
+    "EmailVerification": {
+      "Title": "Fişini gönderebilmemiz için email adresini gir",
+      "FieldHint": "Email",
+      "Confirm": "Koşulları kabul et ve öde"
+    },
+    "Beeline": {
+      "HasBeelineButton": "Zaten Premium üyeliğim var",
+      "GetPremiumButton": "Premium almak istiyorum",
+      "ActivationTitle": "Premium erişimini\netkinleştir",
+      "EnterPhone": "Telefon numaranı gir",
+      "PremiumNotAllowed": "Maalesef bu numarada Premium erişimi yok. Erişimi etkinleştirmek için telefonundan *282# tuşla.",
+      "EnterCode": "SMS ile gelen kodu gir",
+      "ResenedCode": "{value} sn. sonra tekrar gönder",
+      "GetNewCode": "Yeni kod al",
+      "WrongCode": "Kod yanlış. Tekrar dene",
+      "Continue": "İleri",
+      "CheckAgain": "Tekrar kontrol et",
+      "ViewRates": "Tarifeleri gör",
+      "ServerNotResponce": "Sunucu yanıt vermiyor. Şimdi veya daha sonra tekrar dene.",
+      "Repeate": "Tekrar dene"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "Bir şey daha",
+        "SubTitle": "Aboneliklerden hoşlanmayanlara bir hediyemiz var",
+        "NoThanks": "Hayır, teşekkürler."
+      },
+      "SaleScreen": {
+        "Title": "Eşsiz bir fırsat",
+        "SaleTitle": "Sonsuza dek %{amount} indirim",
+        "SubTitleV1": "Tekliften şimdi faydalanmazsan, bir daha göremezsin!",
+        "SubTitleV2": "Aboneliklerden hoşlanmayanlara bir hediyemiz var",
+        "SubscriptionAbout": "Abonelik yok. Sonsuza dek sınırsız erişim.",
+        "ButtonTitle": "Abonelik olmadan Premium alın"
+      }
+    },
+    "Status": {
+      "Lifetime": "Ömür boyu Premium",
+      "Active": "Premium etkinleştirildi",
+      "Gift": "Premium hediyesi",
+      "Limited": "Sınırlı sürüm",
+      "PurchaseInformation": "Satın alma bilgileri",
+      "Status": "Durum",
+      "PurchasedThrough": "Abone olunan hizmet",
+      "PurchaseDate": "Satın alma tarihi",
+      "CancelSubscriptionHint": "Aboneliğini, abone olduğun hizmet üzerinden iptal edebilirsin",
+      "NoPurchasesFound": "Hesabınla yapılan bir satın alma bulunamadı"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "İçi yeni kelimelerle dolu bir sandık aç!",
+      "Subtitle": "Her gün yeni kelimeler çıkıyor! Bunları Defter'de tekrar et."
+    },
+    "Detective": {
+      "Title": "Heyecan verici bir araştırmada yeni kelimeler keşfet!",
+      "Subtitle": "Tek bir dokunuşla kelimeleri çevir"
+    },
+    "Rating": {
+      "Title": "Diğer kullanıcılarla rekabet etmeyi deneyin!"
+    },
+    "Goal": {
+      "Days": {
+        "one": "gün serisi",
+        "few": "gün serisi",
+        "many": "gün serisi",
+        "other": "gün serisi"
+      },
+      "Title": "Dikkat! Yarın bir antrenmanı kaçırırsan ilerlemeni kaybedersin!",
+      "IdealWeekTitle": "<b>Mükemmel bir hafta için tebrikler!</b> Böyle devam et. Muhteşem başarılar seni bekliyor",
+      "ProtectionRestoredTitle": "Koruma Yeniden Sağlandı",
+      "ProtectionRestoredSubtitle": "Öğrenme serini uzattığın için ödül olarak, koruma rezervini yeniledik",
+      "Active": "AKTİF 2/2",
+      "ProtectionTitle": "Seri Koruma",
+      "ProtectionSubtitle": "Bir günü kaçırman durumunda serini korur",
+      "FirstDayTitle": "<b>Seri</b> kaç gün üst üste pratik yaptığını sayar",
+      "Button": "Motivasyonunu ikiye katla"
+    },
+    "SetMotivation": {
+      "Title": "Motivasyonunu ikiye katla –\nkendine hedef belirle",
+      "Days": {
+        "three": "3 gün üst üste",
+        "seven": "7 gün üst üste",
+        "fourteen": "14 gün üst üste",
+        "thirty": "30 gün üst üste"
+      },
+      "Good": "Kolay",
+      "Ideal": "İyi",
+      "Difficult": "Mükemmel",
+      "Unbelievable": "Ekstrem",
+      "GoalDescription": "Hedefini belirlemek, kursu <b>tamamen</b> tamamlamana yardımcı olur!",
+      "GoalDescriptionSelected": {
+        "First": "Kursu tamamlama şansın <b>2 kat</b> artar. Senin için çocuk oyuncağı!",
+        "Second": "Kursu tamamlama şansın <b>3 kat</b> artar. Üstesinden gelebilirsin!",
+        "Third": "Kursu tamamlama şansın <b>5 kat</b> artar. Gerçek bir meydan okuma, ama sen gayet hazırsın!",
+        "Last": "Kursu tamamlama şansın <b>7 kat</b> artar. İrade gücün resmen insanüstü!"
+      }
+    },
+    "GoodChoice": {
+      "Title": "İyi seçim!",
+      "Subtitle": "Bilimsel araştırmalar ve öğrenci deneyimleri <b>günlük öğrenmenin</b> en iyi sonuçları verdiğini kanıtlıyor."
+    },
+    "Reminder": {
+      "Title": "Seriyi size ne zaman hatırlatmalıyım?",
+      "Subtitle": "Yaklaşık 5 ila 15 dakika ayırsan yeter",
+      "Morning": "Sabah",
+      "Afternoon": "Akşam üstü",
+      "Evening": "Akşam",
+      "Remind": "Sana hatırlatacağım..."
+    },
+    "ThankYouPage": {
+      "Title": "Cevaplar için teşekkürler!",
+      "Subtitle": "Her gün çalış,\n<b>çizgini koru</b> ve\n<span>İngilizce öğreneceksin</span>",
+      "FirstStep": "İlk adım tamam!",
+      "HoldOn": {
+        "three": "3 gün boyunca kararlı kal",
+        "seven": "7 gün boyunca kararlı kal",
+        "fourteen": "14 gün boyunca kararlı kal",
+        "thirty": "30 gün boyunca kararlı kal"
+      },
+      "Remind": "Dersi <b>{time}</b>'de hatırlatacağım."
+    },
+    "AdmittedToTheTeam": {
+      "Title": "Bir takıma katıldın!",
+      "Subtitle": "Artık diğer kullanıcılarla rekabet edebilirsin"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "Daha fazla kelime ekle",
+      "Subtitle": "Kelime dağarcığına yeni kelimeler eklemek için bir Dedektif hikayesi tamamla"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "Simpler ile öğrenmek sizin için ne kadar kolay?",
+      "VeryEasy": "Çok kolay! Bayıldım!",
+      "PrettyEasy": "Çok kolay",
+      "INeedMoreTime": "Bu soru için daha fazla zamana ihtiyacım var"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "Bu alıştırmaya erişmek için Premium gerek",
+      "PracticalExercices": "Her derste pratik alıştırmalar <b>üç kat daha hızlı</b> öğrenmenize yardımcı olur!",
+      "ContinueWithPremiumFinish": "Premium ile devam et"
+    },
+    "DailyGoal": {
+      "Title": "Günlük hedef",
+      "MinutesShort": "{minutes} dk",
+      "Stats": {
+        "Title": "İlerlemeni hızlandırmak için her gün <b>{value}</b> dakika çalış",
+        "TimePerDay": "Bugünkü süre",
+        "TimePerWeek": "Haftalık süre",
+        "Minutes": {
+          "zero": "{value} dakika",
+          "one": "{value} dakika",
+          "few": "{value} dakika",
+          "other": "{value} dakika"
+        },
+        "MinutesYesterday": {
+          "zero": "Dün {value} dakika",
+          "one": "Dün {value} dakika",
+          "few": "Dün {value} dakika",
+          "other": "Dün {value} dakika"
+        },
+        "MinutesLastWeek": {
+          "zero": "Geçen hafta {value} dakika",
+          "one": "Geçen hafta {value} dakika",
+          "few": "Geçen hafta {value} dakika",
+          "other": "Geçen hafta {value} dakika"
+        },
+        "ChangeGoal": "Hedefi değiştir",
+        "CompletedGoalLabel": "Harika!"
+      },
+      "SetGoal": {
+        "Title": "Günlük hedefini belirle",
+        "MinutesPerDay": "Günde {value} dakika",
+        "EasyLevel": "Yavaş yavaş",
+        "MediumLevel": "Emin adımlarla",
+        "HighLevel": "Güçlü bir şekilde",
+        "DifficultLevel": "Kararlılıkla",
+        "SpeakingMessage": "<b>Uygulamada geçirdiğin her dakika</b> İngilizce biliyorum demeye doğru ilerletir!"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "Arkadaşlarınla paylaş!",
+      "Subtitle1": "Simpler hakkında onları bilgilendir",
+      "Title2": "Rekorunu paylaş!",
+      "Subtitle2": "Arkadaşlarına ilham ver",
+      "Title3": "İlerlemeni paylaş!",
+      "Subtitle3": "Arkadaşlarına örnek ol",
+      "Title4": "İlerleme hissediyor musun?",
+      "Subtitle4": "İzlenimlerini paylaş",
+      "Title5": "Ders çalışmayı seviyor musun?",
+      "Subtitle5": "Alışkanlığa dönüştür",
+      "Title6": "Mükemmel sonuç!",
+      "Subtitle6": "Başarını paylaş",
+      "ShareButton": "Paylaş",
+      "ContinueButton": "Devam et"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "gün serisi",
+        "few": "gün serisi!",
+        "many": "gün serisi!",
+        "other": "gün serisi!"
+      },
+      "Title1": "İngilizcemi her gün geliştiriyorum",
+      "Title2": "İngilizceyi mükemmel konuşmak istiyorum",
+      "Title3": "İngilizcem her geçen gün daha da iyi oluyor",
+      "Title4": "Her gün hedefime doğru ilerliyorum!"
+    },
+    "SuperDay": {
+      "Title": "Simpler uygulamasındaki\n{number}. Süper Günüm!",
+      "Subtitle": "Yeni kelimelerim: {words}"
+    },
+    "Planet": {
+      "Title": "Sıralamayı geçtim ve {planetname} gezegenine uçtum"
+    },
+    "Rating": {
+      "Title2": "Sıralamada ilk ondayım!",
+      "Title3": "Sıralamada ilk üçteyim!",
+      "Title1": "Sıralamanın zirvesine çıkıyorum!",
+      "Title4": "Sıralamanın en tepesindeyim!",
+      "Subtitle": "Lütfen İngilizce öğrenmemde bana destek olun"
+    },
+    "Detective": {
+      "Title": "Davayı çözdüm —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "Efsanevi dedektif hikayeleri",
+      "Subtitle": "Bir dava seç ve okuma ve dinleme becerilerini geliştir",
+      "A2Title": "Yeni başlayanlar için",
+      "B1Title": "Daha zorlu",
+      "B2Title": "Profesyonel seviye",
+      "C1Title": "Üstün yetenekliler",
+      "CasesSolved": "ÇÖZÜLMÜŞ DAVALAR {current}/{total}",
+      "Recomend": "Sana öneriyoruz!",
+      "ReadNow": "Şu an okuyorsun",
+      "StarsAmount": "{earned}/{total} yıldız"
+    },
+    "Phrase": {
+      "IntroTitle": "Özet",
+      "TrueFalseQuestionTitle": "Şimdiye kadar ne biliyorsun?",
+      "ExplanationTitle": "Daha fazla bilgi edin",
+      "CheckYourself": "Kendinizi test edin"
+    },
+    "Person": {
+      "SuspectStatus": "Şüphe altında",
+      "InnocentStatus": "Masum"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "Görev tamamlandı!",
+        "SubtitleNeutral": {
+          "zero": "<g>0 soruya</g> doğru cevap verdin",
+          "one": "<g>{stars} soruyu</g> doğru cevap verdin",
+          "few": "<g>{stars} soruya</g> doğru cevap verdin",
+          "other": "<g>{stars} soruya</g> doğru cevap verdin"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "Üçüncü denemede olayı çözdün. Ödülün 1 çörek!",
+        "SubtitleGood": "İkinci denemede olayı çözdün. Ödülün 2 çörek!",
+        "SubtitleExcellent": "İlk denemede olayı çözdün. Ödülün 3 çörek!"
+      },
+      "WitnessStatus": {
+        "Title": "Tanığı sorguladın",
+        "Subtitle": "Olası durumu seç"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "Kimi tutuklayacaksın?",
+        "DonutsInfoText": "Doğru cevap size kazandıracak \n",
+        "DonutsInfoDialogTitle": "Doğru cevaplar için çörek al",
+        "DonutsInfoFirstTry": "ilk denemede",
+        "DonutsInfoSecondTry": "ikinci denemede",
+        "DonutsInfoThirdTry": "üçüncü veya daha fazla denemede",
+        "Donuts": {
+          "one": "{value} çörek",
+          "few": "{value} çörek",
+          "other": "{value} çörek"
+        },
+        "ResultRightTitle": "Dava çözüldü!",
+        "ResultWrongTitle": "Yanlış bir şüpheliyi tutukladın."
+      }
+    },
+    "Rate": {
+      "rateTitle": "Hikayeden keyif aldın mı?",
+      "rateSubtitle": "Ne kadar ilginç ve faydalı buldun?",
+      "rateButtonLabel": "Değerlendir",
+      "goodRateTitle": "Geri bildirimin için teşekkür ederiz!",
+      "goodRateSubtitle": "Bir sonraki davanda iyi şanslar!"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "Metin anlama",
+      "WordsCountStatTitle": "Kelimeler okundu",
+      "ChooseSuspect": "Suçluyu seç",
+      "OrContinue": "veya soruşturmaya devam et",
+      "Caught": "Yakalandı!",
+      "Finished": "Soruşturma tamamlandı",
+      "TakeMinimum2": "Suçluyu seçmek için Görüşmelerde en az {amount} yıldız kazan",
+      "Stars": "{current} / {total} YILDIZLAR",
+      "StarsCollected": "{amount} yıldız topladın ✅",
+      "Interrogate": "Görüşme",
+      "InterrogateWitness": "Tanık <b>{name}</b> ile görüş"
+    },
+    "Translation": {
+      "Article": {
+        "a": "belirsiz artikel a/an belirtilmemiş bir nesneyi belirtir",
+        "the": "the kesinleştirme artikeli, nesnenin okuyucu/dinleyici tarafından bilindiğini belirtir"
+      },
+      "ProperName": "Özel isimler çevrilmiyor"
+    },
+    "Tutorial": {
+      "Words": "Çevirmek ve çalışma listene eklemek için bilmediğiniz kelimelerin üzerinde 👆 tuşuna basın",
+      "Audio": "Ne söylediklerini daha iyi anlamak için tanık ifadelerinin oynatma hızını 🐢 yavaşlatın!"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "Günün sözcükleri için sandığı aç",
+    "CompletePreviousTaskPopup": "Önce önceki görevi tamamla",
+    "LessonRing": {
+      "OpenButton": "Seç"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "Dil öğreniminin değerlendirilmesi"
+    },
+    "Certificate": {
+      "Certificate": "Sertifika",
+      "GetCertificate": "Sertifikayı al",
+      "PopUpNote": "Sertifikanızı almak için tüm görevlerde 3 yıldız kazanın",
+      "ShareButton": "Paylaş",
+      "YourCertificateHeader": "Sertifikan",
+      "LinkToCertificate": "Sertifikanın bağlantısı:",
+      "EnterDataText": "Sertifika için ismini gir",
+      "CopiedToClipboard": "Kopyalandı",
+      "SavedToCameraRoll": "Fotoğraflar'a kaydedildi",
+      "ErrorSaveToCameraRoll": "Hata: sertifika kaydedilmedi. Ayarlarını kontrol et ve Fotoğraflar'a erişimi etkinleştirdiğinden emin ol.",
+      "ErrorCreate": "Hata: sertifika oluşturulamadı",
+      "BannerDescription": "Sertifika almak için tüm Dersleri, Alıştırma derslerini ve kontrol noktalarını tamamla",
+      "ActiveLevel": "Mevcut seviye",
+      "Download": "İndir",
+      "AppBarTitle": "Sertifikaların",
+      "Proficiency": "Seviye {value}"
+    }
+  },
+  "Lesson": {
+    "Words": "Kelimeler",
+    "Rule": "Dilbilgisi",
+    "Training": "Pratik",
+    "CancelTaskTitle": "Çıkmak mı istiyorsun?",
+    "CancelTaskSubtitle": "Mevcut ilerleme kaybedilecek.",
+    "WordPartTitle": "Yeni sözcükler",
+    "WordPartSubTitle": "<b>İllüstrasyonlarımız</b> sözcükleri sonsuza dek hatırlamana yardımcı olur",
+    "RulePartTitle": "Yeni dilbilgisi",
+    "RulePartSubTitle": "<b>Formüllerimiz</b> dilbilgisini zahmetsizce anlamana yardımcı olur",
+    "RuleTrainingPartTitle": "Pratik",
+    "RuleTrainingPartPremiumLockedTitle": "Pratik",
+    "RuleTrainingPartSubTitle": "<b>Alıştırmalarımız</b>, bilginin alışkanlığa dönüşmesine yardımcı olur",
+    "WordsFinishTitle": "Yeni kelimeler öğrendin!",
+    "WordsFinishSubTitle": "Sözlüğüne eklendi",
+    "RuleFinishTitle": "Yeni dilbilgisi öğrendin!",
+    "RuleFinishSubTitle": "Hadi pratik yapalım",
+    "RuleTrainingFinishTitle": "Ders tamamlandı!",
+    "RuleTrainingFinishSubTitle": "<g>{words} sözcük</g> ve <g>{rules} dilbilgisi kuralı</g> öğrendin",
+    "Finish": {
+      "AllRc": "ÖDÜL",
+      "Moment": "HIZLI",
+      "Fast": "ÇABUK",
+      "Slow": "İSTİKRAR",
+      "Ideal": "MÜKEMMEL",
+      "Great": "BÜYÜK",
+      "Good": "İYİ"
+    },
+    "InsertWord": {
+      "MuteTitle": "Çeviriyi tamamla",
+      "SoundTitle": "Ne duydun?"
+    },
+    "Dialog": {
+      "Title": "Dinle ve yanıtla",
+      "ChooseAnswer": "Uyan yanıtı seç",
+      "GoodAnswer": "Harika gidiyorsun!"
+    },
+    "AnswersStreak": "Arka arkaya {amount} doğru yanıt!"
+  },
+  "ChestOpen": {
+    "LearnWords": "Kelimeleri öğren",
+    "OpenNewWords": "Yeni kelimeleri aç",
+    "ThemeOfTheDay": "Günün konusu:"
+  },
+  "ChestFutureReminder": {
+    "Title": "<b>Günün sözlerini</b> yarın için özelleştirelim",
+    "SubTitle": "Öğrenimini daha faydalı ve ilgi çekici hale getirecek"
+  },
+  "ChestSurvey": {
+    "Title1": "Yeni kelimeler öğrenmek benim için kolaydı",
+    "Title2": "Bugünün sözleri bana faydalı görünüyor",
+    "Title3": "Yarın başka konunun kelimeleri olsun. Şaşırt beni!",
+    "SubTitle": "Bu ifadeye ne kadar katılıyorsun?",
+    "SaveTitle": "Yanıtların kaydediliyor"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "Günün yeni kelimeleri sabah seni bekleyecek",
+    "ButtonTitle": "Bana hatırlat"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "Yeni kelimeler",
+    "FindeWordsPairsTitle": "Sözcükleri eşleştir",
+    "Smashed": "Karıştır",
+    "AudioTaskBtnTitle": "Dinleme alıştırması",
+    "TryAutioTaskForFree": "Dinleme alıştırmasını ücretsiz dene"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "Daha fazla yeni\nsözcük öğren!",
+    "OpenSecondSubtitle": "Premium sandığını aç ve iki kat daha fazla günlük kelime kazan",
+    "OpenSecondSubtitlePremium": "Günün sözlerinin ikinci bölümünü aç",
+    "Premium": "Premium ile"
+  },
+  "SelectAudioTask": {
+    "Title": "Ne duydun?"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "Gözden geçirme için önerilir.",
+    "WelcomePopupSubtitle": "Doğru yapamadığınız kelimeler kırmızı yapılır"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "Çeviriyi seç"
+    },
+    "PairTask": {
+      "InitialTitle": "Hadi gözden geçirelim"
+    },
+    "AddWords": {
+      "Header": "Daha sonra tekrar edilecek kelimeleri seç",
+      "DoNotAddWordsButtonText": "Kelime eklemesi yapma",
+      "AddWordsButtonText": {
+        "one": "{value} kelime ekle",
+        "few": "{value} kelime ekle",
+        "other": "{value} kelime ekle"
+      },
+      "SelectAllButtonText": "Tüm kelimeleri seç",
+      "UnselectAllButtonText": "Seçimi iptal et"
+    },
+    "AddedWords": {
+      "one": "Defter'e {value} yeni kelime ekledin",
+      "few": "Defter'e {value} yeni kelime ekledin",
+      "other": "Defter'e {value} yeni kelime ekledin"
+    },
+    "WriteWord": {
+      "TaskTitle": "Çeviri yazın",
+      "Help": "Yardım"
+    },
+    "SpeechWord": {
+      "TaskTitle": "Bunu İngilizce söyle",
+      "ErrorTitle": "Hata",
+      "NoSoundService": "Dikte cihazında kullanılamıyor",
+      "PermissionPopup": "Egzersizi açmak için, kulaklıklara bağlanmak için mikrofona ve Bluetooth'a erişimi etkinleştirin",
+      "PermissionPopupConfirmBtn": "İyi",
+      "GoToSettings": "Ayarlar'a git",
+      "SoundRecognitionDisabled": "Mikrofon erişimi engelli. Erişimi etkinleştirmek için Ayarlar'a gidin",
+      "DictationPopup": "Dikteyi etkinleştirmek ve İngilizce dil desteği eklemek için lütfen Ayarlar'a gidin"
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "Art arda {value} yanıt",
+      "few": "Art arda {value} yanıt",
+      "other": "Art arda {value} yanıt"
+    },
+    "Bonus": "Bonus <b>+{count}</b> Rocketcoins"
+  },
+  "RulesTask": {
+    "CreatePhrase": "Cümle kur",
+    "CreatePhrases": "İfadeleri bir araya getir",
+    "PopupNewWord": "Yeni kelime"
+  },
+  "Practice": {
+    "ChouseTranslation": "Çeviriyi seç",
+    "DisableSoundButtonTurnOff": "Şimdi dinleyemiyorum",
+    "DisableSoundButtonTurnOn": "Sesleri aç"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "Alıştırma tamamlandı!",
+    "FinishCheckPassed": "Test tamamlandı!",
+    "TryBetter": "Egzersizi daha iyi bir sonuçla tamamlamaya çalış",
+    "WellDone": "Konuyu iyi öğrendin"
+  },
+  "Dialog": {
+    "FinishComplete": "Alıştırma tamamlandı!",
+    "FinishPassed": "Diyalog tamamlandı!"
+  },
+  "Vocabulary": {
+    "CancelLearned": "Kelime Öğrendim'e taşındı",
+    "CancelLearning": "Kelime Öğreniyorum'a taşındı",
+    "Learning": "Öğreniyorum",
+    "Knew": "Öğrendim",
+    "SortDateDescending": "En eski",
+    "SortDate": "En yeni",
+    "SortAlphabetDescending": "Alfabe A-Z'ye göre",
+    "SortAlphabet": "Alfabe Z-A'ya göre",
+    "Test": "Test",
+    "Sort": "Göre sırala",
+    "SortFinished": {
+      "one": "Öğrendim'e taşınan {value} sözcük",
+      "two": "Öğrendim'e taşınan {value} sözcük",
+      "few": "Öğrendim'e taşınan {value} sözcük",
+      "other": "Öğrendim'e taşınan {value} sözcük"
+    },
+    "SortFinishedNoWords": "Harika! Tüm sözcükler \"Öğreniyorum\" bölümünde kalıyor",
+    "SortRemaining": "Kontrol edilecek {value} sözcük kaldı",
+    "SortWords": "{value} sözcük daha kontrol et",
+    "BackToWords": "Çıkış",
+    "ContinueSort": "Önceki sıralamaya devam mı?",
+    "ResetSort": "Baştan başla",
+    "SelectPairs": "Sözcükleri eşleştir",
+    "SelectLearning": "Öğreniyorum'a geri dönmek için sözcükleri seçin",
+    "LearnWordsAdded": {
+      "one": "Öğreniyorum'a taşınan {value} sözcük",
+      "few": "Öğreniyorum'a taşınan {value} sözcük",
+      "other": "Öğreniyorum'a taşınan {value} sözcük"
+    },
+    "TestFinishedNoWords": "Harika! Bütün sözcükleri biliyorsun!",
+    "WordsTestRemain": {
+      "one": "Kontrol edilecek {value} sözcük kaldı",
+      "few": "Kontrol edilecek {value} sözcük kaldı",
+      "other": "Kontrol edilecek {value} sözcük kaldı"
+    },
+    "NextTest": {
+      "one": "{value} sözcük daha kontrol et",
+      "few": "{value} sözcük daha kontrol et",
+      "other": "{value} sözcük daha kontrol et"
+    },
+    "ContinueTest": "Önceki teste devam ediyor musun?",
+    "Words": "Kelimelerin",
+    "Rules": "Dil Bilgin",
+    "EmptyHeader": "Burada henüz bir şey yok",
+    "CompleteFirstLesson": "Alıştırma dersleri almak için Ders 1'i tamamla",
+    "RulesExample": "Örnekler:",
+    "SortRepeat": "Gözden geçirmeye kalan süre",
+    "Headers": {
+      "Today": "Bugün",
+      "Yesterday": "Dün",
+      "DaysAgo": {
+        "few": "{amount} gün önce",
+        "other": "{amount} gün önce"
+      },
+      "LastWeek": "Geçen hafta",
+      "WeekAgo": "{amount} hafta önce",
+      "MoreThenMonthAgo": "Bir aydan fazla süre önce",
+      "DaysUntilRepeat": {
+        "one": "Gözden geçirmeye 1 gün",
+        "few": "Gözden geçirmeye {amount} gün",
+        "other": "Gözden geçirmeye {amount} gün"
+      },
+      "WeeksUntilRepeat": {
+        "one": "Gözden geçirmeye 1 hafta",
+        "few": "Gözden geçirmeye {amount} hafta",
+        "other": "Gözden geçirmeye {amount} hafta"
+      },
+      "TimeToRepeat": "Gözden geçirme vakti"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "{amount} kelimeyi incelediniz",
+      "SuccsessfulRepeatRules": {
+        "one": "Başarıyla {value} kuralın pratiğini yaptın:",
+        "other": "Başarıyla {value} kuralın pratiğini yaptın:"
+      }
+    },
+    "MarkAsLearned": "Öğrenildi olarak işaretle",
+    "ReturnToStudy": "Öğrenmeye geri getir",
+    "LearnedTititleWords": {
+      "one": "{value} kelime öğrenildi",
+      "few": "{value} kelime öğrenildi",
+      "other": "{value} kelime öğrenildi"
+    },
+    "LearnedTititleRules": {
+      "one": "{value} kural öğrenildi",
+      "few": "{value} kural öğrenildi",
+      "other": "{value} kural öğrenildi"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "Bir sandıktan {value} kelime daha ekle",
+        "few": "Bir sandıktan {value} kelime daha ekle",
+        "other": "Bir sandıktan {value} kelime daha ekle"
+      },
+      "Subtitle": {
+        "one": "Yeni pratik dersine başlamak için en az {value} kelime gerekli",
+        "few": "Yeni pratik dersine başlamak için en az {value} kelime gerekli",
+        "other": "Yeni pratik dersine başlamak için en az {value} kelime gerekli"
+      },
+      "Button": "Bir sandık aç"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "Dedektif hikayelerinden {value} kelime daha ekle",
+        "few": "Dedektif hikayelerinden {value} kelime daha ekleyin",
+        "other": "Dedektif hikayelerinden {value} kelime daha ekleyin"
+      },
+      "Subtitle": {
+        "one": "Yeni pratik dersine başlamak için en az {value} kelime gerekli",
+        "few": "Yeni pratik dersine başlamak için en az {value} kelime gerekli",
+        "other": "Yeni pratik dersine başlamak için en az {value} kelime gerekli"
+      },
+      "Button": "Bir hikaye aç"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours} saat",
+        "other": "{hours} saat"
+      },
+      "GoodLabel": "İYİ",
+      "GreatLabel": "BÜYÜK",
+      "RecordLabel": "KAYIT",
+      "NewWordsTitle": "Yeni kelimeler",
+      "NewRulesTitle": "Yeni dilbilgisi kuralları",
+      "RepeatRulesTitle": "Çalışılan dilbilgisi kuralları",
+      "RepeatWordsTitle": "Gözden geçirilen kelimeler",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "Bildiğin kelimeleri Öğrendim'e taşı",
+        "CheckLearnedWords": "Kelimeleri ne kadar iyi bildiğini kontrol et"
+      }
+    },
+    "AddNewWords": {
+      "Title": "Yeni kelime ekle",
+      "Story": "Hikaye",
+      "Lesson": "Ders"
+    },
+    "BengauseDescription": "Sonraki gözden geçirme görevine kadar geçen süre giderek artacaktır. Bu şekilde kelimeleri daha iyi hatırlarsın!",
+    "CorrectMistakes": "Hatalarını düzelt",
+    "CollectWordTask": {
+      "Title": "Çeviriyi yap",
+      "Subtitle": "Zor kelimelerle çalış"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "Adı düzenle",
+      "Description": "Diğer kullanıcılarla rekabet etmek için benzersiz bir ad yapın"
+    },
+    "Settings": {
+      "ChangeLevel": "Seviyeni değiştirmek istiyor musun?",
+      "RateApp": "Diğer kullanıcıların bulmasına yardımcı olmak için uygulamayı puanla!"
+    }
+  },
+  "Settings": {
+    "Title": "Ayarlar",
+    "Level": "Seviye",
+    "Problem": "Bir sorunum var",
+    "Premium": {
+      "Title": "Premium özelliklerle daha\nhızlı öğren",
+      "Action": "Şimdi yükselt"
+    },
+    "SuggestText": "Lütfen, Simpler'ı nasıl geliştirebileceğimize dair fikirlerini bize gönder ...",
+    "SelectLevel": {
+      "Completed": "Tamamlandı: %{percent}",
+      "Themes": "Seviye temaları"
+    },
+    "Faq": {
+      "NoSameProblem": "Yukarıdakilerin hiçbiri?",
+      "WriteToUs": "Bize e-posta gönder",
+      "CantFindQuestion": "Yardımcı olmadı mı?"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "E-posta",
+    "RegisterButton": "Kaydol"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "Profil resmi ekle",
+    "ChangeAvatarButton": "Profil resmini değiştir",
+    "NamePlaceholder": "İsim",
+    "NameHint": "İsim",
+    "TakePhoto": "Fotoğraf çek",
+    "ChousePhoto": "Fotoğraflardan seç",
+    "NameError": "İsim gir",
+    "EditTitle": "Düzenle"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "KAZANANLAR BÖLGESİ",
+      "BottomDivider": "MAĞLUPLAR BÖLGESİ",
+      "FirstGrade": "Kaptan",
+      "SecondGrade": "Baş Muavin",
+      "ThirdGrade": "Baş Gemici",
+      "FourthGrade": "Baş Mühendis",
+      "FifthGrade": "Aşçıbaşı",
+      "Earn": "Rocketcoin kazan"
+    },
+    "Avatar": {
+      "Title": "Profil fotoğrafı ekle",
+      "Subtitle": "<b>10 Rocketcoin</b> ile ödüllendirileceksin. Ne kadar çok Rocketcoin kazanırsan, puan tablosunda o kadar üst sıralara yerleşirsin!",
+      "AddPhoto": "Fotoğraf ekle ve ödül kazan",
+      "SkipPhoto": "Ödül almadan devam et"
+    },
+    "Messages": {
+      "MessageFrom": "{name} adlı kişiden mesaj"
+    },
+    "Register": {
+      "AuthText": "İngilizce öğren ve diğer kullanıcılarla rekabet et"
+    },
+    "Rating": {
+      "ToStartNotification": "{days} içinde en iyi {number} en iyi kullanıcı {planet} gezegenine uçacak",
+      "ToStart": "Fırlatmaya {value}",
+      "Time": {
+        "Days": {
+          "one": "{value} gün",
+          "few": "{value} gün",
+          "many": "{value} gün",
+          "other": "{value} gün"
+        },
+        "Hours": {
+          "one": "{value} saat",
+          "few": "{value} saat",
+          "many": "{value} saat",
+          "other": "{value} saat"
+        },
+        "Minute": {
+          "one": "{value} dakika",
+          "few": "{value} dakika",
+          "other": "{value} dakika"
+        }
+      },
+      "Compete": "Sıralamada yer almak için yarış!",
+      "Planet": "Gezegen {name}",
+      "BestHeader": "En iyi ilk {number} bu gezegene uçacak",
+      "TrainingButton": "Alıştırma dersi",
+      "Analyze": {
+        "Tittle": "Alıştırmalar oluşturma...",
+        "Description1": "Yeni alıştırmaların kilidini açmak için daha fazla ders tamamla",
+        "Description2": "Ne kadar çok alıştırma yaparsan, materyali o kadar iyi hatırlarsın.",
+        "Description3": "Başarının sırrı düzenli alıştırma yapmaktır. Harika gidiyorsun!",
+        "Description4": "İngilizce öğrenmek zor değil. Bunu yapabilirsin!"
+      },
+      "NoInternet": {
+        "Tittle": "Bağlantı koptu...",
+        "Description": "Skor tablosundaki yerini görmek için İnternet bağlantını kontrol et."
+      },
+      "Minimum": {
+        "TitleLesson": "Bir ders tamamla",
+        "Description": "Mürettebattaki yerini belirlemene yardımcı olacak",
+        "LessonButton": "Git!",
+        "GetCoins": "Dersleri ve Dedektif hikayelerini tamamlayarak veya Defter'de alıştırma yaparak {count} RocketCoin kazan",
+        "MinimumTitle": "Minimum kazan"
+      },
+      "NeedLicence": {
+        "Title": "Ehliyetini geri al",
+        "Description": "Ehliyetini geri almak ve araştırma görevine devam etmek için {count} RocketCoins kazan"
+      },
+      "Completed": {
+        "RepeatButton": "Tekrar yap",
+        "GoodResult": "Harika bir iş çıkardın ve {place} sırada bitirdin!",
+        "ExploreButton": "Gezegeni keşfet",
+        "OhNo": "Hayır olamaz, sensiz uçup gidiyorlar!",
+        "BadRsult": "{place} sırada bitirdin. Görünüşe göre bir sonraki göreve kadar burada kalacaksın."
+      },
+      "LostLicence": {
+        "Title": "Çok üzgünüz!",
+        "Description": "{place} sırada bitirdin ve astronotluk ehliyetini kaybettin. Bir sonraki göreve katılmak için {coins} RocketCoins kazan."
+      },
+      "LicenceReturned": {
+        "Title": "Lisans geri yüklendi!",
+        "Description": "İyi iş çıkardın! Artık yeni teknolojileri araştırmak için görevine devam edebilirsin."
+      },
+      "PlanetInfo": {
+        "HintText": "Diyaloğun sonunda Defter'e kelimeler ekleyebilirsin.",
+        "CompleteTaskButton": "Bitir"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "Hızlı alıştırma",
+          "Description": "Doğru kelime formunu hızlı bir şekilde seçmeyi öğrenme"
+        },
+        "Association": {
+          "Title": "Kelime çağrışımları",
+          "Description": "İngilizce düşünmeyi öğren"
+        },
+        "ReadingAndPerception": {
+          "Title": "Oxford testi",
+          "Description": "Okuma becerini ve ayrıntılara olan dikkatini geliştir"
+        },
+        "TrueOrFalse": {
+          "Title": "Doğru ya da yanlış",
+          "Description": "Okuma becerini ve rasyonel düşünmeni geliştir"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "Yavaşlama!"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "Tüm kahramanları bul!",
+      "Description": "Yarışmaları kazan ve 10 gezegeni keşfet. Uzay gemini geliştirmek için tüm kahramanları ve teknolojilerini bul.",
+      "Counter": "Bulunan kahramanlar: {earned}/{count}",
+      "Award": "Ödül",
+      "Details": "Detaylar"
+    }
+  },
+  "AlienInfo": {
+    "Button": "Diyalog başlat"
+  },
+  "AlienDialog": {
+    "CompleteButton": "Bitir",
+    "FriendlinessTitle": "Dostluk",
+    "FriendlinessDescription": "Yeni teknolojiyi edinmek için {name}'nin dostluk göstergesine bak",
+    "SuccessButton": "Ödülü al",
+    "FailTitle": "Eğer gitmezsen, bu gezegen savaş ilan edecek.",
+    "FailButton": "Bu gezegeni terk et",
+    "NewTechnology": "Yeni teknoloji!",
+    "StudyButton": "İncele"
+  },
+  "TruthTask": {
+    "Question": "Bu ifade doğru mu?"
+  },
+  "OxfordTask": {
+    "Question": "En iyi cevabı seç"
+  },
+  "AssociationTask": {
+    "Question": "Bu çağrışımlarla eşleşen kelimeyi seç"
+  },
+  "QuickTask": {
+    "Question": "Boşluğu doldur"
+  },
+  "GoalProgress": {
+    "Title": "İlerleme",
+    "Banners": {
+      "ComeBackTomorrow": "Serini korumak için yarın tekrar gel",
+      "TakeLessons": "Kursun her konusunu çalışmak için dersleri tamamla",
+      "ScoreCoins": "Derslerde, Defter ve Dedektif hikayelerinde daha fazla puan kazan"
+    },
+    "CoinStats": {
+      "SingleHeader": "{value} RC'niz var",
+      "SingleCaption": "Bu hafta {value} RC",
+      "SingleCaptionLocked": "RocketCoins kazanmak için yarışmaya katıl",
+      "MultiHeader": "Bir hafta içinde RC",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "Mevcut seri",
+      "CurrentStreak": "Güncel\nseri",
+      "MaxStreak": "Rekor\nserisi",
+      "Days": {
+        "one": "{value} gün",
+        "few": "{value} gün",
+        "many": "{value} gün",
+        "other": "{value} gün"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "Seviyeyi değiştir"
+    },
+    "LearnProgressCompare": {
+      "Title": "İlerlemen"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "Çocuklar ve yetişkinler\niçin iyi alışkanlıklar!"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "Mikrofona erişime izin ver",
+      "BodyIos": "Görevi tamamlamak için Simpler'ın mikrofona erişmesi gerekir. Lütfen cihaz Ayarları > Gizlilik > Mikrofon bölümünden Simpler için erişimi etkinleştir.",
+      "BodyAndroid": "Görevi tamamlamak için Simpler'ın mikrofona erişmesi gerekir."
+    },
+    "Title": "Dinle ve tekrarla",
+    "SkipIt": "Şimdilik atlayalım",
+    "AlmostHappened": "Neredeyse başardım!",
+    "TryAgain": "Bir kez daha dene",
+    "PressAndSpeak": "Bas ve konuş",
+    "CantSpeak": "Konuşamıyorum",
+    "GoodSpeaker": "Harika bir konuşmacısın!",
+    "YouTrainingManyTimes": {
+      "few": "{count} kez telaffuz pratiği yaptın!",
+      "other": "{count} kez telaffuz pratiği yaptın!"
+    }
+  },
+  "LessonLoading": {
+    "Title": "Ders yüklenmesi",
+    "1": "Başarının anahtarı düzenli pratik yapmaktır",
+    "2": "Harika gidiyorsun!",
+    "3": "Her gün pratik yap",
+    "4": "Kelimeleri hatasız gözden geçirmeye çalış"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "Hatam nedir?",
+    "ButtonCorrect": "Yanıtımı açıkla",
+    "AnswerDescription": "Yanıtın açıklaması",
+    "ContinueLesson": "Derse devam et",
+    "Error": "Bir şeyler yanlış gitti... Lütfen daha sonra tekrar dene.",
+    "Onboarding": "Hata ayrıntılarını öğrenmek için butona dokun",
+    "Premium": {
+      "Title": "Tüm hatalar için kişiselleştirilmiş açıklama edin",
+      "Description": "Hatalarını anlamak, aynı hataları tekrar yapma olasılığını %74 oranında azaltır",
+      "Reason1Title": "Kişiselleştirilmiş hata açıklaması",
+      "Reason1Description": "Derslerde yapay zekadan kişiselleştirilmiş geri bildirim al",
+      "Reason2Title": "Alıştırmaların derinlemesine anlaşılması",
+      "Reason2Description": "Yapay zekadan doğru cevapların ayrıntılı açıklamalarını al",
+      "Get": "Şimdi al",
+      "MainReason": "Kişiselleştirilmiş hata açıklaması"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "Ders zamanı!",
+    "ReadyToLearn": "Öğrenmeye hazır mısın?",
+    "Have3Minutes": "3 dakikan var mı?",
+    "GoToLesson": "Haydi derse!",
+    "TrainNow": "Şimdi çalışalım mı?",
+    "LetsLearn": "Haydi öğrenelim!",
+    "TrainPlease": "Lütfen çalış!",
+    "SaveYourProgress": "İlerlemeni kaydet",
+    "DontBreakStreak": "Serini bozma",
+    "TooLate": "Artık çok geç",
+    "ProtectStreak": "Serini koru!",
+    "LastChance": "Son şans!",
+    "Completed": "Seri uzatıldı!",
+    "TimeToPractice": "Pratik zamanı!",
+    "ReadyContinue": "Devam etmeye hazır mısın?",
+    "WakeSimplerUp": "Simpler'ı uyandır",
+    "WeMissYou": "Seni özledik!",
+    "ProtectYourStreak": "Serini koru",
+    "BurnYourStreak": "Serini ateşle",
+    "KnowledgeFire": "Bilgi ateşini yak",
+    "AddWidgetTitle": "Widget ekle",
+    "AddWidgetDescription": "Serin hep göz önünde olacak!",
+    "AddWidgetInstructionTitle": "Widget nasıl eklenir? 💡",
+    "AddWidgetStep1": "Ana ekranda boş bir alana uzun bas",
+    "AddWidgetStep2": "Üstteki «+» ya da «Widgetlar» butonuna bas",
+    "AddWidgetStep3": "«Simpler» widgetlarını bulup «Ekle»ye tıkla",
+    "AddWidgetReady": "Hazır!",
+    "AddWidget": "Widget ekle"
+  }
+}

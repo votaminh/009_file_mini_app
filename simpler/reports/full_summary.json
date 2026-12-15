@@ -1,0 +1,36 @@
+{
+  "scope": "identified static baseline only",
+  "local": {
+    "total": 3168,
+    "verified": 3168,
+    "restored": 0,
+    "complete": true
+  },
+  "remote": {
+    "total": 55950,
+    "by_lane": {
+      "audio_speech": {
+        "ok": 47190
+      },
+      "audio_sound": {
+        "ok": 7205
+      },
+      "image_webp": {
+        "ok": 1456
+      },
+      "image_png": {
+        "ok": 56
+      },
+      "image_jpg": {
+        "ok": 38
+      },
+      "animation_json": {
+        "ok": 5
+      }
+    },
+    "verified": 55950,
+    "verified_bytes": 679010005,
+    "complete": true
+  },
+  "complete": true
+}

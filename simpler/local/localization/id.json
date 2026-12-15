@@ -1,0 +1,1302 @@
+{
+  "Common": {
+    "Yes": "Ya",
+    "No": "Tidak",
+    "Ok": "OK",
+    "Confirm": "Konfirmasi",
+    "CorrectPlateText": "Benar",
+    "WrongPlateCommonText": "Salah",
+    "GoodJob": "Luar biasa!",
+    "Ideal": "Sempurna!",
+    "RightPlateText": "Jawaban benar",
+    "NextButton": "Selanjutnya",
+    "ContinueButton": "Lanjut",
+    "Close": "Akhiri",
+    "InternetError": "Tidak ada koneksi ke server. Coba lagi nanti",
+    "GooglePlayUnavailable": "Google Play tidak tersedia. Pastikan toko aplikasi diaktifkan, lalu coba lagi.",
+    "GeneralError": "Ada yang tidak beres... Silakan coba lagi nanti.",
+    "PaymentError": "Pembayaran gagal. Silakan coba lagi nanti.",
+    "TrueButtonTitle": "Benar",
+    "FalseButtonTitle": "Salah",
+    "Try": "Coba",
+    "Great": "Bagus!",
+    "Begin": "Mulai",
+    "Repeate": "Coba kembali",
+    "Skip": "Lewati",
+    "Lesson": "Pembelajaran",
+    "Understand": "Paham",
+    "Congratulations": "Selamat!",
+    "Save": "Simpan",
+    "RuleNumber": "Aturan {number}",
+    "NotNow": "Tidak sekarang",
+    "Check": "Cek",
+    "Cancel": "Batal",
+    "Registration": "Daftar",
+    "RestorePurchases": "Kembalikan pembelian",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "Buka",
+    "You": "Anda",
+    "Percent": "{value}%",
+    "GetPremium": "Dapatkan Premium",
+    "TermsOfService": "Persyaratan layanan",
+    "PrivacyPolicy": "Kebijakan privasi",
+    "ContinueWithPremium": "Lanjut dengan Premium",
+    "Learn": "Pelajari",
+    "ChangesSaved": "Perubahan disimpan",
+    "UserNamePlaceholder": "Nama pengguna",
+    "RetryAfterMinutes": {
+      "other": "Coba lagi dalam {minutes} menit"
+    }
+  },
+  "StoryTask": {
+    "Title": "Baca dan jawablah"
+  },
+  "LiveActivity": {
+    "Title": "Selesaikan tugas!",
+    "FinishTitle": "Kembalilah untuk melanjutkan pembelajaran!",
+    "ContinueLesson": "Lanjut"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> atau <b>{word2}</b>",
+    "FinishIdeal": "Kamu menjawab semua pertanyaan dengan benar!",
+    "FinishTitle0": "Kamu menjawab hampir semua dengan benar!",
+    "FinishTitle1": "Tata bahasa seharusnya mudah!",
+    "FinishTitle2": "Kamu telah memahami materi dengan baik!",
+    "FinishTitle3": "Topik yang sulit, tapi kamu tangani dengan baik.",
+    "FinishTitle4": "Satu aturan lagi kini sudah kamu kuasai!",
+    "FinishTitle5": "Sepertinya bagimu itu sama sekali tidak sulit!",
+    "FinishSubtitle0": "Kerja bagus!",
+    "FinishSubtitle1": "Pertahankan kecepatannya!",
+    "FinishSubtitle2": "Super!",
+    "FinishSubtitle3": "Kerja bagus!"
+  },
+  "Level": {
+    "Title": "Pilih level Anda",
+    "Description": {
+      "zero": "{value1} dari {value2} pelajaran selesai",
+      "one": "{value1} dari {value2} pelajaran selesai",
+      "few": "{value1} dari {value2} pelajaran selesai",
+      "other": "{value1} dari {value2} pelajaran selesai"
+    },
+    "Completed": "Penyelesaian: 100%",
+    "Number": "Level {number}",
+    "Select": "Yuk, ke sini",
+    "InvocationStart": "Mulai pelajaran pertama",
+    "InvocationFinish": "Selesaikan pelajarannya",
+    "InvocationContinue": "Mulai pelajaran"
+  },
+  "Report": {
+    "IncorrectSound": "Audio salah",
+    "IncorrectTranslation": "Terjemahan salah",
+    "AnswerWasCorrect": "Jawaban saya benar",
+    "Send": "Laporkan bug",
+    "ReportSent": "Laporan bug telah dikirim",
+    "Comment": "Komentar"
+  },
+  "Training": {
+    "RepeatWords": "Tinjau kata",
+    "DisableAudio": {
+      "Title": "Tugas suara akan dinonaktifkan selama sisa pelajaran",
+      "SubTitle": "Aktifkan tugas tersebut untuk tingkatkan kemampuanmu memahami Inggris lisan",
+      "Enable": "Aktifkan tugas suara",
+      "Disable": "Lanjutkan tanpa tugas suara"
+    }
+  },
+  "SuperDay": {
+    "Title": "Hari yang hebat",
+    "Description": "Selamat! Anda telah belajar kata-kata baru, melakukan tinjauan, mempelajari aturan bahasa baru, dan berlatih!",
+    "GetStickers": "Dapatkan stiker Telegram",
+    "Days": {
+      "zero": "{value} hari",
+      "one": "{value} hari",
+      "few": "{value} hari",
+      "other": "{value} hari"
+    },
+    "ForWeek": "minggu ini",
+    "AtAll": "total"
+  },
+  "TrainingDashBoard": {
+    "Title": "Asah keterampilan",
+    "LockTrainingDescription": "Selesaikan pelajaran pertama untuk membuka latihan Anda",
+    "LockSubTitle": "Belum tersedia saat ini",
+    "ReturnToStudy": "Kembali ke pelajaran",
+    "YourCollectionTitle": "Koleksi Anda",
+    "WordsCount": {
+      "zero": "kata",
+      "one": "kata",
+      "few": "kata",
+      "other": "kata"
+    },
+    "RulesCount": {
+      "zero": "aturan",
+      "one": "aturan",
+      "few": "aturan",
+      "other": "aturan"
+    },
+    "TrainingDialog": {
+      "Title": "Pilih mode",
+      "SimpleModeTitle": "Sederhana",
+      "WordsTraining": {
+        "AdvancedModeTitle": "Lanjutan",
+        "AdvancedModeSubTitle": "Tes dan koreksi kesalahan"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "{amount} kata tersisa untuk ditinjau",
+      "Button": "Tinjau {amount} kata lagi"
+    }
+  },
+  "Goal": {
+    "Days": {
+      "one": "hari beruntun",
+      "few": "hari beruntun",
+      "many": "hari beruntun",
+      "other": "hari beruntun"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "Hari Ini"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "Teratur periksa pengetahuan"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "Sekarang",
+        "PopUpTrial": {
+          "Title": "Tunggu sebentar...",
+          "SubTitle": "Kamu bisa dapatkan <b>14 hari gratis</b>!",
+          "ButtonTitle": "Mulai masa percobaan saya",
+          "Info": "Gratis 14 hari, lalu {price}/tahun"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "Ambil akses premium",
+    "Profitable": "Simpan",
+    "NoSubscription": "Tidak ada langganan",
+    "PerMonthJust": "{amount}/bulan",
+    "PerYear": "/tahun",
+    "PerMonth": "/bulan",
+    "PerForever": "/selamanya",
+    "Title": "Latihan praktis di setiap pelajaran membantu Anda belajar tiga kali lebih cepat!",
+    "TitleDetective": "Cerita detektif mencekam yang membantu Anda menambahkan hingga 5.000 kata baru ke kosakata Anda!",
+    "TitleChest": "Temukan kekuatan kosakata. Pelajari hingga 600 kata baru setiap bulan!",
+    "TitleTraining": "Teruslah belajar dengan latihan dan kata-kata baru",
+    "TitleDialog": "Tenggelam dalam percakapan bahasa Inggris. Dari situasi sehari-hari hingga permainan peran",
+    "TitleCheckpoint": "Periksa pengetahuan Anda tentang bahasa Inggris dan lacak kemajuan Anda",
+    "Hot": "Diskon besar-besaran"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "KAMU",
+      "RightColumnHeader": "SISWA PREMIUM"
+    },
+    "SaleScreen": {
+      "Title": "Aktifkan Premium untuk mempercepat kemajuanmu",
+      "Monthly": "Bulanan",
+      "Yearly": "Tahunan",
+      "Forever": "Selamanya",
+      "PerMonth": "{price} / bln",
+      "FooterTitle": "Jauh lebih efisien, seru, dan cepat",
+      "ButtonTitle": "Lanjutkan dengan Premium",
+      "Benefits": "NILAI PAS",
+      "TotalPrice": "12 bln * {price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "Kamu sudah belajar",
+    "HeaderTime": {
+      "one": "{time} menit",
+      "few": "{time} menit",
+      "many": "{time} menit",
+      "other": "{time} menit"
+    },
+    "SubTitleV1": "Pembelajar premium mencapai kemajuan yang sama dalam {firstTime} menit yang membutuhkan waktu {secondTime} menit",
+    "SubTitleV2": "Pelajar Premium mencapai kemajuan yang sama sepertimu hanya dalam {firstTime} menit ({secondTime} menit lebih cepat)",
+    "SubTitleV3": "Pembelajar Premium mencapai kemajuan yang sama dua kali lebih cepat dan dengan keseruan dua kali lipat",
+    "ButtonTitle": "Percepat pembelajaran",
+    "YourProgress": "Kemajuanmu",
+    "ProgressWithPremiumV1": "Kemajuan\ndengan\nPremium",
+    "FooterTitleV1": "Jangan buang waktu!",
+    "ToStayButton": "Tetap di sini",
+    "FooterTitleV2": "Jangan biarkan orang lain mendahuluimu!",
+    "Progress": "Kemajuan",
+    "ProgressWithPremiumV2": "Siswa Premium",
+    "ProgressWithPremiumV3": "SISWA PREMIUM",
+    "FooterTitleV3": "Keluarkan potensi sejatimu!"
+  },
+  "CloseApp": {
+    "Title": "Pergi begitu cepat?",
+    "CancelButton": "Berlatih lagi",
+    "ConfirmButton": "Meninggalkan"
+  },
+  "FirstTest": {
+    "CardHeader": "Apakah kalimat ini sudah benar?"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "Nilai aplikasinya dan bantu pengguna lain untuk menemukannya!"
+    },
+    "V1": {
+      "title": "Senang dengan Simpler?",
+      "bad": "Tinggalkan tinjauan, sehingga kami dapat membuatnya lebih baik!",
+      "good": "Kami berpikir bahwa kamu hebat juga! Silahkan tinggalkan tinjauan dalam {store}"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "Menghubungkan ke server... RocketCoins tidak tersedia",
+    "Failure": "Tidak dapat menghubungkan ke server. RocketCoins belum ditambahkan"
+  },
+  "RatingPosition": {
+    "PositionUp": "Anda telah pindah!",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "Lanjutkan dengan",
+    "OpenOpportunities": "Dapatkan akses penuh",
+    "SalePurchase": {
+      "Hint": "Dengan paket 12 bulan"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "Penawaran spesial",
+      "ForeNewUsers": "Hanya untuk pengguna baru!",
+      "GetOffer": "Dapatkan penawaran",
+      "PerMonth": "/ bulan"
+    },
+    "ThemeSale": {
+      "Default": "Diskon super, khusus untuk murid hebat",
+      "Halloween": "Dapatkan diskon menarik jika Anda tidak takut belajar bahasa Inggris",
+      "Columbus": "Belajar bahasa Inggris dengan penawaran spesial kami",
+      "NewYear": "Mulailah babak baru dalam hidup Anda! Belajar bahasa Inggris dengan diskon besar",
+      "ValentinesDay": "Jatuh cinta dengan bahasa Inggris. Diskon ini akan membantu!",
+      "LunarNewYear": "Wujudkan keinginan Anda! Diskon ini akan membantu!",
+      "StPatricDay": "Belajar Bahasa Inggris - di waktu nyepi ini dengan tenang",
+      "EarthHour": "Kurangi konsumsi energi Anda dan hemat uang dengan penawaran khusus ini",
+      "SpaceDay": "Bahasa Inggris adalah kekuatan Anda! Taklukkan dengan diskon luar biasa ini",
+      "AprilFools": "Dapatkan diskon ini selagi bisa",
+      "ChildrenDay": "Masa kanak-kanak adalah saat terbaik untuk belajar. Raih diskon besar di Simpler",
+      "LanguageDay": "Dapatkan diskon super di Hari Bahasa Eropa",
+      "BlackDay": "Dapatkan penawaran menarik untuk kursus bahasa Inggris terbaik",
+      "WomenDay": "Hadiah kegembiraan untuk Anda... dengan diskon khusus untuk Anda! Jadilah master bahasa Inggris dengan Simpler!",
+      "SpringSale": "Musim baru, peluang baru. Raih peluang baru dengan diskon spesial musim semi untuk kursus bahasa Inggris terbaik!",
+      "LaborDay": "Istirahatlah, dan mulai investasi pada diri Anda – ambil diskon Hari Buruh untuk kursus bahasa Inggris terbaik!",
+      "SummerSale": "Diskon musim kemarau sangat besar. Tingkatkan kemampuan bahasa Inggris Anda dengan Simpler!",
+      "SolsticeDay": "Rayakan hari terpanjang dalam setahun dengan diskon brilian di Simpler!",
+      "ChocolateDay": "Rayakan Hari Cokelat bersama kami – nikmati diskon untuk kursus bahasa Inggris terbaik!",
+      "FriendsDay": "Persahabatan menyatukan kita, seperti bahasa Inggris! Rayakan Hari Persahabatan dengan diskon eksklusif kami!",
+      "CatsDay": "Meong! Dapatkan diskon menarik untuk akses Premium – khusus untuk Anda!",
+      "HarvestDay": "Raihlah tuaian Anda dengan diskon spesial di Harvest Festival ini!",
+      "SchoolDay": "Tidak ada kata terlambat untuk kembali sekolah. Dapatkan diskon spesial Anda untuk akses Premium sekarang!",
+      "FallSale": "Saat daun-daun berguguran, tabungan melonjak! Selami bahasa Inggris musim ini dengan penawaran spesial kami!",
+      "CyberMonday": "Teknologi bermanfaat bagi kita, dan diskon Cyber Monday kami hadir untuk tingkatkan kemampuan bahasa Inggris Anda!",
+      "WinterSale": "Kemajuan Anda beku? – hangatkan diri Anda dengan diskon musim hujan untuk kursus bahasa Inggris terbaik!",
+      "StarsFestival": "Bersinar cerah dalam perjalanan bahasa Inggris Anda dengan penawaran luar biasa kami untuk Stars Festival!",
+      "StarWarsDay": "Semoga diskonnya menyertai Anda!"
+    },
+    "Banner": {
+      "Title": "Apakah Anda yakin ingin melewatkan penawaran ini?",
+      "SubTitle": "Diskon akan segera berakhir. Dapatkan diskon {value}% selagi masih ada!",
+      "PriceTitle": "<t>{fakePrice}</t> {price} / bulan"
+    },
+    "NewSale": {
+      "TitleV1": "Mulai belajar bahasa Inggris dengan diskon besar",
+      "TitleV2": "Buka\nfitur premium",
+      "EndSale": "🔥 Penawaran berakhir pada {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/bulan",
+      "PriceTitleAbout": "dengan paket 12 bulan",
+      "ButtonLabel": "Dapatkan diskon 80%"
+    },
+    "SuccessfulPurchase": {
+      "Title": "Selamat datang di Simpler Club",
+      "Subtitle": "Latihan setiap hari dan buat perkembangan instan dalam belajar bahasa anda",
+      "Button": "Lanjut belajar"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "Batalkan kapan saja di {store}"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "5000+ latihan tata bahasa",
+        "SecondReason": "Cerita Detektif Legendaris",
+        "ThirdReason": "Latihan Mendengarkan",
+        "FourthReason": "Set kata dua kali lebih banyak",
+        "FifthReason": "Tinjauan Tanpa Batas",
+        "SixthReason": "Titik pemeriksaan reguler"
+      },
+      "V11Title": "Buka fitur premium",
+      "FirstPurchaseTitle": "Seumur hidup",
+      "SecondPurchaseTitle": "1 bulan",
+      "PerMonth": "sebulan",
+      "V11ThirdPurchaseTitle": "12 bulan",
+      "HotSale": "Penawaran menarik",
+      "V11Label": "Terjangkau, kan?"
+    },
+    "DemoPopup": {
+      "Title": "Untuk mengakses Latihan, aktifkan Premium",
+      "Subtitle": "Dengan Latihan kamu bisa belajar bahasa 4 kali lebih cepat!",
+      "StopPractice": "Keluar Latihan",
+      "DialogTitle": "Untuk dapat akses ke Dialog, aktifkan Premium",
+      "DialogSubtitle": "Dialog membantumu melatih percakapan di kehidupan nyata",
+      "StopDialog": "Keluar Dialog",
+      "CheckpointTitle": "Untuk mengakses Checkpoints, aktifkan Premium",
+      "CheckpointSubtitle": "Checkpoints membantumu memahami yang telah dipelajari dan apa yang perlu dilatih",
+      "StopCheckpoint": "Keluar Checkpoints",
+      "DetectiveTitle": "Untuk menanyai saksi, aktifkan Premium",
+      "DetectiveSubtitle": "Dapatkan latihan, tingkatkan keterampilan mendengarkanmu, dan pelajari kata baru",
+      "StopDetective": "Hentikan penyelidikan"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "Dengan membayar Premium, saya menyetujui ketentuan pembayaran dan perpanjangan otomatis yang tercantum dalam ",
+      "Offer": "penawaran",
+      "Button": "Setujui ketentuan"
+    },
+    "EmailVerification": {
+      "Title": "Masukkan emailmu agar kami bisa mengirimkan struk",
+      "FieldHint": "Email",
+      "Confirm": "Setujui ketentuan dan bayar"
+    },
+    "Beeline": {
+      "HasBeelineButton": "Saya sudah punya Premium",
+      "GetPremiumButton": "Saya ingin mendapatkan Premium",
+      "ActivationTitle": "Aktivasi akses\nPremium",
+      "EnterPhone": "Masukkan nomor teleponmu",
+      "PremiumNotAllowed": "Maaf, nomor ini tidak memiliki akses Premium. Untuk mengaktifkannya, tekan *282# di ponselmu.",
+      "EnterCode": "Masukkan kode dari SMS",
+      "ResenedCode": "Kirim ulang dalam {value} dtk",
+      "GetNewCode": "Dapatkan kode baru",
+      "WrongCode": "Kode salah. Coba lagi",
+      "Continue": "Lanjut",
+      "CheckAgain": "Periksa lagi",
+      "ViewRates": "Lihat paket",
+      "ServerNotResponce": "Server tidak merespons. Coba lagi sekarang atau nanti.",
+      "Repeate": "Coba lagi"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "Satu hal lagi",
+        "SubTitle": "Kami memiliki hadiah untuk kalian yang tidak suka berlangganan",
+        "NoThanks": "Tidak, terima kasih"
+      },
+      "SaleScreen": {
+        "Title": "Sebuah kesempatan unik",
+        "SaleTitle": "Diskon {amount}% selamanya",
+        "SubTitleV1": "Jika kamu tidak memanfaatkan tawaran ini sekarang, kamu tidak akan melihatnya lagi!",
+        "SubTitleV2": "Kami memiliki hadiah untuk kalian yang tidak suka berlangganan",
+        "SubscriptionAbout": "Tidak berlangganan. Akses penuh selamanya.",
+        "ButtonTitle": "Dapatkan Premium tanpa berlangganan"
+      }
+    },
+    "Status": {
+      "Lifetime": "Premium selamanya",
+      "Active": "Premium diaktifkan",
+      "Gift": "Hadiah Premium",
+      "Limited": "Versi terbatas",
+      "PurchaseInformation": "Informasi pembelian",
+      "Status": "Status",
+      "PurchasedThrough": "Dibeli melalui",
+      "PurchaseDate": "Tanggal pembelian",
+      "CancelSubscriptionHint": "Kamu bisa membatalkan langganan melalui layanan tempat kamu berlangganan",
+      "NoPurchasesFound": "Tidak ada pembelian yang ditemukan untuk akunmu"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "Buka peti dengan kata-kata baru!",
+      "Subtitle": "Kata-kata baru muncul setiap hari! Tinjau mereka dalam Notebook"
+    },
+    "Detective": {
+      "Title": "Temukan kata-kata baru dalam investigasi menarik!",
+      "Subtitle": "Terjemahkan kata, cukup dengan 1 klik"
+    },
+    "Rating": {
+      "Title": "Cobalah untuk bersaing dengan pengguna-pengguna lain!"
+    },
+    "Goal": {
+      "Days": {
+        "one": "hari beruntun",
+        "few": "hari beruntun",
+        "many": "hari beruntun",
+        "other": "hari beruntun"
+      },
+      "Title": "Perhatian! Anda akan kehilangan perkembangan anda jika ada melewatkan latihan besok!",
+      "IdealWeekTitle": "<b>Selamat untuk usaha minggu ini!</b> Pertahankan performa. Prestasi menantimu di masa depan",
+      "ProtectionRestoredTitle": "Perlindungan Dipulihkan",
+      "ProtectionRestoredSubtitle": "Sebagai imbalan karena telah memperpanjang belajar beruntun, kami telah mengisi kembali cadangan perlindungan Anda",
+      "Active": "AKTIF 2/2",
+      "ProtectionTitle": "Perlindungan Runtunan",
+      "ProtectionSubtitle": "Lindungi runtunan jika Anda melewatkan suatu hari",
+      "FirstDayTitle": "<b>Runtunan</b> adalah berapa hari Anda telah berlatih berturut-turut",
+      "Button": "Gandakan motivasimu"
+    },
+    "SetMotivation": {
+      "Title": "Gandakan motivasimu –\ntetapkan tujuan untuk dirimu",
+      "Days": {
+        "three": "3 hari beruntun",
+        "seven": "7 hari beruntun",
+        "fourteen": "14 hari beruntun",
+        "thirty": "30 hari beruntun"
+      },
+      "Good": "Mudah",
+      "Ideal": "Bagus",
+      "Difficult": "Sempurna",
+      "Unbelievable": "Luar biasa",
+      "GoalDescription": "Sebuah tujuan akan membantu Anda menyelesaikan kursus <b>sepenuhnya</b>!",
+      "GoalDescriptionSelected": {
+        "First": "Peluang Anda menyelesaikan kursus akan meningkat <b>2 kali lipat</b>. Jalan mudah untuk Anda!",
+        "Second": "Peluang Anda menyelesaikan kursus akan meningkat <b>3 kali lipat</b>. Anda bisa mengatasinya!",
+        "Third": "Peluang Anda menyelesaikan kursus akan meningkat <b>5 kali lipat</b>. Sebuah tantangan, tetapi Anda siap!",
+        "Last": "Peluang Anda menyelesaikan kursus akan meningkat <b>7 kali lipat</b>. Tekad Anda layak menjadi pahlawan super!"
+      }
+    },
+    "GoodChoice": {
+      "Title": "Pilihan bagus!",
+      "Subtitle": "Penelitian ilmiah dan pengalaman siswa membuktikan bahwa <b>pembelajaran sehari-hari</b> memberikan hasil terbaik"
+    },
+    "Reminder": {
+      "Title": "Kapan pengingat tentang runtunan itu diberikan?",
+      "Subtitle": "Kamu akan butuh sekitar 5 – 15 menit",
+      "Morning": "Pagi",
+      "Afternoon": "Sore",
+      "Evening": "Malam",
+      "Remind": "Saya akan mengingatkanmu di..."
+    },
+    "ThankYouPage": {
+      "Title": "Terima kasih atas jawabannya!",
+      "Subtitle": "Belajarlah setiap hari,\n<b>pertahankan prestasi</b>, dan <span>kamu akan belajar bahasa Inggris</span>",
+      "FirstStep": "Langkah pertama sudah selesai!",
+      "HoldOn": {
+        "three": "Tetap komitmen selama 3 hari",
+        "seven": "Tetap komitmen selama 7 hari",
+        "fourteen": "Tetap komitmen selama 14 hari",
+        "thirty": "Tetap komitmen selama 30 hari"
+      },
+      "Remind": "Pengingat tentang pelajaran <b>pada {time}</b>"
+    },
+    "AdmittedToTheTeam": {
+      "Title": "Anda telah bergabung dengan tim!",
+      "Subtitle": "Sekarang anda dapat bersaing dengan pengguna-pengguna lain"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "Tambahkan beberapa kata",
+      "Subtitle": "Selesaikan cerita Detektif untuk menambahkan kata-kata baru ke kosa kata anda"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "Seberapa mudah belajar dengan Simpler bagi Anda?",
+      "VeryEasy": "Sangat mudah! Aku menyukainya!",
+      "PrettyEasy": "Sangat mudah",
+      "INeedMoreTime": "Saya masih perlu waktu untuk menjawab ini"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "Anda butuh Premium untuk mengakses latihan ini",
+      "PracticalExercices": "Latihan praktis di setiap pelajaran membantu Anda belajar <b>tiga kali lebih cepat</b>!",
+      "ContinueWithPremiumFinish": "Lanjutkan dengan Premium"
+    },
+    "DailyGoal": {
+      "Title": "Tujuan harian",
+      "MinutesShort": "{minutes} menit",
+      "Stats": {
+        "Title": "Belajarlah selama <b>{value} menit</b> setiap hari untuk mempercepat kemajuanmu",
+        "TimePerDay": "Waktu hari ini",
+        "TimePerWeek": "Waktu minggu ini",
+        "Minutes": {
+          "zero": "{value} menit",
+          "one": "{value} menit",
+          "few": "{value} menit",
+          "other": "{value} menit"
+        },
+        "MinutesYesterday": {
+          "zero": "{value} menit kemarin",
+          "one": "{value} menit kemarin",
+          "few": "{value} menit kemarin",
+          "other": "{value} menit kemarin"
+        },
+        "MinutesLastWeek": {
+          "zero": "{value} menit minggu lalu",
+          "one": "{value} menit minggu lalu",
+          "few": "{value} menit minggu lalu",
+          "other": "{value} menit minggu lalu"
+        },
+        "ChangeGoal": "Ubah tujuan",
+        "CompletedGoalLabel": "Keren!"
+      },
+      "SetGoal": {
+        "Title": "Tetapkan tujuan harian",
+        "MinutesPerDay": "{value} menit per hari",
+        "EasyLevel": "Perlahan-lahan",
+        "MediumLevel": "Percaya diri",
+        "HighLevel": "Penuh kekuatan",
+        "DifficultLevel": "Pantang menyerah",
+        "SpeakingMessage": "<b>Setiap menit</b> di aplikasi membuatmu lebih dekat menguasai bahasa Inggris!"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "Bagikan dengan teman!",
+      "Subtitle1": "Bantu mereka mengenal Simpler",
+      "Title2": "Bagikan rekor tersebut!",
+      "Subtitle2": "Motivasi teman-teman Anda",
+      "Title3": "Bagikan kemajuan Anda!",
+      "Subtitle3": "Jadilah teladan bagi teman-teman",
+      "Title4": "Apakah merasakan progres?",
+      "Subtitle4": "Bagikan kesan Anda",
+      "Title5": "Apakah Anda suka belajar?",
+      "Subtitle5": "Jadikan itu tren",
+      "Title6": "Hasil luar biasa!",
+      "Subtitle6": "Bagikan pencapaian Anda",
+      "ShareButton": "Bagikan",
+      "ContinueButton": "Lanjut"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "hari beruntun",
+        "few": "hari beruntun!",
+        "many": "hari beruntun!",
+        "other": "hari beruntun!"
+      },
+      "Title1": "Bahasa Inggris saya melesat tiap hari",
+      "Title2": "Saya ingin bicara Bahasa Inggris dengan utuh",
+      "Title3": "Setiap hari Bahasa Inggris saya jadi lebih baik",
+      "Title4": "Saya lebih dekat dengan tujuan saya tiap hari!"
+    },
+    "SuperDay": {
+      "Title": "Ini adalah Hari Super ke-{number} saya di Simpler!",
+      "Subtitle": "Kata-kata baru saya: {words}"
+    },
+    "Planet": {
+      "Title": "Saya memenangkan peringkat dan terbang ke planet {planetname}"
+    },
+    "Rating": {
+      "Title2": "Saya ada di peringkat 10 besar!",
+      "Title3": "Saya ada di peringkat 3 teratas!",
+      "Title1": "Saya akan mencapai peringkat teratas!",
+      "Title4": "Saya ada di peringkat teratas!",
+      "Subtitle": "Tolong dukung saya dalam belajar Bahasa Inggris"
+    },
+    "Detective": {
+      "Title": "Saya memecahkan kasus —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "Cerita detektif legendaris",
+      "Subtitle": "Pilih kasus dan tingkatkan keterampilan membaca dan mendengarkan Anda",
+      "A2Title": "Untuk pemula",
+      "B1Title": "Lebih menantang",
+      "B2Title": "Level profesional",
+      "C1Title": "Untuk yang berbakat",
+      "CasesSolved": "KASUS TERSELESAIKAN {current}/{total}",
+      "Recomend": "Direkomendasikan",
+      "ReadNow": "Sedang dibaca",
+      "StarsAmount": "{earned}/{total} bintang"
+    },
+    "Phrase": {
+      "IntroTitle": "Rangkuman",
+      "TrueFalseQuestionTitle": "Apa yang anda ketahui sejauh ini?",
+      "ExplanationTitle": "Belajar lagi",
+      "CheckYourself": "Uji dirimu"
+    },
+    "Person": {
+      "SuspectStatus": "Ada kecurigaan",
+      "InnocentStatus": "Tidak bersalah"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "Tugas selesai!",
+        "SubtitleNeutral": {
+          "zero": "Anda menjawab <g>0 pertanyaan</g> dengan benar",
+          "one": "Anda menjawab <g>{stars} pertanyaan</g> dengan benar",
+          "few": "Anda menjawab <g>{stars} pertanyaan</g> dengan benar",
+          "other": "Anda menjawab <g>{stars} pertanyaan</g> dengan benar"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "Anda menyelesaikan kasus pada percobaan yang ketiga. Hadiah anda adalah 1 donat!",
+        "SubtitleGood": "Anda telah menyelesaikan kasus pada percobaan kedua. Hadiah anda adalah  donat!",
+        "SubtitleExcellent": "Anda telah menyelesaikan kasus pada percobaan pertama. Hadiah anda adalah 3 donat!"
+      },
+      "WitnessStatus": {
+        "Title": "Anda telah bertanya kepada para saksi",
+        "Subtitle": "Pilih status yang memungkinkan"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "Siapa yang akan anda tangkap?",
+        "DonutsInfoText": "Jawaban yang benar akan menghasilkan anda \n",
+        "DonutsInfoDialogTitle": "Dapatkan donat untuk jawaban-jawaban yang benar",
+        "DonutsInfoFirstTry": "Pada percobaan yang pertama",
+        "DonutsInfoSecondTry": "Pada  percobaan yang kedua",
+        "DonutsInfoThirdTry": "Pada percobaan yang ketiga atau lebih",
+        "Donuts": {
+          "one": "{value} donat",
+          "few": "{value} donat-donat",
+          "other": "{value} donat-donat"
+        },
+        "ResultRightTitle": "Kasus terpecahkan!",
+        "ResultWrongTitle": "Anda telah menangkap tersangka yang salah"
+      }
+    },
+    "Rate": {
+      "rateTitle": "Apakah anda menikmati ceritanya?",
+      "rateSubtitle": "Seberapa menarik dan berguna yang anda dapat?",
+      "rateButtonLabel": "Nilailah",
+      "goodRateTitle": "Terima kasih untuk masukan anda!",
+      "goodRateSubtitle": "Semoga beruntung dengan kasus anda berikutnya!"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "Pemahaman teks",
+      "WordsCountStatTitle": "Kata-kata dibaca",
+      "ChooseSuspect": "Pilih pelakunya",
+      "OrContinue": "atau lanjutkan investigasi",
+      "Caught": "Ditangkap!",
+      "Finished": "Investigasi selesai",
+      "TakeMinimum2": "Dapatkan minimal {amount} bintang dalam Wawancara untuk memilih pelakunya",
+      "Stars": "{current} / {total} BINTANG",
+      "StarsCollected": "Telah terkumpul {amount} bintang ✅",
+      "Interrogate": "Wawancara",
+      "InterrogateWitness": "Wawancarai saksi<br><b>{name}</b>"
+    },
+    "Translation": {
+      "Article": {
+        "a": "artikel tidak terbatas menunjukkan objek yang tidak ditentukan",
+        "the": "artikel pasti menunjukkan bahwa objek tersebut diketahui oleh pembaca/pendengar"
+      },
+      "ProperName": "Nama yang tepat tidak diterjemahkan"
+    },
+    "Tutorial": {
+      "Words": "Tekan 👆 pada kata asing untuk menerjemahkannya dan menambahkannya ke daftar belajar Anda",
+      "Audio": "Perlambat 🐢 kecepatan pemutaran kesaksian saksi untuk lebih memahami apa yang mereka katakan!"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "Buka peti dengan kata-kata hari ini",
+    "CompletePreviousTaskPopup": "Selesaikan tugas sebelumnya terlebih dahulu",
+    "LessonRing": {
+      "OpenButton": "Pilih"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "Penilaian pembelajaran bahasa"
+    },
+    "Certificate": {
+      "Certificate": "Sertifikat",
+      "GetCertificate": "Dapatkan sertifikat",
+      "PopUpNote": "Dapatkan 3 bintang di semua tugas untuk memperoleh sertifikat Anda",
+      "ShareButton": "Berbagi",
+      "YourCertificateHeader": "Sertifikat Anda",
+      "LinkToCertificate": "Tautan ke sertifikat Anda:",
+      "EnterDataText": "Masukkan nama Anda untuk sertifikat",
+      "CopiedToClipboard": "disalin",
+      "SavedToCameraRoll": "Disimpan ke Foto",
+      "ErrorSaveToCameraRoll": "Kesalahan: sertifikat tidak disimpan. Periksa setelan Anda dan pastikan Anda telah mengaktifkan akses ke Foto.",
+      "ErrorCreate": "Kesalahan: tidak dapat membuat sertifikat",
+      "BannerDescription": "Selesaikan semua Pelajaran, Pelajaran Latihan dan pos pemeriksaan untuk mendapatkan sertifikat",
+      "ActiveLevel": "Level saat ini",
+      "Download": "Unduh",
+      "AppBarTitle": "Sertifikat Anda",
+      "Proficiency": "Tingkat {value}"
+    }
+  },
+  "Lesson": {
+    "Words": "Kata-kata",
+    "Rule": "Tata Bahasa",
+    "Training": "Latihan",
+    "CancelTaskTitle": "Apakah anda ingin keluar?",
+    "CancelTaskSubtitle": "Kemajuan saat ini akan hilang.",
+    "WordPartTitle": "Kata-kata baru",
+    "WordPartSubTitle": "<b>Ilustrasi kami</b> akan membantu Anda mengingat kata-kata selamanya",
+    "RulePartTitle": "Tata bahasa baru",
+    "RulePartSubTitle": "<b>Rumus kami</b> akan membantu Anda memahami tata bahasa dengan mudah",
+    "RuleTrainingPartTitle": "Latihan",
+    "RuleTrainingPartPremiumLockedTitle": "Latihan",
+    "RuleTrainingPartSubTitle": "<b>Latihan kami</b> membantu menjadikan pengetahuan sebagai bagian dari diri kita",
+    "WordsFinishTitle": "Anda belajar kata-kata baru!",
+    "WordsFinishSubTitle": "Ini telah ditambahkan ke Kamus Anda",
+    "RuleFinishTitle": "Anda belajar tata bahasa baru!",
+    "RuleFinishSubTitle": "Mari kita praktikkan",
+    "RuleTrainingFinishTitle": "Pelajaran selesai!",
+    "RuleTrainingFinishSubTitle": "Anda belajar <g>{words} kata</g> dan <g>{rules} aturan</g> tata bahasa",
+    "Finish": {
+      "AllRc": "HADIAH",
+      "Moment": "CEPAT",
+      "Fast": "CEPAT",
+      "Slow": "STABIL",
+      "Ideal": "SEMPURNA",
+      "Great": "HEBAT",
+      "Good": "BAGUS"
+    },
+    "InsertWord": {
+      "MuteTitle": "Lengkapi terjemahan",
+      "SoundTitle": "Apa yang kamu dengar?"
+    },
+    "Dialog": {
+      "Title": "Dengar dan jawab",
+      "ChooseAnswer": "Pilih jawaban yang sesuai",
+      "GoodAnswer": "Anda luar biasa!"
+    },
+    "AnswersStreak": "{amount} jawaban benar berturut-turut!"
+  },
+  "ChestOpen": {
+    "LearnWords": "Belajar kata-kata",
+    "OpenNewWords": "Buka kata-kata baru",
+    "ThemeOfTheDay": "Topik hari ini:"
+  },
+  "ChestFutureReminder": {
+    "Title": "Mari kita merancang  <b>kata-kata hari ini</b> untuk besok",
+    "SubTitle": "Ini akan membuat pembelajaranmu lebih menarik dan bermanfaat"
+  },
+  "ChestSurvey": {
+    "Title1": "Memudahkan saya untuk mempelajari kata-kata baru",
+    "Title2": "Kata-kata hari ini tampak berguna bagi saya",
+    "Title3": "Besok saya ingin belajar topik baru. Kejutkan saya!",
+    "SubTitle": "Apakah kamu setuju dengan pernyataan ini?",
+    "SaveTitle": "Simpan semua jawabanmu"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "Kata-kata baru hari ini akan menunggumu di pagi hari",
+    "ButtonTitle": "Ingatkan saya"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "Kata-kata baru",
+    "FindeWordsPairsTitle": "Cocokkan kata",
+    "Smashed": "Acak",
+    "AudioTaskBtnTitle": "Latihan mendengar",
+    "TryAutioTaskForFree": "Coba latihan mendengar dengan gratis"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "Belajar lebih banyak kata baru",
+    "OpenSecondSubtitle": "Buka peti Premium dan dapatkan dua kali lebih banyak kata dalam sehari",
+    "OpenSecondSubtitlePremium": "Buka bagian kedua dari kata-kata hari ini",
+    "Premium": "Dengan Premium"
+  },
+  "SelectAudioTask": {
+    "Title": "Apa yang kamu dengar?"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "Direkomendasikan untuk direvisi",
+    "WelcomePopupSubtitle": "Kata-kata yang salah akan berwarna merah"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "Pilih terjemahan"
+    },
+    "PairTask": {
+      "InitialTitle": "Ayo periksa"
+    },
+    "AddWords": {
+      "Header": "Pilih kata untuk ditinjau nanti",
+      "DoNotAddWordsButtonText": "Jangan menambahkan kata-kata",
+      "AddWordsButtonText": {
+        "one": "Tambahkan {value} kata",
+        "few": "Tambahkan {value} kata",
+        "other": "Tambahkan {value} kata"
+      },
+      "SelectAllButtonText": "Pilih semua kata",
+      "UnselectAllButtonText": "Batalkan pilihan"
+    },
+    "AddedWords": {
+      "one": "Anda telah menambahkan {value} kata baru ke Notebook",
+      "few": "Anda telah menambahkan {value} kata baru ke Notebook",
+      "other": "Anda telah menambahkan {value} kata baru ke Notebook"
+    },
+    "WriteWord": {
+      "TaskTitle": "Ketik terjemahan",
+      "Help": "Membantu"
+    },
+    "SpeechWord": {
+      "TaskTitle": "Katakan ini",
+      "ErrorTitle": "Kesalahan",
+      "NoSoundService": "Dikte tidak tersedia di perangkat Anda",
+      "PermissionPopup": "Untuk membuka latihan, aktifkan akses ke mikrofon dan Bluetooth untuk terhubung ke earphone",
+      "PermissionPopupConfirmBtn": "Bagus",
+      "GoToSettings": "Pergi ke Pengaturan",
+      "SoundRecognitionDisabled": "Akses ke mikrofon dimatikan. Pergi ke Pengaturan untuk memberikan akses",
+      "DictationPopup": "Silakan buka Pengaturan untuk mengaktifkan dikte dan menambahkan dukungan bahasa Inggris"
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "{value} jawaban berturut-turut",
+      "few": "{value} jawaban berturut-turut",
+      "other": "{value} jawaban berturut-turut"
+    },
+    "Bonus": "Bonus <b>+{count}</b> Rocketcoins"
+  },
+  "RulesTask": {
+    "CreatePhrase": "Buatlah kalimat",
+    "CreatePhrases": "Menyusun frasa",
+    "PopupNewWord": "New word"
+  },
+  "Practice": {
+    "ChouseTranslation": "Pilih terjemahannya",
+    "DisableSoundButtonTurnOff": "Saya tidak bisa mendengarkan sekarang",
+    "DisableSoundButtonTurnOn": "Nyalakan suara"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "Latihan selesai!",
+    "FinishCheckPassed": "Tes selesai!",
+    "TryBetter": "Coba selesaikan latihan dengan hasil yang lebih baik",
+    "WellDone": "Anda telah belajar dengan baik"
+  },
+  "Dialog": {
+    "FinishComplete": "Latihan selesai!",
+    "FinishPassed": "Dialog selesai!"
+  },
+  "Vocabulary": {
+    "CancelLearned": "Kata dipindahkan ke Dipelajari",
+    "CancelLearning": "Dipindahkan ke Saya Belajar",
+    "Learning": "Saya Belajar",
+    "Knew": "Dipelajari",
+    "SortDateDescending": "Terdahulu",
+    "SortDate": "Terbaru",
+    "SortAlphabetDescending": "Sesuai abjad A–Z",
+    "SortAlphabet": "Sesuai abjad Z–A",
+    "Test": "Tes",
+    "Sort": "Urutkan",
+    "SortFinished": {
+      "one": "{value} kata dipindahkan ke Dipelajari",
+      "two": "{value} kata dipindahkan ke Dipelajari",
+      "few": "{value} kata dipindahkan ke Dipelajari",
+      "other": "{value} kata dipindahkan ke Dipelajari"
+    },
+    "SortFinishedNoWords": "Besar! Semua kata tetap berada di bagian \"Saya belajar\"",
+    "SortRemaining": "{value} kata tersisa untuk diperiksa",
+    "SortWords": "Periksa {value} kata lagi",
+    "BackToWords": "Keluar",
+    "ContinueSort": "Lanjutkan penyortiran sebelumnya?",
+    "ResetSort": "Mulai dari awal",
+    "SelectPairs": "Cocokkan kata",
+    "SelectLearning": "Pilih kata untuk dikembalikan dalam Sedang Dipelajari",
+    "LearnWordsAdded": {
+      "one": "{value} dipindahkan ke Sedang Dipelajari",
+      "few": "{value} dipindahkan ke Sedang Dipelajari",
+      "other": "{value} dipindahkan ke Sedang Dipelajari"
+    },
+    "TestFinishedNoWords": "Hebat! Anda tahu semua kata!",
+    "WordsTestRemain": {
+      "one": "{value} kata tersisa untuk diperiksa",
+      "few": "{value} kata tersisa untuk diperiksa",
+      "other": "{value} kata tersisa untuk diperiksa"
+    },
+    "NextTest": {
+      "one": "Periksa {value} kata lagi",
+      "few": "Periksa {value} kata lagi",
+      "other": "Periksa {value} kata lagi"
+    },
+    "ContinueTest": "Lanjutkan tes sebelumnya?",
+    "Words": "Kata-kata anda",
+    "Rules": "Tata bahasa Anda",
+    "EmptyHeader": "Belum ada apa-apa di sini",
+    "CompleteFirstLesson": "Selesaikan Pelajaran 1 untuk mendapatkan pelajaran latihan",
+    "RulesExample": "Contoh:",
+    "SortRepeat": "Waktu hingga tinjauan",
+    "Headers": {
+      "Today": "Hari ini",
+      "Yesterday": "Kemarin",
+      "DaysAgo": {
+        "few": "{amount} hari yang lalu",
+        "other": "{amount} hari yang lalu"
+      },
+      "LastWeek": "Minggu lalu",
+      "WeekAgo": "{amount} minggu yang lalu",
+      "MoreThenMonthAgo": "Lebih dari sebulan lalu",
+      "DaysUntilRepeat": {
+        "one": "1 hari hingga tinjauan",
+        "few": "{amount} hari hingga tinjauan",
+        "other": "{amount} hari hingga tinjauan"
+      },
+      "WeeksUntilRepeat": {
+        "one": "1 minggu hingga tinjauan",
+        "few": "{amount} minggu hingga tinjauan",
+        "other": "{amount} minggu hingga tinjauan"
+      },
+      "TimeToRepeat": "Saatnya untuk meninjau"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "Anda telah meninjau {amount} kata",
+      "SuccsessfulRepeatRules": {
+        "one": "Kamu telah berhasil berlatih {value} aturan:",
+        "other": "Kamu telah berhasil berlatih {value} aturan:"
+      }
+    },
+    "MarkAsLearned": "Tandai sudah dipelajari",
+    "ReturnToStudy": "Kembali ke pembelajaran",
+    "LearnedTititleWords": {
+      "one": "{value} kata dipelajari",
+      "few": "{value} kata dipelajari",
+      "other": "{value} kata dipelajari"
+    },
+    "LearnedTititleRules": {
+      "one": "{value} aturan dipelajari",
+      "few": "{value} aturan dipelajari",
+      "other": "{value} aturan dipelajari"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "Tambahkan {value} kata lagi dari peti",
+        "few": "Tambahkan {value} kata lagi dari peti",
+        "other": "Tambahkan {value} kata lagi dari peti"
+      },
+      "Subtitle": {
+        "one": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata",
+        "few": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata",
+        "other": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata"
+      },
+      "Button": "Buka peti"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "Tambahkan {value} kata lagi dari cerita Detektif",
+        "few": "Tambahkan {value} kata lagi dari cerita Detektif",
+        "other": "Tambahkan {value} kata lagi dari cerita Detektif"
+      },
+      "Subtitle": {
+        "one": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata",
+        "few": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata",
+        "other": "Untuk memulai pelajaran baru, dibutuhkan setidaknya {value} kata"
+      },
+      "Button": "Buka cerita"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours} jam",
+        "other": "{hours} jam"
+      },
+      "GoodLabel": "BAGUS",
+      "GreatLabel": "HEBAT",
+      "RecordLabel": "REKOR",
+      "NewWordsTitle": "Kata-kata baru",
+      "NewRulesTitle": "Aturan tata bahasa baru",
+      "RepeatRulesTitle": "Aturan tata bahasa dilatih",
+      "RepeatWordsTitle": "Kata-kata ditinjau",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "Pindahkan yang sudah diketahui ke Dipelajari",
+        "CheckLearnedWords": "Cek seberapa baik Anda tahu kata-kata ini"
+      }
+    },
+    "AddNewWords": {
+      "Title": "Tambah kata-kata baru",
+      "Story": "Cerita",
+      "Lesson": "Pelajaran"
+    },
+    "BengauseDescription": "Waktu hingga tugas tinjauan berikutnya akan meningkat secara bertahap. Dengan ini Anda akan mengingat kata-katanya lebih baik!",
+    "CorrectMistakes": "Perbaiki kesalahan Anda",
+    "CollectWordTask": {
+      "Title": "Buat terjemahannya",
+      "Subtitle": "Latih kata-kata rumit"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "Edit nama",
+      "Description": "Buat nama yang unik untuk bersaing dengan pengguna lain"
+    },
+    "Settings": {
+      "ChangeLevel": "Apakah anda ingin mengubah level anda?",
+      "RateApp": "Nilai aplikasinya untuk menolong pengguna lain menemukannya!"
+    }
+  },
+  "Settings": {
+    "Title": "Pengaturan",
+    "Level": "level",
+    "Problem": "Saya punya masalah",
+    "Premium": {
+      "Title": "Belajar lebih cepat dengan\nfitur Premium",
+      "Action": "Tingkatkan sekarang"
+    },
+    "SuggestText": "Umpan balik Anda berarti bagi kami untuk dapat meningkatkan kualitas Simpler ...",
+    "SelectLevel": {
+      "Completed": "Penyelesaian: {percent}%",
+      "Themes": "Tema tingkat"
+    },
+    "Faq": {
+      "NoSameProblem": "Bukan dari salah satu di atas?",
+      "WriteToUs": "Email kami",
+      "CantFindQuestion": "Tidak membantu?"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "Email",
+    "RegisterButton": "Daftar"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "Tambahkan gambar profil",
+    "ChangeAvatarButton": "Ganti gambar profil",
+    "NamePlaceholder": "Nama",
+    "NameHint": "Nama",
+    "TakePhoto": "Mengambil foto",
+    "ChousePhoto": "Pilih dari Foto",
+    "NameError": "Masukkan nama",
+    "EditTitle": "Sunting"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "ZONA PEMENANG",
+      "BottomDivider": "ZONA DEMOSI",
+      "FirstGrade": "Kapten",
+      "SecondGrade": "Kepala sobat",
+      "ThirdGrade": "Kepala navigator",
+      "FourthGrade": "Kepala teknisi",
+      "FifthGrade": "Kepala koki",
+      "Earn": "Dapatkan Rocketcoin"
+    },
+    "Avatar": {
+      "Title": "Tambahkan foto profil",
+      "Subtitle": "Anda akan mendapatkan hadiah <b>10 Rocketcoin</b>. Semakin banyak koin yang Anda peroleh, semakin tinggi posisi Anda di papan skor!",
+      "AddPhoto": "Tambah foto & raih hadiahnya",
+      "SkipPhoto": "Lanjutkan tanpa hadiah"
+    },
+    "Messages": {
+      "MessageFrom": "Sebuah pesan dari {name}"
+    },
+    "Register": {
+      "AuthText": "Belajar bahasa Inggris dan bersaing dengan pengguna lain"
+    },
+    "Rating": {
+      "ToStartNotification": "Dalam {days} {number} pengguna terbaik terbaik akan terbang ke planet {planet}",
+      "ToStart": "{value} sampai peluncuran",
+      "Time": {
+        "Days": {
+          "one": "{value} hari",
+          "few": "{value} hari",
+          "many": "{value} hari",
+          "other": "{value} hari"
+        },
+        "Hours": {
+          "one": "{value} jam",
+          "few": "{value} jam",
+          "many": "{value} jam",
+          "other": "{value} jam"
+        },
+        "Minute": {
+          "one": "{value} menit",
+          "few": "{value} menit",
+          "other": "{value} menit"
+        }
+      },
+      "Compete": "Bersaing untuk mendapatkan tempat di peringkat!",
+      "Planet": "Planet {name}",
+      "BestHeader": "teratas {number} akan terbang ke planet ini",
+      "TrainingButton": "Pelajaran latihan",
+      "Analyze": {
+        "Tittle": "Membuat latihan...",
+        "Description1": "Selesaikan lebih banyak pelajaran untuk membuka latihan baru",
+        "Description2": "Semakin banyak Anda berlatih, semakin baik Anda mengingat materi",
+        "Description3": "Rahasia sukses adalah latihan teratur. Anda melakukannya dengan baik!",
+        "Description4": "Belajar bahasa Inggris tidak sulit. Kamu bisa!"
+      },
+      "NoInternet": {
+        "Tittle": "Koneksi terputus...",
+        "Description": "Untuk melihat tempat Anda di papan skor, periksa koneksi internet Anda"
+      },
+      "Minimum": {
+        "TitleLesson": "Selesaikan pelajaran",
+        "Description": "Ini akan membantu menentukan tempat Anda di kru",
+        "LessonButton": "Pergi!",
+        "GetCoins": "Dapatkan {count} RocketCoins untuk menyelesaikan pelajaran dan cerita Detektif atau berlatih di Notebook",
+        "MinimumTitle": "Hasilkan minimum"
+      },
+      "NeedLicence": {
+        "Title": "Dapatkan kembali lisensi Anda",
+        "Description": "Hasilkan {count} RocketCoins untuk mendapatkan kembali lisensi Anda dan melanjutkan misi penelitian Anda"
+      },
+      "Completed": {
+        "RepeatButton": "Melakukannya lagi",
+        "GoodResult": "Anda melakukan pekerjaan yang luar biasa dan selesai di {place} tempat!",
+        "ExploreButton": "Jelajahi planet ini",
+        "OhNo": "Oh tidak, mereka terbang tanpamu!",
+        "BadRsult": "Anda selesai di {place} tempat. Sepertinya Anda tinggal di sini sampai misi berikutnya."
+      },
+      "LostLicence": {
+        "Title": "Kami sangat menyesal!",
+        "Description": "Anda selesai di {place} dan kehilangan lisensi astronot Anda. Hasilkan {coins} RocketCoins untuk berpartisipasi dalam misi berikutnya."
+      },
+      "LicenceReturned": {
+        "Title": "Lisensi dipulihkan!",
+        "Description": "Anda melakukan pekerjaan yang hebat! Sekarang Anda dapat melanjutkan misi Anda untuk mencari teknologi baru."
+      },
+      "PlanetInfo": {
+        "HintText": "Di akhir dialog Anda dapat menambahkan kata-kata ke Notebook",
+        "CompleteTaskButton": "Selesai"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "Latihan cepat",
+          "Description": "Belajar memilih bentuk kata yang benar dengan cepat"
+        },
+        "Association": {
+          "Title": "Asosiasi kata",
+          "Description": "Belajar berpikir dalam bahasa Inggris"
+        },
+        "ReadingAndPerception": {
+          "Title": "Tes Oxford",
+          "Description": "Kembangkan keterampilan membaca Anda dan perhatian terhadap detail"
+        },
+        "TrueOrFalse": {
+          "Title": "Benar atau salah",
+          "Description": "Tingkatkan keterampilan membaca dan pemikiran rasional Anda"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "Jangan melambat!"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "Temukan semua pahlawan!",
+      "Description": "Menangkan kompetisi dan jelajahi 10 planet. Temukan semua pahlawan dan teknologi mereka untuk meningkatkan pesawat luar angkasamu.",
+      "Counter": "Pahlawan ditemukan: {earned}/{count}",
+      "Award": "Hadiah",
+      "Details": "Detail"
+    }
+  },
+  "AlienInfo": {
+    "Button": "Mulai dialog"
+  },
+  "AlienDialog": {
+    "CompleteButton": "Selesai",
+    "FriendlinessTitle": "Keramahan",
+    "FriendlinessDescription": "Untuk mendapatkan teknologi baru, lihat {name} indikator keramahan",
+    "SuccessButton": "Dapatkan hadiahnya",
+    "FailTitle": "Jika Anda tidak pergi, planet ini akan menyatakan perang",
+    "FailButton": "Tinggalkan planet ini",
+    "NewTechnology": "Teknologi baru!",
+    "StudyButton": "Meneliti"
+  },
+  "TruthTask": {
+    "Question": "Apakah pernyataan ini benar?"
+  },
+  "OxfordTask": {
+    "Question": "Pilih jawaban terbaik"
+  },
+  "AssociationTask": {
+    "Question": "Pilih kata yang cocok dengan asosiasi ini"
+  },
+  "QuickTask": {
+    "Question": "Isi ruang kosong"
+  },
+  "GoalProgress": {
+    "Title": "Kemajuan",
+    "Banners": {
+      "ComeBackTomorrow": "Kembalilah besok untuk mempertahankan rekormu",
+      "TakeLessons": "Selesaikan pelajaran untuk mempelajari setiap topik kursus",
+      "ScoreCoins": "Dapatkan lebih banyak poin dalam pelajaran, Buku Catatan, dan cerita Detektif"
+    },
+    "CoinStats": {
+      "SingleHeader": "Anda memiliki {value} RC",
+      "SingleCaption": "{value} RC minggu ini",
+      "SingleCaptionLocked": "Bergabunglah dengan kompetisi untuk mendapatkan RocketCoins",
+      "MultiHeader": "RC dalam seminggu",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "Garis saat ini",
+      "CurrentStreak": "Runtunan\nsaat ini",
+      "MaxStreak": "Rekaman\nruntunan",
+      "Days": {
+        "one": "{value} hari",
+        "few": "{value} hari",
+        "many": "{value} hari",
+        "other": "{value} hari"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "Ubah level"
+    },
+    "LearnProgressCompare": {
+      "Title": "Kemajuan Anda"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "Kebiasaan baik untuk\nanak-anak dan orang dewasa!"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "Izinkan akses ke mikrofon",
+      "BodyIos": "Untuk menyelesaikan tugas, Simpler memerlukan akses ke mikrofon. Harap aktifkan akses untuk Simpler di Pengaturan > Privasi > Mikrofon.",
+      "BodyAndroid": "Untuk menyelesaikan tugas, Simpler memerlukan akses ke mikrofon"
+    },
+    "Title": "Dengar dan ulangi",
+    "SkipIt": "Mari lewati untuk saat ini",
+    "AlmostHappened": "Hampir berhasil!",
+    "TryAgain": "Coba sekali lagi",
+    "PressAndSpeak": "Tekan dan bicara",
+    "CantSpeak": "Saya tidak bisa berbicara",
+    "GoodSpeaker": "Pembicara hebat!",
+    "YouTrainingManyTimes": {
+      "few": "Kamu telah berlatih pengucapan {count} kali!",
+      "other": "Kamu telah berlatih pengucapan {count} kali!"
+    }
+  },
+  "LessonLoading": {
+    "Title": "Memuat pelajaran",
+    "1": "Kunci sukses adalah latihan teratur",
+    "2": "Anda luar biasa!",
+    "3": "Berlatih setiap hari",
+    "4": "Coba untuk tinjau kata-kata tanpa kesalahan"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "Apa kesalahan saya?",
+    "ButtonCorrect": "Jelaskan jawaban saya",
+    "AnswerDescription": "Penjelasan jawabannya",
+    "ContinueLesson": "Lanjutkan pelajarannya",
+    "Error": "Ada yang tidak beres... Silakan coba lagi nanti.",
+    "Onboarding": "Klik tombol untuk pelajari detail kesalahan",
+    "Premium": {
+      "Title": "Dapatkan penjelasan khusus tentang kesalahan",
+      "Description": "Memahami kesalahan kita mengurangi kemungkinan mengulanginya sebesar 74%",
+      "Reason1Title": "Penjelasan yang dipersonalisasi",
+      "Reason1Description": "Terima umpan balik dipersonalisasi selama pelajaran dari AI",
+      "Reason2Title": "Pemahaman mendalam tentang latihan",
+      "Reason2Description": "Dapatkan penjelasan detail jawaban yang benar dari AI",
+      "Get": "Dapatkan",
+      "MainReason": "Penjelasan yang dipersonalisasi"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "Waktunya belajar!",
+    "ReadyToLearn": "Siap belajar?",
+    "Have3Minutes": "Punya 3 menit?",
+    "GoToLesson": "Ayo ke pelajaran!",
+    "TrainNow": "Latihan sekarang?",
+    "LetsLearn": "Ayo belajar!",
+    "TrainPlease": "Tolong berlatih!",
+    "SaveYourProgress": "Simpan progresmu",
+    "DontBreakStreak": "Jangan putuskan runtunanmu",
+    "TooLate": "Sudah terlalu malam",
+    "ProtectStreak": "Lindungi runtunanmu!",
+    "LastChance": "Kesempatan terakhir!",
+    "Completed": "Runtunan diperpanjang!",
+    "TimeToPractice": "Waktunya latihan!",
+    "ReadyContinue": "Siap lanjut?",
+    "WakeSimplerUp": "Bangunkan Simpler",
+    "WeMissYou": "Kami merindukanmu!",
+    "ProtectYourStreak": "Lindungi runtunanmu",
+    "BurnYourStreak": "Nyalakan runtunanmu",
+    "KnowledgeFire": "Nyalakan api pengetahuan",
+    "AddWidgetTitle": "Tambahkan widget",
+    "AddWidgetDescription": "Runtunanmu selalu di depan mata!",
+    "AddWidgetInstructionTitle": "Bagaimana cara menambahkan widget? 💡",
+    "AddWidgetStep1": "Tekan lama area kosong di layar utama",
+    "AddWidgetStep2": "Tekan tombol «+» atau «Widget»",
+    "AddWidgetStep3": "Cari widget «Simpler» dan tekan «Tambahkan»",
+    "AddWidgetReady": "Selesai!",
+    "AddWidget": "Tambahkan widget"
+  }
+}

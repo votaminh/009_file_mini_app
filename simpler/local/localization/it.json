@@ -1,0 +1,1304 @@
+{
+  "Common": {
+    "Yes": "Sì",
+    "No": "No",
+    "Ok": "OK",
+    "Confirm": "Confermare",
+    "CorrectPlateText": "Corretto",
+    "WrongPlateCommonText": "Sbagliato",
+    "GoodJob": "Ben fatto!",
+    "Ideal": "Perfetto!",
+    "RightPlateText": "Risposta corretta",
+    "NextButton": "Avanti",
+    "ContinueButton": "Continua",
+    "Close": "Chiudi",
+    "InternetError": "Nessuna connessione al server. Riprova più tardi",
+    "GooglePlayUnavailable": "Google Play non è disponibile. Verifica che lo store sia attivo e riprova.",
+    "GeneralError": "Qualcosa è andato storto... Riprova più tardi.",
+    "PaymentError": "Il pagamento non è riuscito. Riprova più tardi.",
+    "TrueButtonTitle": "Vero",
+    "FalseButtonTitle": "Falso",
+    "Try": "Prova",
+    "Great": "Ricevilo ora!",
+    "Begin": "Inizia",
+    "Repeate": "Riprova",
+    "Skip": "Salta",
+    "Lesson": "Lezione",
+    "Understand": "Fatto",
+    "Congratulations": "Congratulazioni!",
+    "Save": "Salva",
+    "RuleNumber": "Regola {number}",
+    "NotNow": "Non ora",
+    "Check": "Verifica",
+    "Cancel": "Annulla",
+    "Registration": "Iscriviti",
+    "RestorePurchases": "Ripristina gli acquisti",
+    "AppStore": "App Store",
+    "GooglePlay": "Google Play",
+    "Open": "Apri",
+    "You": "Tu",
+    "Percent": "{value}%",
+    "GetPremium": "Passa a Premium",
+    "TermsOfService": "Termini di servizio",
+    "PrivacyPolicy": "Informativa sulla privacy",
+    "ContinueWithPremium": "Continua con Premium",
+    "Learn": "Impara",
+    "ChangesSaved": "Modifiche salvate",
+    "UserNamePlaceholder": "Nome utente",
+    "RetryAfterMinutes": {
+      "one": "Riprova tra {minutes} minuto",
+      "many": "Riprova tra {minutes} minuti",
+      "other": "Riprova tra {minutes} minuti"
+    }
+  },
+  "StoryTask": {
+    "Title": "Leggi e rispondi"
+  },
+  "LiveActivity": {
+    "Title": "Completa l'attività!",
+    "FinishTitle": "Torna a trovarci per salvare la tua serie!",
+    "ContinueLesson": "Continua"
+  },
+  "FastTraining": {
+    "Title": "<b>{word1}</b> o <b>{word2}</b>",
+    "FinishIdeal": "Hai risposto correttamente a tutte le domande!",
+    "FinishTitle0": "Hai risposto correttamente a quasi tutto!",
+    "FinishTitle1": "La grammatica dovrebbe essere facile!",
+    "FinishTitle2": "Hai compreso bene il materiale di studio!",
+    "FinishTitle3": "È un argomento difficile, ma l'hai affrontato.",
+    "FinishTitle4": "Una regola in più fa parte delle tue conoscenze!",
+    "FinishTitle5": "Sembra che per te non sia stato affatto difficile!",
+    "FinishSubtitle0": "Ottimo lavoro!",
+    "FinishSubtitle1": "Continuate così!",
+    "FinishSubtitle2": "Super!",
+    "FinishSubtitle3": "Stai facendo un ottimo lavoro!"
+  },
+  "Level": {
+    "Title": "Scegli il tuo livello",
+    "Description": {
+      "zero": "Lezioni {value1} su {value2} completate",
+      "one": "Lezione {value1} su {value2} completate",
+      "few": "Lezioni {value1} su {value2} completate",
+      "other": "Lezioni {value1} su {value2} completate"
+    },
+    "Completed": "Completato: 100%",
+    "Number": "Livello {number}",
+    "Select": "Vai qui",
+    "InvocationStart": "Inizia la tua prima lezione",
+    "InvocationFinish": "Termina la lezione",
+    "InvocationContinue": "Inizia la lezione"
+  },
+  "Training": {
+    "RepeatWords": "Ripassa parole",
+    "DisableAudio": {
+      "Title": "Atività audio disabilitate per il resto della lezione",
+      "SubTitle": "Abilitale per migliorare rapidamente le tue capacità di ascolto",
+      "Enable": "Abilita le attività audio",
+      "Disable": "Continua senza attività audio"
+    }
+  },
+  "SuperDay": {
+    "Title": "Giornata super",
+    "Description": "Bravo! Hai imparato nuove parole, hai rivisto le tue parole, hai imparato regole grammaticali e ti sei esercitato!",
+    "GetStickers": "Ottieni sticker Telegram",
+    "Days": {
+      "zero": "{value} giorni",
+      "one": "{value} giorno",
+      "few": "{value} giorni",
+      "other": "{value} giorni"
+    },
+    "ForWeek": "la settimana",
+    "AtAll": "totale"
+  },
+  "TrainingDashBoard": {
+    "Title": "Affina le abilità",
+    "LockTrainingDescription": "Completa la prima lezione per sbloccare le lezioni di formazione",
+    "LockSubTitle": "Non disponibile per ora",
+    "ReturnToStudy": "Torna alle lezioni",
+    "YourCollectionTitle": "Le tue collezioni",
+    "WordsCount": {
+      "zero": "parola",
+      "one": "parola",
+      "few": "parole",
+      "other": "parole"
+    },
+    "RulesCount": {
+      "zero": "regola",
+      "one": "regola",
+      "few": "regole",
+      "other": "regole"
+    },
+    "TrainingDialog": {
+      "Title": "Scegli la modalità",
+      "SimpleModeTitle": "Semplice",
+      "WordsTraining": {
+        "AdvancedModeTitle": "Avanzato",
+        "AdvancedModeSubTitle": "Test e correzione degli errori"
+      }
+    }
+  },
+  "TrainingFinish": {
+    "WordTask": {
+      "SubTitle": "{amount} parole rimaste da rivedere",
+      "Button": "Esaminare altre {amount} parole"
+    }
+  },
+  "Report": {
+    "IncorrectSound": "Audio non corretto",
+    "IncorrectTranslation": "Traduzione errata",
+    "AnswerWasCorrect": "La risposta era corretta",
+    "Send": "Segnala un bug",
+    "ReportSent": "La segnalazione di un bug è stata inviata",
+    "Comment": "Commenta"
+  },
+  "Goal": {
+    "Days": {
+      "one": "giorno di fila",
+      "few": "giorni di fila",
+      "many": "giorni di fila",
+      "other": "giorni di fila"
+    }
+  },
+  "Onboarding": {
+    "V4": {
+      "TimeToDay": {
+        "Today": "Oggi"
+      }
+    },
+    "Methodics": {
+      "Gift": {
+        "ListeningPractice": "Test di controllo dell’apprendimento"
+      }
+    },
+    "Personal": {
+      "Premium": {
+        "Now": "Ora",
+        "PopUpTrial": {
+          "Title": "Aspetta un attimo...",
+          "SubTitle": "Puoi avere <b>14 giorni gratis</b>!",
+          "ButtonTitle": "Inizia il periodo di prova",
+          "Info": "14 giorni gratuiti, poi {price}/anno"
+        }
+      }
+    }
+  },
+  "PremiumPurple": {
+    "Header": "Accedi a Premium",
+    "Profitable": "Risparmia il",
+    "NoSubscription": "Nessun abbonamento",
+    "PerMonthJust": "{amount}/mese",
+    "PerYear": "/anno",
+    "PerMonth": "/mese",
+    "PerForever": "/per sempre",
+    "Title": "Esercizi pratici in ogni lezione aiutano ad apprendere tre volte più veloce!",
+    "TitleDetective": "Storie poliziesche che ti aiutano ad aggiungere fino a 5.000 nuove parole al tuo vocabolario!",
+    "TitleChest": "Scopri il potere del vocabolario. Impara fino a 600 nuove parole al mese!",
+    "TitleTraining": "Continuate a imparare con nuovi esercizi e parole",
+    "TitleDialog": "Immergiti nelle conversazioni in inglese. Dalle situazioni quotidiane ai giochi di ruolo",
+    "TitleCheckpoint": "Verifica la tua conoscenza dell'inglese e segui i tuoi progressi",
+    "Hot": "Vendita lampo"
+  },
+  "PremiumComparison": {
+    "WelcomeScreen": {
+      "LeftColumnHeader": "TU",
+      "RightColumnHeader": "STUDENTI PREMIUM"
+    },
+    "SaleScreen": {
+      "Title": "Attiva Premium per accelerare i tuoi progressi",
+      "Monthly": "Mensile",
+      "Yearly": "Annuale",
+      "Forever": "Per sempre",
+      "PerMonth": "{price} / mese",
+      "FooterTitle": "Molto più efficiente, divertente e veloce",
+      "ButtonTitle": "Continua con Premium",
+      "Benefits": "CONVIENE",
+      "TotalPrice": "12 mesi * {price}"
+    }
+  },
+  "PremiumTimeSpentConvince": {
+    "Header": "Hai studiato",
+    "HeaderTime": {
+      "one": "{time} minuto",
+      "few": "{time} minuti",
+      "many": "{time} minuti",
+      "other": "{time} minuti"
+    },
+    "SubTitleV1": "Gli studenti Premium fanno gli stessi progressi in {firstTime} minuti che tu impiegheresti in {secondTime} minuti",
+    "SubTitleV2": "Gli studenti Premium ottengono i tuoi stessi progressi in soli {firstTime} minuti ({secondTime} minuti più velocemente)",
+    "SubTitleV3": "Gli studenti Premium hanno gli stessi progressi due volte più velocemente e con il doppio divertimento",
+    "ButtonTitle": "Accelera l'apprendimento",
+    "YourProgress": "Progressi",
+    "ProgressWithPremiumV1": "Progressi\ncon Premium",
+    "FooterTitleV1": "Non perdere tempo!",
+    "ToStayButton": "Resta qui",
+    "FooterTitleV2": "Non lasciare che gli altri ti superino!",
+    "Progress": "Progressi",
+    "ProgressWithPremiumV2": "Studenti Premium",
+    "ProgressWithPremiumV3": "STUDENTI PREMIUM",
+    "FooterTitleV3": "Libera il tuo vero potenziale!"
+  },
+  "CloseApp": {
+    "Title": "Vai via così presto?",
+    "CancelButton": "Esercitati ancora un po'",
+    "ConfirmButton": "Uscire"
+  },
+  "FirstTest": {
+    "CardHeader": "La frase è costruita nel modo giusto?"
+  },
+  "RateApp": {
+    "0": {
+      "subtitle": "Vota l'app e aiuta gli altri utenti a trovarla!"
+    },
+    "V1": {
+      "title": "Ti piace Simpler?",
+      "bad": "Lascia una recensione così possiamo migliorare ancora!",
+      "good": "Pensiamo che anche tu sia fantastico! Aiuta gli altri utenti a trovarci lasciando una recensione su {store}"
+    }
+  },
+  "CoinsAccrual": {
+    "Loading": "Connessione al server... RocketCoins non disponibili",
+    "Failure": "Impossibile connettersi al server. I RocketCoin non sono stati aggiunti."
+  },
+  "RatingPosition": {
+    "PositionUp": "Sei salito di livello!",
+    "RatingShift": "+{shift}"
+  },
+  "Premium": {
+    "TransferTo": "Continua con",
+    "OpenOpportunities": "Ottieni l'accesso completo",
+    "SalePurchase": {
+      "Hint": "sul piano da 12 mesi"
+    },
+    "AfterLesson": {
+      "SpecialOffer": "Offerta speciale",
+      "ForeNewUsers": "Solo per i nuovi utenti!",
+      "GetOffer": "Ricevi l'offerta",
+      "PerMonth": "/ mese"
+    },
+    "ThemeSale": {
+      "Default": "Super sconto solo per studenti promettenti",
+      "Halloween": "Approfitta del grande sconto se non hai paura di imparare l'inglese",
+      "Columbus": "Esplora nuovi orizzonti e impara l'inglese con la nostra offerta speciale",
+      "NewYear": "Inizia un nuovo capitolo della tua vita! Impara l'inglese con un grande sconto",
+      "ValentinesDay": "Innamorati dell'inglese. Questo sconto ti aiuterà!",
+      "LunarNewYear": "Realizza i tuoi desideri! Questo sconto ti aiuterà!",
+      "StPatricDay": "Impara l'inglese - divertiti come un irlandese",
+      "EarthHour": "Riduci il consumo di energia e risparma con questa offerta speciale",
+      "SpaceDay": "L'inglese è la tua ultima frontiera! Conquistala con questo incredibile sconto",
+      "AprilFools": "Cogli questo sconto finché sei in tempo",
+      "ChildrenDay": "Durante l'infanzia si impara. Ma hai questo enorme sconto su Simpler",
+      "LanguageDay": "Ottieni un super sconto sulla Giornata europea delle lingue",
+      "BlackDay": "Un'offerta vantaggiosa per il miglior corso di inglese",
+      "WomenDay": "Ti regaliamo la gioia... insieme a uno sconto sul tuo studio! Diventa un maestro dell'inglese con Simpler!",
+      "SpringSale": "Una nuova stagione porta nuove possibilità. Liberale con il nostro speciale sconto sul miglior corso di inglese!",
+      "LaborDay": "Prenditi una pausa e investi su te stesso: sfrutta lo sconto della Festa del Lavoro sul miglior corso di inglese!",
+      "SummerSale": "Lo sconto estivo è folgorante. Migliora la tua conoscenza dell'inglese con Simpler!",
+      "SolsticeDay": "Festeggia il giorno più lungo dell'anno con il brillante sconto su Simpler!",
+      "ChocolateDay": "Festeggia il Giorno del Cioccolato con noi - goditi uno sconto sul miglior corso di inglese!",
+      "FriendsDay": "L'amicizia ci unisce, proprio come l'inglese! Festeggia la Giornata dell'Amicizia con la nostra esclusiva offerta!",
+      "CatsDay": "Miao! Coccolati con un comodo sconto sull'accesso Premium - sta aspettando solo te!",
+      "HarvestDay": "Raccogli il frutto della tua passione con uno sconto speciale per la Festa del Raccolto!",
+      "SchoolDay": "Non è mai troppo tardi per studiare di nuovo. Approfitta subito dello sconto speciale sull'accesso Premium!",
+      "FallSale": "Quando le foglie cadono, i risparmi aumentano! Tuffati nell'inglese quest'autunno con la nostra offerta speciale!",
+      "CyberMonday": "Le tecnologie migliorano la nostra vita e il nostro sconto del Cyber Monday è qui per migliorare il tuo inglese!",
+      "WinterSale": "Non lasciare che il freddo congeli i tuoi progressi: riscaldati con la nostra offerta sul miglior corso di inglese!",
+      "StarsFestival": "Brilla nel tuo percorso in inglese con la nostra offerta stellare per lo Stars Festival!",
+      "StarWarsDay": "Che lo sconto sia con voi!"
+    },
+    "Banner": {
+      "Title": "Sei sicuro di voler rinunciare a questa offerta?",
+      "SubTitle": "L'offerta scadrà presto. Ottieni il {value}% di sconto finché è disponibile.",
+      "PriceTitle": "<t>{fakePrice}</t> {price} / mese"
+    },
+    "NewSale": {
+      "TitleV1": "Inizia a imparare l'inglese con un grande sconto",
+      "TitleV2": "Sblocca\nle funzioni Premium",
+      "EndSale": "🔥 Fino alla scadenza {time}",
+      "PriceTitle": "<t>{fakePrice}</t> <b>{price}</b>/mese",
+      "PriceTitleAbout": "sul piano da 12 mesi",
+      "ButtonLabel": "Ottieni l'80% di sconto"
+    },
+    "SuccessfulPurchase": {
+      "Title": "Benvenuti al Simpler Club",
+      "Subtitle": "Esercitati quotidianamente e fai progressi immediati nell'apprendimento della lingua!",
+      "Button": "Continua a imparare"
+    },
+    "Main": {
+      "TryFreeTrial": {
+        "DescriptionCancel": "Annulla in qualsiasi momento in {store}"
+      }
+    },
+    "Experiment": {
+      "V11Reasons": {
+        "FirstReason": "5000+ esercizi di grammatica",
+        "SecondReason": "Storie poliziesche leggendarie",
+        "ThirdReason": "Esercizi di lettura e ascolto",
+        "FourthReason": "Il doppio dei set di parole",
+        "FifthReason": "Ripassi illimitati",
+        "SixthReason": "Verifiche periodiche"
+      },
+      "V11Title": "Sblocca le funzioni Premium",
+      "FirstPurchaseTitle": "Per sempre",
+      "SecondPurchaseTitle": "1 mese",
+      "PerMonth": "un mese",
+      "V11ThirdPurchaseTitle": "12 mesi",
+      "HotSale": "Offerta speciale",
+      "V11Label": "È un affare!"
+    },
+    "DemoPopup": {
+      "Title": "Per accedere alla Pratica, attiva Premium",
+      "Subtitle": "Con la Pratica puoi imparare 4 volte più velocemente!",
+      "StopPractice": "Esci dalla Pratica",
+      "DialogTitle": "Per accedere ai Dialoghi, attiva Premium",
+      "DialogSubtitle": "I Dialoghi aiutano ad esercitarsi nella vita reale",
+      "StopDialog": "Esci dal dialogo",
+      "CheckpointTitle": "Per accedere ai Checkpoint, attiva Premium",
+      "CheckpointSubtitle": "I Checkpoint aiutano a capire cosa si è appreso e cosa invece necessita di pratica.",
+      "StopCheckpoint": "Esci dal Checkpoint",
+      "DetectiveTitle": "Per interrogare il testimone, attiva Premium",
+      "DetectiveSubtitle": "Fai pratica, migliora le tue capacità di ascolto e impara nuove parole.",
+      "StopDetective": "Interrompi l'indagine"
+    },
+    "Offer": {
+      "Premium": "Simpler Premium",
+      "Title": "Pagando per Premium, accetto le condizioni di pagamento e rinnovo automatico indicate nella seguente ",
+      "Offer": "offerta",
+      "Button": "Accetta le condizioni"
+    },
+    "EmailVerification": {
+      "Title": "Inserisci la tua email per ricevere la ricevuta",
+      "FieldHint": "Email",
+      "Confirm": "Accetta le condizioni e paga"
+    },
+    "Beeline": {
+      "HasBeelineButton": "Ho già Premium",
+      "GetPremiumButton": "Voglio ottenere Premium",
+      "ActivationTitle": "Attivazione dell’accesso\nPremium",
+      "EnterPhone": "Inserisci il tuo numero di telefono",
+      "PremiumNotAllowed": "Purtroppo questo numero non ha accesso a Premium. Per attivarlo, digita *282# sul tuo telefono.",
+      "EnterCode": "Inserisci il codice ricevuto via SMS",
+      "ResenedCode": "Reinvia tra {value} s",
+      "GetNewCode": "Ottieni un nuovo codice",
+      "WrongCode": "Codice errato. Riprova",
+      "Continue": "Avanti",
+      "CheckAgain": "Controlla di nuovo",
+      "ViewRates": "Vedi le tariffe",
+      "ServerNotResponce": "Il server non risponde. Riprova ora o più tardi.",
+      "Repeate": "Riprova"
+    },
+    "PremiumForever": {
+      "GiftScreen": {
+        "Title": "Un'altra cosa",
+        "SubTitle": "Abbiamo un regalo per tutti coloro che non amano gli abbonamenti",
+        "NoThanks": "No, grazie"
+      },
+      "SaleScreen": {
+        "Title": "Un'opportunità unica",
+        "SaleTitle": "{amount}% di sconto per sempre",
+        "SubTitleV1": "Se non approfitti subito dell'offerta, non la vedrai più!",
+        "SubTitleV2": "Abbiamo un regalo per tutti coloro che non amano gli abbonamenti",
+        "SubscriptionAbout": "Nessun abbonamento. Accesso completo.",
+        "ButtonTitle": "Ottieni Premium senza abbonamento"
+      }
+    },
+    "Status": {
+      "Lifetime": "Premium a vita",
+      "Active": "Premium attivato",
+      "Gift": "Premium in regalo",
+      "Limited": "Versione limitata",
+      "PurchaseInformation": "Informazioni sull’acquisto",
+      "Status": "Stato",
+      "PurchasedThrough": "Sottoscritto tramite",
+      "PurchaseDate": "Data di acquisto",
+      "CancelSubscriptionHint": "Puoi annullare l’abbonamento dal servizio tramite cui lo hai sottoscritto",
+      "NoPurchasesFound": "Nessun acquisto trovato per il tuo account"
+    }
+  },
+  "FinishScreens": {
+    "Chests": {
+      "Title": "Apri una cassa con nuove parole",
+      "Subtitle": "Ogni giorno compaiono nuove parole! Ripassale nel Quaderno."
+    },
+    "Detective": {
+      "Title": "Scopri nuove parole in un'indagine appassionante!",
+      "Subtitle": "Traduci le parole con un solo tocco"
+    },
+    "Rating": {
+      "Title": "Prova a competere con altri utenti!"
+    },
+    "Goal": {
+      "Days": {
+        "one": "giorno di fila",
+        "few": "giorni di fila",
+        "many": "giorni di fila",
+        "other": "giorni di fila"
+      },
+      "Title": "Attenzione! Se domani salti un allenamento, perderai i tuoi progressi!",
+      "IdealWeekTitle": "<b>Complimenti! Settimana perfetta!</b> Continua così. Ti aspettano risultati impressionanti",
+      "ProtectionRestoredTitle": "Protezione ripristinata",
+      "ProtectionRestoredSubtitle": "Come ricompensa per aver prolungato la tua striscia di studio, abbiamo ripristinato la tua riserva di protezione",
+      "Active": "ATTIVO 2/2",
+      "ProtectionTitle": "Proteggi striscia",
+      "ProtectionSubtitle": "Protegge la striscia nel caso in cui si perda un giorno.",
+      "FirstDayTitle": "<b>La serie</b> conta il numero di giorni consecutivi in cui ci si è esercitati",
+      "Button": "Raddoppia la motivazione"
+    },
+    "SetMotivation": {
+      "Title": "Raddoppia la motivazione –\ndatti un obiettivo",
+      "Days": {
+        "three": "3 giorni di fila",
+        "seven": "7 giorni di fila",
+        "fourteen": "14 giorni di fila",
+        "thirty": "30 giorni di fila"
+      },
+      "Good": "Facile",
+      "Ideal": "Buono",
+      "Difficult": "Perfetto",
+      "Unbelievable": "Estremo",
+      "GoalDescription": "Un obiettivo definito ti aiuterà a completare il corso <b>completamente</b>!",
+      "GoalDescriptionSelected": {
+        "First": "Le tue possibilità di completare il percorso aumenteranno di <b>2 volte</b>. Una passeggiata per te!",
+        "Second": "Le tue possibilità di completare il corso aumenteranno di <b>3 volte</b>. Puoi farcela!",
+        "Third": "Le tue possibilità di completare il percorso aumenteranno di <b>5 volte</b>. Una vera sfida, ma sei preparato!",
+        "Last": "Le tue possibilità di completare il corso aumenteranno di <b>7 volte</b>. La tua forza di volontà è di roccia!"
+      }
+    },
+    "GoodChoice": {
+      "Title": "Ottima scelta!",
+      "Subtitle": "Ricerche scientifiche e l'esperienza dimostrano che lo<b>studio quotidiano</b> dà i migliori risultati."
+    },
+    "Reminder": {
+      "Title": "Quando devo ricordarti la serie?",
+      "Subtitle": "Avrai bisogno di circa 5-15 minuti",
+      "Morning": "Mattina",
+      "Afternoon": "Pomeriggio",
+      "Evening": "Sera",
+      "Remind": "Te lo ricorderò a..."
+    },
+    "ThankYouPage": {
+      "Title": "Grazie per le risposte!",
+      "Subtitle": "Studia ogni giorno,\n<b>mantieni il tuo ritmo</b> e\n<span>imparerai l'inglese</span>",
+      "FirstStep": "Il primo passo è fatto!",
+      "HoldOn": {
+        "three": "Rimani attivo per 3 giorni",
+        "seven": "Rimani attivo per 7 giorni",
+        "fourteen": "Rimani attivo per 14 giorni",
+        "thirty": "Rimani attivo per 30 giorni"
+      },
+      "Remind": "Ti ricorderò la lezione <b> {time}</b>"
+    },
+    "AdmittedToTheTeam": {
+      "Title": "Sei entrato a far parte di una squadra!",
+      "Subtitle": "Ora puoi competere con altri utenti"
+    },
+    "AddMoreWordsFromDetective": {
+      "Title": "Aggiungi altre parole",
+      "Subtitle": "Completa una storia investigativa per aggiungere nuove parole al tuo vocabolario"
+    },
+    "Questions": {
+      "HowEasyIsLearning": "Quanto è facile per te imparare con Simpler?",
+      "VeryEasy": "Molto semplice! Lo adoro!",
+      "PrettyEasy": "Abbastanza facile",
+      "INeedMoreTime": "Ci devo pensare"
+    },
+    "NeedPremium": {
+      "YouNeedPremium": "Per questo esercizio è necessario Premium",
+      "PracticalExercices": "Esercizi pratici in ogni lezione aiutano ad apprendere <b>tre volte più veloce</b>!",
+      "ContinueWithPremiumFinish": "Continua con Premium"
+    },
+    "DailyGoal": {
+      "Title": "Meta oggi",
+      "MinutesShort": "{minutes} min",
+      "Stats": {
+        "Title": "Studia <b>{value} minuti</b> ogni giorno per accelerare i progressi",
+        "TimePerDay": "Tempo oggi",
+        "TimePerWeek": "Tempo settimanale",
+        "Minutes": {
+          "zero": "{value} minuti",
+          "one": "{value} minuto",
+          "few": "{value} minuti",
+          "other": "{value} minuti"
+        },
+        "MinutesYesterday": {
+          "zero": "{value} minuti ieri",
+          "one": "{value} minuto ieri",
+          "few": "{value} minuti ieri",
+          "other": "{value} minuti ieri"
+        },
+        "MinutesLastWeek": {
+          "zero": "{value} minuti settimana scorsa",
+          "one": "{value} minuto settimana scorsa",
+          "few": "{value} minuti settimana scorsa",
+          "other": "{value} minuti settimana scorsa"
+        },
+        "ChangeGoal": "Cambia l'obiettivo",
+        "CompletedGoalLabel": "Ottimo!"
+      },
+      "SetGoal": {
+        "Title": "Imposta il tuo obiettivo giornaliero",
+        "MinutesPerDay": "{value} minuti al giorno",
+        "EasyLevel": "A poco a poco",
+        "MediumLevel": "Buona partenza",
+        "HighLevel": "Con forza",
+        "DifficultLevel": "Volontà di ferro",
+        "SpeakingMessage": "<b>Ogni minuto</b> nell’app ti avvicina all’inglese!"
+      }
+    }
+  },
+  "Share": {
+    "ShareScreen": {
+      "Title1": "Condividi con gli amici!",
+      "Subtitle1": "Aiutateli a conoscere Simpler",
+      "Title2": "Condividi il record!",
+      "Subtitle2": "Ispira i tuoi amici",
+      "Title3": "Condividi i tuoi progressi!",
+      "Subtitle3": "Sii un esempio per i tuoi amici",
+      "Title4": "Senti i progressi?",
+      "Subtitle4": "Condividi le tue impressioni",
+      "Title5": "Come va con lo studio?",
+      "Subtitle5": "Rendilo una tendenza",
+      "Title6": "Un risultato eccellente!",
+      "Subtitle6": "Condividi il tuo risultato",
+      "ShareButton": "Condividi",
+      "ContinueButton": "Continua"
+    },
+    "GoalStreak": {
+      "Days": {
+        "one": "giorno di fila",
+        "few": "giorni di fila!",
+        "many": "giorni di fila!",
+        "other": "giorni di fila!"
+      },
+      "Title1": "Miglioro il mio inglese ogni giorno",
+      "Title2": "Voglio parlare perfettamente l'inglese",
+      "Title3": "Ogni giorno il mio inglese migliora",
+      "Title4": "Ogni giorno raggiungo il mio obiettivo!"
+    },
+    "SuperDay": {
+      "Title": "Questo è il mio {number} Super Giorno nell'app Simpler!",
+      "Subtitle": "Le mie nuove parole: {words}"
+    },
+    "Planet": {
+      "Title": "Ho vinto la classifica e sono volato sul pianeta {planetname}"
+    },
+    "Rating": {
+      "Title2": "Sono nella top ten della classifica!",
+      "Title3": "Sono tra i primi tre in classifica!",
+      "Title1": "Sto per raggiungere la vetta!",
+      "Title4": "Sono in cima alla classifica!",
+      "Subtitle": "Per favore, sostienimi nel mio studio dell'inglese"
+    },
+    "Detective": {
+      "Title": "Ho risolto il caso —\n{storyname}"
+    }
+  },
+  "Detective": {
+    "Select": {
+      "Title": "Storie poliziesche leggendarie",
+      "Subtitle": "Scegli un caso e migliora le tue capacità di lettura e ascolto",
+      "A2Title": "Per i principianti",
+      "B1Title": "Più impegnativo",
+      "B2Title": "Livello professionale",
+      "C1Title": "Per i più esperti",
+      "CasesSolved": "CASI RISOLTI {current}/{total}",
+      "Recomend": "Ti consigliamo!",
+      "ReadNow": "Sto leggendo",
+      "StarsAmount": "{earned}/{total} stelle"
+    },
+    "Phrase": {
+      "IntroTitle": "Riassunto",
+      "TrueFalseQuestionTitle": "Cosa sai finora?",
+      "ExplanationTitle": "Scopri di più",
+      "CheckYourself": "Mettiti alla prova"
+    },
+    "Person": {
+      "SuspectStatus": "Sospetto",
+      "InnocentStatus": "Innocente"
+    },
+    "Finish": {
+      "StarsReward": {
+        "Title": "Attività completata!",
+        "SubtitleNeutral": {
+          "zero": "Hai risposto correttamente a <g>0 domande</g>",
+          "one": "Hai risposto correttamente a <g>{stars} domanda</g>",
+          "few": "Hai risposto correttamente a <g>{stars} domande</g>",
+          "other": "Hai risposto correttamente a <g>{stars} domande</g>"
+        }
+      },
+      "DonutsReward": {
+        "SubtitleBad": "Hai risolto il caso al terzo tentativo. La tua ricompensa è 1 ciambella!",
+        "SubtitleGood": "Hai risolto il caso al secondo tentativo. La tua ricompensa è di 2 ciambelle!",
+        "SubtitleExcellent": "Hai risolto il caso al primo tentativo. La tua ricompensa è di 3 ciambelle!"
+      },
+      "WitnessStatus": {
+        "Title": "Hai interrogato il testimone",
+        "Subtitle": "Seleziona il possibile stato"
+      }
+    },
+    "Task": {
+      "Court": {
+        "Title": "Chi vuoi arrestare?",
+        "DonutsInfoText": "La risposta corretta ti farà guadagnare \n",
+        "DonutsInfoDialogTitle": "Ottieni ciambelle per le risposte corrette",
+        "DonutsInfoFirstTry": "Al primo tentativo",
+        "DonutsInfoSecondTry": "Al secondo tentativo",
+        "DonutsInfoThirdTry": "Al terzo tentativo o più",
+        "Donuts": {
+          "one": "{value} ciambella",
+          "few": "{value} ciambella",
+          "other": "{value} ciambella"
+        },
+        "ResultRightTitle": "Caso risolto!",
+        "ResultWrongTitle": "Hai arrestato un sospetto sbagliato"
+      }
+    },
+    "Rate": {
+      "rateTitle": "Ti è piaciuta la storia?",
+      "rateSubtitle": "L'hai trovato interessante e utile?",
+      "rateButtonLabel": "Vota",
+      "goodRateTitle": "Grazie per il tuo feedback!",
+      "goodRateSubtitle": "Buona fortuna per il tuo prossimo caso!"
+    },
+    "Dashboard": {
+      "UnderstandingStatTitle": "Comprensione del testo",
+      "WordsCountStatTitle": "Parole lette",
+      "ChooseSuspect": "Scegliere il colpevole",
+      "OrContinue": "o continuare l'indagine",
+      "Caught": "Beccato!",
+      "Finished": "Indagine completata",
+      "TakeMinimum2": "Ottenere un minimo di {amount} stelle nelle interviste per scegliere il colpevole",
+      "Stars": "{current} / {total} STELLE",
+      "StarsCollected": "Hai raccolto {amount} stelle ✅",
+      "Interrogate": "Intervista",
+      "InterrogateWitness": "Interroga il testimone<br><b>{name}</b>"
+    },
+    "Translation": {
+      "Article": {
+        "a": "l'articolo indeterminativo un/una indica un oggetto non specificato",
+        "the": "l'articolo determinativo il/la indica che l'oggetto è conosciuto dal lettore/ascoltatore"
+      },
+      "ProperName": "I nomi propri non vengono tradotti"
+    },
+    "Tutorial": {
+      "Words": "Premi 👆 sulle parole sconosciute per tradurle e aggiungerle all'elenco di studio",
+      "Audio": "Rallenta 🐢 la velocità di riproduzione delle testimonianze per capire meglio cosa dicono!"
+    }
+  },
+  "Lessons": {
+    "OpenChest": "Apri la cassa con le parole del giorno",
+    "CompletePreviousTaskPopup": "Completa prima l'attività precedente",
+    "LessonRing": {
+      "OpenButton": "Scegli"
+    },
+    "CheckpointRing": {
+      "CheckpointDescription": "Valutazione dell'apprendimento della lingua"
+    },
+    "Certificate": {
+      "Certificate": "Certificato",
+      "GetCertificate": "Ottieni il certificato",
+      "PopUpNote": "Ottieni 3 stelle in tutti gli esercizi per ricevere il tuo certificato",
+      "ShareButton": "Condividi",
+      "YourCertificateHeader": "Il tuo certificato",
+      "LinkToCertificate": "Link al tuo certificato:",
+      "EnterDataText": "Inserisci il tuo nome per il certificato",
+      "CopiedToClipboard": "Copiato",
+      "SavedToCameraRoll": "Salvato in Foto",
+      "ErrorSaveToCameraRoll": "Errore: il certificato non è stato salvato. Controllare le impostazioni e assicurarsi di aver abilitato l'accesso a Foto.",
+      "ErrorCreate": "Errore: impossibile creare il certificato",
+      "BannerDescription": "Completa tutte le lezioni, le lezioni di pratica e i checkpoint per ottenere un certificato.",
+      "ActiveLevel": "Livello attuale",
+      "Download": "Download",
+      "AppBarTitle": "I tuoi certificati",
+      "Proficiency": "Livello {value}"
+    }
+  },
+  "Lesson": {
+    "Words": "Parole",
+    "Rule": "Grammatica",
+    "Training": "Pratica",
+    "CancelTaskTitle": "Vuoi uscire dal programma?",
+    "CancelTaskSubtitle": "I progressi attuali andranno persi.",
+    "WordPartTitle": "Nuove parole",
+    "WordPartSubTitle": "<b>Le nostre illustrazioni</b> ti aiuteranno a ricordare le parole per sempre",
+    "RulePartTitle": "Nuova grammatica",
+    "RulePartSubTitle": "<b>Le nostre formule</b> ti aiuteranno a capire la grammatica senza sforzo",
+    "RuleTrainingPartTitle": "Pratica",
+    "RuleTrainingPartPremiumLockedTitle": "Pratica",
+    "RuleTrainingPartSubTitle": "<b>I nostri esercizi</b> ti aiuteranno a diventare un madrelingua",
+    "WordsFinishTitle": "Hai imparato nuove parole!",
+    "WordsFinishSubTitle": "Sono state aggiunte al tuo <g>dizionario</g>",
+    "RuleFinishTitle": "Hai imparato una nuove regole!",
+    "RuleFinishSubTitle": "<g>Esercitiamoci</g>",
+    "RuleTrainingFinishTitle": "Lezione completata!",
+    "RuleTrainingFinishSubTitle": "Hai imparato <g>{words} parole</g> e <g>{rules} regole</g> grammaticali",
+    "Finish": {
+      "AllRc": "PREMIO",
+      "Moment": "RAPIDO",
+      "Fast": "VELOCE",
+      "Slow": "PRECISO",
+      "Ideal": "PERFETTO",
+      "Great": "OTTIMO",
+      "Good": "BUONO"
+    },
+    "InsertWord": {
+      "MuteTitle": "Completa la traduzione",
+      "SoundTitle": "Che cosa hai sentito?"
+    },
+    "Dialog": {
+      "Title": "Ascolta e rispondi",
+      "ChooseAnswer": "Scegli la risposta appropriata",
+      "GoodAnswer": "Stai andando alla grande!"
+    },
+    "AnswersStreak": "{amount} risposte corrette di fila!"
+  },
+  "ChestOpen": {
+    "LearnWords": "Impara le parole",
+    "OpenNewWords": "Scopri nuove parole",
+    "ThemeOfTheDay": "Argomento del giorno:"
+  },
+  "ChestFutureReminder": {
+    "Title": "Personalizziamo <b>le parole del giorno</b> per domani",
+    "SubTitle": "Rende l'apprendimento più utile e coinvolgente"
+  },
+  "ChestSurvey": {
+    "Title1": "È stato facile per me imparare nuove parole",
+    "Title2": "Le parole di oggi mi sembrano utili",
+    "Title3": "Domani voglio parole nuove. Sorprendimi!",
+    "SubTitle": "Quanto sei d'accordo con questa affermazione?",
+    "SaveTitle": "Salvataggio delle risposte"
+  },
+  "ChestFutureReminderSuccess": {
+    "Title": "Le nuove parole del giorno ti aspettano al mattino",
+    "ButtonTitle": "Ricordamelo"
+  },
+  "ChestTask": {
+    "NewWordsTitle": "Nuove parole",
+    "FindeWordsPairsTitle": "Abbina le parole",
+    "Smashed": "Mescola",
+    "AudioTaskBtnTitle": "Pratica di ascolto",
+    "TryAutioTaskForFree": "Prova l'esercizio di ascolto gratuito"
+  },
+  "ChestOpenSecond": {
+    "OpenSecondTitle": "Impara più\nparole nuove!",
+    "OpenSecondSubtitle": "Apri la cassa Premium e ottieni il doppio delle parole del giorno",
+    "OpenSecondSubtitlePremium": "Apri la seconda parte delle parole del giorno",
+    "Premium": "Con Premium"
+  },
+  "SelectAudioTask": {
+    "Title": "Che cosa hai sentito?"
+  },
+  "Chests": {
+    "WelcomePopupTitle": "Consigli per la ripetizione",
+    "WelcomePopupSubtitle": "Le parole non corrette si colorano di rosso"
+  },
+  "WordTask": {
+    "SelectWord": {
+      "TaskTitle": "Scegli la traduzione"
+    },
+    "PairTask": {
+      "InitialTitle": "Ripassiamo"
+    },
+    "AddWords": {
+      "Header": "Scegli le parole da rivedere in seguito",
+      "DoNotAddWordsButtonText": "Non aggiungere parole",
+      "AddWordsButtonText": {
+        "one": "Aggiungi {value} parola",
+        "few": "Aggiungi {value} parole",
+        "other": "Aggiungi {value} parole"
+      },
+      "SelectAllButtonText": "Seleziona tutte le parole",
+      "UnselectAllButtonText": "Annulla la selezione"
+    },
+    "AddedWords": {
+      "one": "Hai aggiunto {value} nuova parola al Quaderno",
+      "few": "Hai aggiunto {value} nuove parole al Quaderno",
+      "other": "Hai aggiunto {value} nuove parole al Quaderno"
+    },
+    "WriteWord": {
+      "TaskTitle": "Digita la traduzione",
+      "Help": "Aiuto"
+    },
+    "SpeechWord": {
+      "TaskTitle": "Dillo in inglese",
+      "ErrorTitle": "Errore",
+      "NoSoundService": "La dettatura non è disponibile sul tuo dispositivo",
+      "PermissionPopup": "Per aprire l'esercizio, abilita l'accesso al microfono e al Bluetooth per connettersi agli auricolari",
+      "PermissionPopupConfirmBtn": "Buona",
+      "GoToSettings": "Accesso al microfono disabilitato. Vai su Impostazioni per abilitare l'accesso",
+      "SoundRecognitionDisabled": "Vai su Impostazioni",
+      "DictationPopup": "Vai alle Impostazioni per abilitare la dettatura e aggiungere il supporto della lingua inglese."
+    }
+  },
+  "ExtraCoins": {
+    "Title": {
+      "one": "{value} risposta in fila",
+      "few": "{value} risposte in fila",
+      "other": "{value} risposte in fila"
+    },
+    "Bonus": "Premio <b>+{count}</b> Rocketcoins"
+  },
+  "RulesTask": {
+    "CreatePhrase": "Crea una frase",
+    "CreatePhrases": "Comporre le frasi",
+    "PopupNewWord": "Nuova parola"
+  },
+  "Practice": {
+    "ChouseTranslation": "Scegliere la traduzione",
+    "DisableSoundButtonTurnOff": "Non posso ascoltare ora",
+    "DisableSoundButtonTurnOn": "Attivare i suoni"
+  },
+  "Checkpoint": {
+    "FinishCheckComplete": "Esercizio completato!",
+    "FinishCheckPassed": "Test completato!",
+    "TryBetter": "Completa l'esercizio con un risultato migliore",
+    "WellDone": "Hai imparato bene il materiale"
+  },
+  "Dialog": {
+    "FinishComplete": "Esercizio completato!",
+    "FinishPassed": "Dialogo completato!"
+  },
+  "Vocabulary": {
+    "CancelLearned": "Parola spostata in Imparato",
+    "CancelLearning": "Parola spostata in Imparando",
+    "Learning": "Imparando",
+    "Knew": "Imparato",
+    "SortDateDescending": "I più vecchi",
+    "SortDate": "Più recente",
+    "SortAlphabetDescending": "Per alfabeto A-Z",
+    "SortAlphabet": "Per alfabeto Z-A",
+    "Test": "Test",
+    "Sort": "Ordina per",
+    "SortFinished": {
+      "one": "{value}  parola spostata in Imparato",
+      "two": "{value} parole spostate in Imparato",
+      "few": "{value} parole spostate in Imparato",
+      "other": "{value} parole spostate in Imparato"
+    },
+    "SortFinishedNoWords": "Ottimo! Tutte le parole rimangono nella sezione Imparando\".",
+    "SortRemaining": "{amount} parole rimaste da controllare",
+    "SortWords": "Controllare altre {value} parole",
+    "BackToWords": "Esci",
+    "ContinueSort": "Continua l'ordinamento precedente?",
+    "ResetSort": "Da capo",
+    "SelectPairs": "Abbina le parole",
+    "SelectLearning": "Seleziona le parole da riportare in Imparando",
+    "LearnWordsAdded": {
+      "one": "{value} parola spostate in Imparando",
+      "few": "{value} parole spostate in Imparando",
+      "other": "{value} parole spostate in Imparando"
+    },
+    "TestFinishedNoWords": "Ottimo! Conosci tutte le parole!",
+    "WordsTestRemain": {
+      "one": "{value} parole rimaste da rivedere",
+      "few": "{value} parole rimaste da rivedere",
+      "other": "{value} parole rimaste da rivedere"
+    },
+    "NextTest": {
+      "one": "Controllare altre {value} parole",
+      "few": "Controllare altre {value} parole",
+      "other": "Controllare altre {value} parole"
+    },
+    "ContinueTest": "Continua il test precedente?",
+    "Words": "Le parole",
+    "Rules": "La tua grammatica",
+    "EmptyHeader": "Non c'è ancora niente qui",
+    "CompleteFirstLesson": "Completa la Lezione 1 per ottenere le lezioni di pratica",
+    "RulesExample": "Esempi:",
+    "SortRepeat": "Tempo di revisione",
+    "Headers": {
+      "Today": "Oggi",
+      "Yesterday": "Ieri",
+      "DaysAgo": {
+        "few": "{amount} giorni fa",
+        "other": "{amount} giorni fa"
+      },
+      "LastWeek": "La scorsa settimana",
+      "WeekAgo": "{amount} settimane fa",
+      "MoreThenMonthAgo": "Più di un mese fa",
+      "DaysUntilRepeat": {
+        "one": "1 giorno prima del ripasso",
+        "few": "{amount} giorni fino alla revisione",
+        "other": "{amount} giorni fino alla revisione"
+      },
+      "WeeksUntilRepeat": {
+        "one": "1 settimana fino alla revisione",
+        "few": "{amount} settimane fino alla revisione",
+        "other": "{amount} settimane fino alla revisione"
+      },
+      "TimeToRepeat": "È tempo di revisione"
+    },
+    "Finish": {
+      "SuccsessfulRepeatWords": "Hai studiato {amount} di parole",
+      "SuccsessfulRepeatRules": {
+        "one": "Hai fatto pratica con {value} regola:",
+        "other": "Hai fatto pratica con {value} regole:"
+      }
+    },
+    "MarkAsLearned": "Segna come imparato",
+    "ReturnToStudy": "Torna all'apprendimento",
+    "LearnedTititleWords": {
+      "one": "{value} parola imparata",
+      "few": "{value} parole imparate",
+      "other": "{value} parole imparate"
+    },
+    "LearnedTititleRules": {
+      "one": "{value} regola imparata",
+      "few": "{value} regole imparate",
+      "other": "{value} regole imparate"
+    },
+    "GoToChestsPopup": {
+      "Title": {
+        "one": "Aggiungi {value} parola in più da un forziere",
+        "few": "Aggiungi altre {value} parole da un forziere",
+        "other": "Aggiungi altre {value} parole da un forziere"
+      },
+      "Subtitle": {
+        "one": "Per una nuova lezione hai bisogno di almeno {value} parola",
+        "few": "Per una nuova lezione hai bisogno di almeno {value} parole",
+        "other": "Per una nuova lezione hai bisogno di almeno {value} parole"
+      },
+      "Button": "Apri un forziere"
+    },
+    "GoToDetectivesPopup": {
+      "Title": {
+        "one": "Aggiungi {value} parola in più da Storie di detective",
+        "few": "Aggiungi altre {value} parole da Storie di detective",
+        "other": "Aggiungi altre {value} parole da Storie di detective"
+      },
+      "Subtitle": {
+        "one": "Per una nuova lezione hai bisogno di almeno {value} parola",
+        "few": "Per una nuova lezione hai bisogno di almeno {value} parole",
+        "other": "Per una nuova lezione hai bisogno di almeno {value} parole"
+      },
+      "Button": "Apri una storia"
+    },
+    "Stats": {
+      "HoursRemaining": {
+        "few": "{hours} ore",
+        "other": "{hours} ore"
+      },
+      "GoodLabel": "BUONO",
+      "GreatLabel": "OTTIMO",
+      "RecordLabel": "RECORD",
+      "NewWordsTitle": "Nuove parole",
+      "NewRulesTitle": "Nuove regole grammaticali",
+      "RepeatRulesTitle": "Regole grammaticali esercitate",
+      "RepeatWordsTitle": "Parole revisionate",
+      "Heart": {
+        "MoveTheWordsYouAlreadyKnowToLearned": "Sposta le parole che già conosci in Imparato",
+        "CheckLearnedWords": "Verifica come sai queste parole"
+      }
+    },
+    "AddNewWords": {
+      "Title": "Aggiungi nuove parole",
+      "Story": "Storia",
+      "Lesson": "Lezione"
+    },
+    "BengauseDescription": "Il tempo che manca al prossimo ripasso aumenterà gradualmente. In questo modo si ricordano meglio le parole!",
+    "CorrectMistakes": "Correggi gli errori",
+    "CollectWordTask": {
+      "Title": "Effettua la traduzione",
+      "Subtitle": "Prova le parole difficili"
+    }
+  },
+  "Profile": {
+    "EditName": {
+      "Title": "Modifica nome",
+      "Description": "Crea un nome unico per competere con gli altri utenti"
+    },
+    "Settings": {
+      "ChangeLevel": "Vuoi cambiare il tuo livello?",
+      "RateApp": "Vota l'app per aiutare gli altri utenti a trovarla!"
+    }
+  },
+  "Settings": {
+    "Title": "Impostazioni",
+    "Level": "Livello",
+    "Problem": "Ho un problema",
+    "Premium": {
+      "Title": "Impara più velocemente con Premium",
+      "Action": "Aggiorna ora"
+    },
+    "SuggestText": "Inviaci le tue idee su come migliorare Simpler ...",
+    "SelectLevel": {
+      "Completed": "Completato: {percent}%",
+      "Themes": "Temi del livello"
+    },
+    "Faq": {
+      "NoSameProblem": "Nessuno dei precedenti?",
+      "WriteToUs": "Inviaci un'e-mail",
+      "CantFindQuestion": "Non è stato utile?"
+    }
+  },
+  "Authorization": {
+    "EmailHint": "Email",
+    "RegisterButton": "Iscriviti"
+  },
+  "EditProfile": {
+    "AddAvatarButton": "Aggiungi immagine profilo",
+    "ChangeAvatarButton": "Modifica immagine del profilo",
+    "NamePlaceholder": "Nome",
+    "NameHint": "Nome",
+    "TakePhoto": "Scatta una foto",
+    "ChousePhoto": "Scegli tra le foto",
+    "NameError": "Inserisci il nome",
+    "EditTitle": "Modifica"
+  },
+  "Rating": {
+    "Table": {
+      "TopDivider": "ZONA VINCITORI",
+      "BottomDivider": "ZONA RETROCESSIONE",
+      "FirstGrade": "Il capitano",
+      "SecondGrade": "Capo barca",
+      "ThirdGrade": "Capo navigatore",
+      "FourthGrade": "Ingegnere capo",
+      "FifthGrade": "Capo cuoco",
+      "Earn": "Guadagna Rocketcoins"
+    },
+    "Avatar": {
+      "Title": "Aggiungi una foto profilo",
+      "Subtitle": "Verrai ricompensato con <b>10 Rocketcoins</b>. Più Rocketcoins guadagni, più arrivi in alto nel tabellone!",
+      "AddPhoto": "Aggiungi foto e ricevi premio",
+      "SkipPhoto": "Continua senza ricompensa"
+    },
+    "Messages": {
+      "MessageFrom": "Un messaggio da {name}"
+    },
+    "Register": {
+      "AuthText": "Impara l'inglese e competi con gli altri utenti"
+    },
+    "Rating": {
+      "ToStartNotification": "Tra {days} i migliori {number} utenti voleranno sul pianeta {planet}",
+      "ToStart": "{value} al lancio",
+      "Time": {
+        "Days": {
+          "one": "{value} giorno",
+          "few": "{value} giorni",
+          "many": "{value} giorni",
+          "other": "{value} giorni"
+        },
+        "Hours": {
+          "one": "{value} ora",
+          "few": "{value} ore",
+          "many": "{value} ore",
+          "other": "{value} ore"
+        },
+        "Minute": {
+          "one": "{value} minuto",
+          "few": "{value} minuti",
+          "other": "{value} minuti"
+        }
+      },
+      "Compete": "Gareggia per un posto in classifica!",
+      "Planet": "Pianeta {name}",
+      "BestHeader": "I primi {number} voleranno su questo pianeta",
+      "TrainingButton": "Lezione pratica",
+      "Analyze": {
+        "Tittle": "Creazione di esercizi...",
+        "Description1": "Completa altre lezioni per sbloccare nuovi esercizi",
+        "Description2": "Più ci si esercita, più si ricorda il materiale.",
+        "Description3": "Il segreto del successo è la pratica regolare. Stai andando alla grande!",
+        "Description4": "Imparare l'inglese non è difficile. Puoi farcela!"
+      },
+      "NoInternet": {
+        "Tittle": "Connessione persa...",
+        "Description": "Per vedere il tuo punteggio sul tabellone, controlla la tua connessione a Internet."
+      },
+      "Minimum": {
+        "TitleLesson": "Completa una lezione",
+        "Description": "Aiuterà a determinare il tuo posto nell'equipaggio",
+        "LessonButton": "Vai!",
+        "GetCoins": "Non hai abbastanza RocketCoins. Per poter gareggiare guadagnane {count} completando le lezioni e le storie investigative.",
+        "MinimumTitle": "Guadagna RocketCoins!"
+      },
+      "NeedLicence": {
+        "Title": "Riavere la licenza",
+        "Description": "Guadagna {count} RocketCoins per riavere la tua licenza e continuare la tua missione di ricerca."
+      },
+      "Completed": {
+        "RepeatButton": "Fallo di nuovo",
+        "GoodResult": "Hai fatto un lavoro straordinario e sei arrivato al primo posto!",
+        "ExploreButton": "Esplora il pianeta",
+        "OhNo": "Oh no, stanno volando via senza di te!",
+        "BadRsult": "Sei arrivato in un {place} posto. Sembra che rimarrai qui fino alla prossima missione."
+      },
+      "LostLicence": {
+        "Title": "Ci dispiace molto!",
+        "Description": "Ti sei classificato al {place} posto e hai perso la licenza di astronauta. Guadagna {coins} RocketCoin per partecipare alla prossima missione."
+      },
+      "LicenceReturned": {
+        "Title": "Licenza ripristinata!",
+        "Description": "Hai fatto un ottimo lavoro! Ora puoi continuare la tua missione alla ricerca di nuove tecnologie."
+      },
+      "PlanetInfo": {
+        "HintText": "Alla fine del dialogo è possibile aggiungere delle parole al Quaderno.",
+        "CompleteTaskButton": "Finisci"
+      },
+      "TasksWelcomeScreens": {
+        "FastTraining": {
+          "Title": "Esercitazione rapida",
+          "Description": "Impara a scegliere rapidamente la forma corretta della parola"
+        },
+        "Association": {
+          "Title": "Associazioni di parole",
+          "Description": "Imparare a pensare in inglese"
+        },
+        "ReadingAndPerception": {
+          "Title": "Test di Oxford",
+          "Description": "Sviluppare la capacità di lettura e l'attenzione ai dettagli"
+        },
+        "TrueOrFalse": {
+          "Title": "Vero o falso",
+          "Description": "Migliorare le capacità di lettura e il pensiero razionale"
+        }
+      },
+      "Finish": {
+        "InProgress": {
+          "Title": "Non rallentare!"
+        }
+      }
+    }
+  },
+  "Technologies": {
+    "Main": {
+      "Title": "Trova tutti gli eroi!",
+      "Description": "Vinci le gare ed esplora 10 pianeti. Trova tutti gli eroi e la loro tecnologia per migliorare la tua astronave.",
+      "Counter": "Eroi trovati: {earned}/{count}",
+      "Award": "Ricompensa",
+      "Details": "Dettagli"
+    }
+  },
+  "AlienInfo": {
+    "Button": "Iniziare il dialogo"
+  },
+  "AlienDialog": {
+    "CompleteButton": "Fine",
+    "FriendlinessTitle": "Cordialità",
+    "FriendlinessDescription": "Per acquisire la nuova tecnologia, osserva l'indicatore di cordialità di {name}.",
+    "SuccessButton": "Ottieni la ricompensa",
+    "FailTitle": "Se non te ne vai, questo pianeta dichiarerà guerra",
+    "FailButton": "Lascia questo pianeta",
+    "NewTechnology": "Nuova tecnologia!",
+    "StudyButton": "Analizza"
+  },
+  "TruthTask": {
+    "Question": "Questa affermazione è vera?"
+  },
+  "OxfordTask": {
+    "Question": "Scegli la risposta migliore"
+  },
+  "AssociationTask": {
+    "Question": "Scegli la parola che corrisponde a queste associazioni"
+  },
+  "QuickTask": {
+    "Question": "Riempi lo spazio vuoto"
+  },
+  "GoalProgress": {
+    "Title": "Progresso",
+    "Banners": {
+      "ComeBackTomorrow": "Torna domani per mantenere la tua serie di risultati",
+      "TakeLessons": "Completa le lezioni per studiare tutti gli argomenti del corso",
+      "ScoreCoins": "Guadagna più punti nelle lezioni, nel Quaderno e nelle storie investigative."
+    },
+    "CoinStats": {
+      "SingleHeader": "Hai {value} RC",
+      "SingleCaption": "{value} RC questa settimana",
+      "SingleCaptionLocked": "Partecipa al concorso per guadagnare RocketCoin",
+      "MultiHeader": "RC in una settimana",
+      "Coins": "{value} RC"
+    },
+    "GoalCalendar": {
+      "Title": "Serie attuale",
+      "CurrentStreak": "Striscia\nattuale",
+      "MaxStreak": "Striscia\nrecord",
+      "Days": {
+        "one": "{value} giorno",
+        "few": "{value} giorni",
+        "many": "{value} giorni",
+        "other": "{value} giorni"
+      }
+    },
+    "LevelProgress": {
+      "ChangeLevel": "Cambia livello"
+    },
+    "LearnProgressCompare": {
+      "Title": "I tuoi progressi"
+    }
+  },
+  "HabroAd": {
+    "BannerContent": "Buone abitudini\nper bambini e adulti!"
+  },
+  "SpeakingPractice": {
+    "RecordPermissionDialog": {
+      "Title": "Consenti l'accesso al microfono",
+      "BodyIos": "Per completare l'attività, Simpler deve avere accesso al microfono. Abilita l'accesso per Simpler nelle Impostazioni del dispositivo > Privacy > Microfono.",
+      "BodyAndroid": "Per completare l'attività, Simpler deve avere accesso al microfono."
+    },
+    "Title": "Ascolta e ripeti",
+    "SkipIt": "Per ora saltiamo",
+    "AlmostHappened": "Ci sei quasi riuscito!",
+    "TryAgain": "Prova ancora una volta",
+    "PressAndSpeak": "Premi e parla",
+    "CantSpeak": "Non riesco a parlare",
+    "GoodSpeaker": "Brillante!",
+    "YouTrainingManyTimes": {
+      "few": "Ti sei esercitato sulla pronuncia {count} volte!",
+      "other": "Ti sei esercitato sulla pronuncia {count} volte!"
+    }
+  },
+  "LessonLoading": {
+    "Title": "Caricare una lezione",
+    "1": "La chiave del successo è la pratica regolare",
+    "2": "Stai andando alla grande!",
+    "3": "Esercitati ogni giorno",
+    "4": "Cerca di ripassare le parole senza errori"
+  },
+  "AiAssistant": {
+    "ButtonWrong": "Qual è il mio errore?",
+    "ButtonCorrect": "Spiega la mia risposta",
+    "AnswerDescription": "Spiegazione della risposta",
+    "ContinueLesson": "Continua la lezione",
+    "Error": "Qualcosa è andato storto... Riprova più tardi.",
+    "Onboarding": "Premi il pulsante per scoprire i dettagli dell'errore",
+    "Premium": {
+      "Title": "Ricevi una spiegazione personale per ogni errore",
+      "Description": "La comprensione degli errori riduce la probabilità di ripeterli del 74%.",
+      "Reason1Title": "Spiegazione personale degli errori",
+      "Reason1Description": "Ricevi il feedback durante le lezioni dall'IA",
+      "Reason2Title": "Comprensione approfondita degli esercizi",
+      "Reason2Description": "Ricevi spiegazioni dettagliate e corrette da parte dell'IA",
+      "Get": "Avanti",
+      "MainReason": "Spiegazione personale degli errori"
+    }
+  },
+  "Widgets": {
+    "TimeForLesson": "È ora di lezione!",
+    "ReadyToLearn": "Pronto a imparare?",
+    "Have3Minutes": "Hai 3 minuti?",
+    "GoToLesson": "Andiamo alla lezione!",
+    "TrainNow": "Facciamo pratica ora?",
+    "LetsLearn": "Mettiamoci a studiare!",
+    "TrainPlease": "Allenati, per favore!",
+    "SaveYourProgress": "Salva i tuoi progressi",
+    "DontBreakStreak": "Non interrompere la serie",
+    "TooLate": "È molto tardi",
+    "ProtectStreak": "Proteggi la tua serie!",
+    "LastChance": "Ultima possibilità!",
+    "Completed": "Serie prolungata!",
+    "TimeToPractice": "È ora di esercitarsi!",
+    "ReadyContinue": "Pronto a continuare?",
+    "WakeSimplerUp": "Sveglia Simpler",
+    "WeMissYou": "Ci manchi!",
+    "ProtectYourStreak": "Proteggi la tua serie",
+    "BurnYourStreak": "Accendi la tua serie",
+    "KnowledgeFire": "Accendi il fuoco della conoscenza",
+    "AddWidgetTitle": "Aggiungi il widget",
+    "AddWidgetDescription": "La tua serie sarà sempre sotto gli occhi!",
+    "AddWidgetInstructionTitle": "Come aggiungere il widget? 💡",
+    "AddWidgetStep1": "Nella schermata principale, tieni premuto su uno spazio vuoto",
+    "AddWidgetStep2": "Premi il pulsante «+» o «Widget»",
+    "AddWidgetStep3": "Trova i widget di «Simpler» e premi «Aggiungi»",
+    "AddWidgetReady": "Fatto!",
+    "AddWidget": "Aggiungi widget"
+  }
+}

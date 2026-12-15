@@ -1,0 +1,35 @@
+{
+  "baseline": "Simpler 6.6.7",
+  "local_files": 3168,
+  "apk_resources_included": 2593,
+  "excluded_font_files": 24,
+  "records": 369251,
+  "categories": {
+    "android_metadata": 7,
+    "android_assets": 3,
+    "flutter_other": 12,
+    "animations": 97,
+    "ui_images": 815,
+    "curriculum_json": 575,
+    "curriculum_archives": 12,
+    "curriculum_metadata": 1,
+    "localization": 11,
+    "audio_effects": 13,
+    "videos": 12,
+    "subtitles": 12,
+    "android_resources": 1582,
+    "native_libraries": 16
+  },
+  "remote_urls": 55950,
+  "remote_lanes": {
+    "audio_speech": 47190,
+    "audio_sound": 7205,
+    "image_webp": 1456,
+    "image_png": 56,
+    "image_jpg": 38,
+    "animation_json": 5
+  },
+  "payload_sha256": "d35a80a7576117172e87a8630aac238bb14ebeb2d509c2c569802df4c0a467a6",
+  "media_manifest_sha256": "d76bece2fc03f19ba8c630e5900ace5d295cee3215c762250a06bdae9d9b2f84",
+  "local_inventory_sha256": "6b3a159407b08cc6846a7494ffdfe175664706a9fb352629a645666d5c460610"
+}
